@@ -1,0 +1,3616 @@
+WEBVTT
+Kind: captions
+Language: en
+
+00:00:00.000 --> 00:00:02.290 align:start position:0%
+ 
+Claude<00:00:00.100><c> code</c><00:00:00.700><c> often</c><00:00:01.000><c> hands</c><00:00:01.400><c> parts</c><00:00:01.800><c> of</c><00:00:01.900><c> a</c><00:00:02.000><c> task</c>
+
+00:00:02.290 --> 00:00:02.300 align:start position:0%
+Claude code often hands parts of a task
+ 
+
+00:00:02.300 --> 00:00:04.390 align:start position:0%
+Claude code often hands parts of a task
+to<00:00:02.400><c> separate</c><00:00:02.900><c> agents</c><00:00:03.300><c> behind</c><00:00:03.600><c> the</c><00:00:03.700><c> scenes</c><00:00:04.200><c> and</c>
+
+00:00:04.390 --> 00:00:04.400 align:start position:0%
+to separate agents behind the scenes and
+ 
+
+00:00:04.400 --> 00:00:06.590 align:start position:0%
+to separate agents behind the scenes and
+any<00:00:04.700><c> custom</c><00:00:05.100><c> agents</c><00:00:05.500><c> in</c><00:00:05.600><c> a</c><00:00:05.600><c> workflow</c><00:00:06.200><c> run</c><00:00:06.400><c> on</c>
+
+00:00:06.590 --> 00:00:06.600 align:start position:0%
+any custom agents in a workflow run on
+ 
+
+00:00:06.600 --> 00:00:08.490 align:start position:0%
+any custom agents in a workflow run on
+top<00:00:06.800><c> of</c><00:00:06.900><c> that.</c><00:00:07.200><c> But</c><00:00:07.400><c> each</c><00:00:07.600><c> of</c><00:00:07.800><c> those</c><00:00:08.000><c> agents</c>
+
+00:00:08.490 --> 00:00:08.500 align:start position:0%
+top of that. But each of those agents
+ 
+
+00:00:08.500 --> 00:00:10.690 align:start position:0%
+top of that. But each of those agents
+counts<00:00:08.800><c> towards</c><00:00:09.200><c> your</c><00:00:09.400><c> usage</c><00:00:09.800><c> on</c><00:00:10.000><c> its</c><00:00:10.100><c> own.</c><00:00:10.500><c> So</c>
+
+00:00:10.690 --> 00:00:10.700 align:start position:0%
+counts towards your usage on its own. So
+ 
+
+00:00:10.700 --> 00:00:12.790 align:start position:0%
+counts towards your usage on its own. So
+a<00:00:10.800><c> workflow</c><00:00:11.300><c> with</c><00:00:11.500><c> lots</c><00:00:11.800><c> of</c><00:00:11.900><c> them</c><00:00:12.100><c> can</c><00:00:12.300><c> use</c><00:00:12.600><c> up</c>
+
+00:00:12.790 --> 00:00:12.800 align:start position:0%
+a workflow with lots of them can use up
+ 
+
+00:00:12.800 --> 00:00:14.690 align:start position:0%
+a workflow with lots of them can use up
+your<00:00:12.900><c> whole</c><00:00:13.200><c> limit</c><00:00:13.600><c> before</c><00:00:13.800><c> the</c><00:00:14.000><c> work</c><00:00:14.300><c> is</c><00:00:14.400><c> even</c>
+
+00:00:14.690 --> 00:00:14.700 align:start position:0%
+your whole limit before the work is even
+ 
+
+00:00:14.700 --> 00:00:16.690 align:start position:0%
+your whole limit before the work is even
+done.<00:00:15.100><c> According</c><00:00:15.500><c> to</c><00:00:15.600><c> Anthropic,</c><00:00:16.200><c> that</c><00:00:16.400><c> comes</c>
+
+00:00:16.690 --> 00:00:16.700 align:start position:0%
+done. According to Anthropic, that comes
+ 
+
+00:00:16.700 --> 00:00:18.590 align:start position:0%
+done. According to Anthropic, that comes
+down<00:00:17.000><c> to</c><00:00:17.100><c> a</c><00:00:17.200><c> mistake</c><00:00:17.700><c> in</c><00:00:17.900><c> how</c><00:00:18.100><c> you're</c><00:00:18.200><c> setting</c>
+
+00:00:18.590 --> 00:00:18.600 align:start position:0%
+down to a mistake in how you're setting
+ 
+
+00:00:18.600 --> 00:00:20.490 align:start position:0%
+down to a mistake in how you're setting
+them<00:00:18.800><c> up.</c><00:00:19.000><c> Their</c><00:00:19.200><c> team</c><00:00:19.500><c> compared</c><00:00:20.100><c> different</c>
+
+00:00:20.490 --> 00:00:20.500 align:start position:0%
+them up. Their team compared different
+ 
+
+00:00:20.500 --> 00:00:22.590 align:start position:0%
+them up. Their team compared different
+agent<00:00:20.900><c> setups</c><00:00:21.300><c> across</c><00:00:21.700><c> several</c><00:00:22.000><c> companies</c>
+
+00:00:22.590 --> 00:00:22.600 align:start position:0%
+agent setups across several companies
+ 
+
+00:00:22.600 --> 00:00:24.190 align:start position:0%
+agent setups across several companies
+and<00:00:22.800><c> put</c><00:00:23.000><c> out</c><00:00:23.100><c> an</c><00:00:23.300><c> article</c><00:00:23.700><c> on</c><00:00:23.900><c> how</c><00:00:24.100><c> they</c>
+
+00:00:24.190 --> 00:00:24.200 align:start position:0%
+and put out an article on how they
+ 
+
+00:00:24.200 --> 00:00:26.190 align:start position:0%
+and put out an article on how they
+should<00:00:24.500><c> be</c><00:00:24.600><c> built</c><00:00:24.900><c> instead.</c><00:00:25.500><c> So</c><00:00:25.600><c> we</c><00:00:25.800><c> turned</c><00:00:26.100><c> it</c>
+
+00:00:26.190 --> 00:00:26.200 align:start position:0%
+should be built instead. So we turned it
+ 
+
+00:00:26.200 --> 00:00:28.190 align:start position:0%
+should be built instead. So we turned it
+into<00:00:26.500><c> the</c><00:00:26.600><c> principles</c><00:00:27.300><c> every</c><00:00:27.600><c> setup</c><00:00:28.000><c> should</c>
+
+00:00:28.190 --> 00:00:28.200 align:start position:0%
+into the principles every setup should
+ 
+
+00:00:28.200 --> 00:00:30.190 align:start position:0%
+into the principles every setup should
+be<00:00:28.300><c> built</c><00:00:28.700><c> on.</c><00:00:28.900><c> Those</c><00:00:29.100><c> principles</c><00:00:29.700><c> include</c><00:00:30.100><c> a</c>
+
+00:00:30.190 --> 00:00:30.200 align:start position:0%
+be built on. Those principles include a
+ 
+
+00:00:30.200 --> 00:00:32.190 align:start position:0%
+be built on. Those principles include a
+test<00:00:30.600><c> that</c><00:00:30.700><c> decides</c><00:00:31.200><c> which</c><00:00:31.500><c> of</c><00:00:31.600><c> your</c><00:00:31.800><c> agents</c>
+
+00:00:32.190 --> 00:00:32.200 align:start position:0%
+test that decides which of your agents
+ 
+
+00:00:32.200 --> 00:00:34.190 align:start position:0%
+test that decides which of your agents
+are<00:00:32.400><c> even</c><00:00:32.700><c> worth</c><00:00:32.900><c> keeping</c><00:00:33.400><c> and</c><00:00:33.500><c> a</c><00:00:33.600><c> fix</c><00:00:33.900><c> for</c><00:00:34.000><c> the</c>
+
+00:00:34.190 --> 00:00:34.200 align:start position:0%
+are even worth keeping and a fix for the
+ 
+
+00:00:34.200 --> 00:00:36.190 align:start position:0%
+are even worth keeping and a fix for the
+main<00:00:34.500><c> reason</c><00:00:34.800><c> your</c><00:00:35.000><c> workflows</c><00:00:35.600><c> cost</c><00:00:35.900><c> you</c><00:00:36.000><c> so</c>
+
+00:00:36.190 --> 00:00:36.200 align:start position:0%
+main reason your workflows cost you so
+ 
+
+00:00:36.200 --> 00:00:38.190 align:start position:0%
+main reason your workflows cost you so
+much.<00:00:36.700><c> If</c><00:00:36.800><c> this</c><00:00:37.000><c> is</c><00:00:37.100><c> your</c><00:00:37.300><c> first</c><00:00:37.600><c> time,</c><00:00:38.000><c> we're</c>
+
+00:00:38.190 --> 00:00:38.200 align:start position:0%
+much. If this is your first time, we're
+ 
+
+00:00:38.200 --> 00:00:39.990 align:start position:0%
+much. If this is your first time, we're
+a<00:00:38.300><c> software</c><00:00:38.800><c> company</c><00:00:39.400><c> and</c><00:00:39.500><c> this</c><00:00:39.600><c> is</c><00:00:39.800><c> our</c>
+
+00:00:39.990 --> 00:00:40.000 align:start position:0%
+a software company and this is our
+ 
+
+00:00:40.000 --> 00:00:42.190 align:start position:0%
+a software company and this is our
+channel<00:00:40.400><c> AI</c><00:00:40.700><c> Labs.</c><00:00:41.200><c> And</c><00:00:41.300><c> in</c><00:00:41.400><c> this</c><00:00:41.700><c> video,</c>
+
+00:00:42.190 --> 00:00:42.200 align:start position:0%
+channel AI Labs. And in this video,
+ 
+
+00:00:42.200 --> 00:00:44.190 align:start position:0%
+channel AI Labs. And in this video,
+we're<00:00:42.400><c> going</c><00:00:42.500><c> to</c><00:00:42.600><c> go</c><00:00:42.900><c> over</c><00:00:43.200><c> each</c><00:00:43.500><c> principle</c><00:00:44.100><c> in</c>
+
+00:00:44.190 --> 00:00:44.200 align:start position:0%
+we're going to go over each principle in
+ 
+
+00:00:44.200 --> 00:00:46.390 align:start position:0%
+we're going to go over each principle in
+the<00:00:44.400><c> order</c><00:00:44.700><c> you'd</c><00:00:45.000><c> set</c><00:00:45.200><c> up</c><00:00:45.400><c> a</c><00:00:45.500><c> workflow</c><00:00:46.100><c> so</c><00:00:46.300><c> you</c>
+
+00:00:46.390 --> 00:00:46.400 align:start position:0%
+the order you'd set up a workflow so you
+ 
+
+00:00:46.400 --> 00:00:47.890 align:start position:0%
+the order you'd set up a workflow so you
+can<00:00:46.600><c> put</c><00:00:46.800><c> them</c><00:00:46.900><c> in</c><00:00:47.100><c> place</c><00:00:47.500><c> whether</c><00:00:47.700><c> you're</c>
+
+00:00:47.890 --> 00:00:47.900 align:start position:0%
+can put them in place whether you're
+ 
+
+00:00:47.900 --> 00:00:49.790 align:start position:0%
+can put them in place whether you're
+just<00:00:48.200><c> starting</c><00:00:48.600><c> out</c><00:00:48.900><c> or</c><00:00:49.000><c> already</c><00:00:49.500><c> have</c>
+
+00:00:49.790 --> 00:00:49.800 align:start position:0%
+just starting out or already have
+ 
+
+00:00:49.800 --> 00:00:51.490 align:start position:0%
+just starting out or already have
+workflows<00:00:50.400><c> running.</c><00:00:50.800><c> And</c><00:00:51.000><c> even</c><00:00:51.200><c> though</c><00:00:51.400><c> we're</c>
+
+00:00:51.490 --> 00:00:51.500 align:start position:0%
+workflows running. And even though we're
+ 
+
+00:00:51.500 --> 00:00:53.290 align:start position:0%
+workflows running. And even though we're
+showing<00:00:51.900><c> everything</c><00:00:52.300><c> in</c><00:00:52.400><c> Claude</c><00:00:52.800><c> code,</c><00:00:53.200><c> you</c>
+
+00:00:53.290 --> 00:00:53.300 align:start position:0%
+showing everything in Claude code, you
+ 
+
+00:00:53.300 --> 00:00:55.390 align:start position:0%
+showing everything in Claude code, you
+can<00:00:53.500><c> use</c><00:00:53.800><c> these</c><00:00:54.100><c> principles</c><00:00:54.700><c> with</c><00:00:54.900><c> whichever</c>
+
+00:00:55.390 --> 00:00:55.400 align:start position:0%
+can use these principles with whichever
+ 
+
+00:00:55.400 --> 00:00:57.490 align:start position:0%
+can use these principles with whichever
+agent<00:00:55.800><c> you</c><00:00:56.000><c> work</c><00:00:56.300><c> in.</c><00:00:56.800><c> This</c><00:00:56.985><c> [snorts]</c><00:00:57.000><c> section</c>
+
+00:00:57.490 --> 00:00:57.500 align:start position:0%
+agent you work in. This [snorts] section
+ 
+
+00:00:57.500 --> 00:00:59.290 align:start position:0%
+agent you work in. This [snorts] section
+is<00:00:57.700><c> only</c><00:00:58.000><c> for</c><00:00:58.100><c> those</c><00:00:58.400><c> who</c><00:00:58.600><c> don't</c><00:00:58.900><c> know</c><00:00:59.100><c> how</c>
+
+00:00:59.290 --> 00:00:59.300 align:start position:0%
+is only for those who don't know how
+ 
+
+00:00:59.300 --> 00:01:01.290 align:start position:0%
+is only for those who don't know how
+much<00:00:59.600><c> agents</c><00:01:00.000><c> matter</c><00:01:00.400><c> in</c><00:01:00.500><c> their</c><00:01:00.700><c> workflows.</c>
+
+00:01:01.290 --> 00:01:01.300 align:start position:0%
+much agents matter in their workflows.
+ 
+
+00:01:01.300 --> 00:01:02.990 align:start position:0%
+much agents matter in their workflows.
+So<00:01:01.400><c> if</c><00:01:01.600><c> you</c><00:01:01.700><c> already</c><00:01:02.100><c> know</c><00:01:02.400><c> this,</c><00:01:02.700><c> you</c><00:01:02.800><c> can</c>
+
+00:01:02.990 --> 00:01:03.000 align:start position:0%
+So if you already know this, you can
+ 
+
+00:01:03.000 --> 00:01:04.790 align:start position:0%
+So if you already know this, you can
+skip<00:01:03.200><c> ahead</c><00:01:03.500><c> to</c><00:01:03.700><c> the</c><00:01:03.800><c> first</c><00:01:04.100><c> tip</c><00:01:04.400><c> using</c><00:01:04.699><c> the</c>
+
+00:01:04.790 --> 00:01:04.800 align:start position:0%
+skip ahead to the first tip using the
+ 
+
+00:01:04.800 --> 00:01:07.090 align:start position:0%
+skip ahead to the first tip using the
+timestamps<00:01:05.500><c> in</c><00:01:05.600><c> the</c><00:01:05.800><c> description</c><00:01:06.400><c> below.</c><00:01:06.800><c> Sub</c>
+
+00:01:07.090 --> 00:01:07.100 align:start position:0%
+timestamps in the description below. Sub
+ 
+
+00:01:07.100 --> 00:01:09.190 align:start position:0%
+timestamps in the description below. Sub
+agents<00:01:07.500><c> are</c><00:01:07.600><c> part</c><00:01:07.800><c> of</c><00:01:08.000><c> almost</c><00:01:08.400><c> every</c><00:01:08.600><c> workflow</c>
+
+00:01:09.190 --> 00:01:09.200 align:start position:0%
+agents are part of almost every workflow
+ 
+
+00:01:09.200 --> 00:01:11.190 align:start position:0%
+agents are part of almost every workflow
+and<00:01:09.400><c> each</c><00:01:09.600><c> one</c><00:01:09.800><c> works</c><00:01:10.200><c> with</c><00:01:10.400><c> its</c><00:01:10.500><c> own</c><00:01:10.800><c> separate</c>
+
+00:01:11.190 --> 00:01:11.200 align:start position:0%
+and each one works with its own separate
+ 
+
+00:01:11.200 --> 00:01:12.990 align:start position:0%
+and each one works with its own separate
+memory.<00:01:11.700><c> That's</c><00:01:12.000><c> why</c><00:01:12.100><c> they're</c><00:01:12.400><c> perfect</c><00:01:12.800><c> for</c>
+
+00:01:12.990 --> 00:01:13.000 align:start position:0%
+memory. That's why they're perfect for
+ 
+
+00:01:13.000 --> 00:01:14.990 align:start position:0%
+memory. That's why they're perfect for
+tasks<00:01:13.600><c> with</c><00:01:13.800><c> lots</c><00:01:14.000><c> of</c><00:01:14.200><c> steps</c><00:01:14.600><c> that</c><00:01:14.700><c> can</c><00:01:14.900><c> be</c>
+
+00:01:14.990 --> 00:01:15.000 align:start position:0%
+tasks with lots of steps that can be
+ 
+
+00:01:15.000 --> 00:01:17.090 align:start position:0%
+tasks with lots of steps that can be
+split<00:01:15.400><c> off.</c><00:01:15.800><c> Now</c><00:01:16.000><c> Claude</c><00:01:16.300><c> code</c><00:01:16.700><c> and</c><00:01:16.800><c> other</c>
+
+00:01:17.090 --> 00:01:17.100 align:start position:0%
+split off. Now Claude code and other
+ 
+
+00:01:17.100 --> 00:01:18.890 align:start position:0%
+split off. Now Claude code and other
+agents<00:01:17.500><c> already</c><00:01:17.900><c> use</c><00:01:18.200><c> them</c><00:01:18.400><c> on</c><00:01:18.500><c> their</c><00:01:18.700><c> own</c>
+
+00:01:18.890 --> 00:01:18.900 align:start position:0%
+agents already use them on their own
+ 
+
+00:01:18.900 --> 00:01:20.690 align:start position:0%
+agents already use them on their own
+whenever<00:01:19.300><c> they</c><00:01:19.400><c> think</c><00:01:19.700><c> a</c><00:01:19.800><c> task</c><00:01:20.200><c> doesn't</c><00:01:20.500><c> need</c>
+
+00:01:20.690 --> 00:01:20.700 align:start position:0%
+whenever they think a task doesn't need
+ 
+
+00:01:20.700 --> 00:01:22.890 align:start position:0%
+whenever they think a task doesn't need
+the<00:01:20.800><c> whole</c><00:01:21.100><c> conversation.</c><00:01:21.900><c> Anthropic</c><00:01:22.400><c> itself</c>
+
+00:01:22.890 --> 00:01:22.900 align:start position:0%
+the whole conversation. Anthropic itself
+ 
+
+00:01:22.900 --> 00:01:24.990 align:start position:0%
+the whole conversation. Anthropic itself
+calls<00:01:23.200><c> sub</c><00:01:23.400><c> agents</c><00:01:23.800><c> a</c><00:01:23.900><c> core</c><00:01:24.300><c> part</c><00:01:24.700><c> of</c><00:01:24.800><c> how</c>
+
+00:01:24.990 --> 00:01:25.000 align:start position:0%
+calls sub agents a core part of how
+ 
+
+00:01:25.000 --> 00:01:26.790 align:start position:0%
+calls sub agents a core part of how
+workflows<00:01:25.600><c> are</c><00:01:25.700><c> built</c><00:01:26.200><c> and</c><00:01:26.300><c> says</c><00:01:26.600><c> they're</c>
+
+00:01:26.790 --> 00:01:26.800 align:start position:0%
+workflows are built and says they're
+ 
+
+00:01:26.800 --> 00:01:28.590 align:start position:0%
+workflows are built and says they're
+useful<00:01:27.200><c> for</c><00:01:27.400><c> reviewing</c><00:01:28.000><c> work</c><00:01:28.300><c> and</c><00:01:28.400><c> for</c>
+
+00:01:28.590 --> 00:01:28.600 align:start position:0%
+useful for reviewing work and for
+ 
+
+00:01:28.600 --> 00:01:30.790 align:start position:0%
+useful for reviewing work and for
+running<00:01:28.900><c> multiple</c><00:01:29.400><c> tasks</c><00:01:29.900><c> at</c><00:01:30.000><c> the</c><00:01:30.000><c> same</c><00:01:30.400><c> time.</c>
+
+00:01:30.790 --> 00:01:30.800 align:start position:0%
+running multiple tasks at the same time.
+ 
+
+00:01:30.800 --> 00:01:32.790 align:start position:0%
+running multiple tasks at the same time.
+We<00:01:30.900><c> use</c><00:01:31.100><c> them</c><00:01:31.300><c> a</c><00:01:31.400><c> lot</c><00:01:31.700><c> in</c><00:01:31.800><c> our</c><00:01:32.000><c> own</c><00:01:32.200><c> workflows</c>
+
+00:01:32.790 --> 00:01:32.800 align:start position:0%
+We use them a lot in our own workflows
+ 
+
+00:01:32.800 --> 00:01:34.690 align:start position:0%
+We use them a lot in our own workflows
+too<00:01:33.100><c> and</c><00:01:33.200><c> we've</c><00:01:33.400><c> shown</c><00:01:33.700><c> them</c><00:01:33.900><c> in</c><00:01:34.000><c> all</c><00:01:34.200><c> kinds</c><00:01:34.600><c> of</c>
+
+00:01:34.690 --> 00:01:34.700 align:start position:0%
+too and we've shown them in all kinds of
+ 
+
+00:01:34.700 --> 00:01:36.790 align:start position:0%
+too and we've shown them in all kinds of
+setups<00:01:35.100><c> in</c><00:01:35.200><c> our</c><00:01:35.300><c> previous</c><00:01:35.800><c> videos.</c><00:01:36.400><c> But</c><00:01:36.600><c> sub</c>
+
+00:01:36.790 --> 00:01:36.800 align:start position:0%
+setups in our previous videos. But sub
+ 
+
+00:01:36.800 --> 00:01:38.890 align:start position:0%
+setups in our previous videos. But sub
+agents<00:01:37.200><c> are</c><00:01:37.300><c> really</c><00:01:37.600><c> costly.</c><00:01:38.100><c> Any</c><00:01:38.400><c> workflow</c>
+
+00:01:38.890 --> 00:01:38.900 align:start position:0%
+agents are really costly. Any workflow
+ 
+
+00:01:38.900 --> 00:01:40.890 align:start position:0%
+agents are really costly. Any workflow
+that<00:01:39.100><c> leans</c><00:01:39.500><c> on</c><00:01:39.600><c> lots</c><00:01:39.900><c> of</c><00:01:40.000><c> them</c><00:01:40.300><c> burns</c><00:01:40.700><c> through</c>
+
+00:01:40.890 --> 00:01:40.900 align:start position:0%
+that leans on lots of them burns through
+ 
+
+00:01:40.900 --> 00:01:42.790 align:start position:0%
+that leans on lots of them burns through
+your<00:01:41.100><c> tokens</c><00:01:41.600><c> and</c><00:01:41.700><c> makes</c><00:01:42.000><c> you</c><00:01:42.100><c> hit</c><00:01:42.300><c> your</c><00:01:42.500><c> limit</c>
+
+00:01:42.790 --> 00:01:42.800 align:start position:0%
+your tokens and makes you hit your limit
+ 
+
+00:01:42.800 --> 00:01:44.890 align:start position:0%
+your tokens and makes you hit your limit
+way<00:01:43.000><c> faster,</c><00:01:43.600><c> which</c><00:01:43.800><c> is</c><00:01:44.000><c> why</c><00:01:44.200><c> the</c><00:01:44.400><c> way</c><00:01:44.600><c> you</c><00:01:44.700><c> set</c>
+
+00:01:44.890 --> 00:01:44.900 align:start position:0%
+way faster, which is why the way you set
+ 
+
+00:01:44.900 --> 00:01:46.890 align:start position:0%
+way faster, which is why the way you set
+them<00:01:45.100><c> up</c><00:01:45.300><c> matters</c><00:01:45.800><c> and</c><00:01:45.900><c> they</c><00:01:46.100><c> come</c><00:01:46.400><c> with</c><00:01:46.600><c> a</c><00:01:46.600><c> few</c>
+
+00:01:46.890 --> 00:01:46.900 align:start position:0%
+them up matters and they come with a few
+ 
+
+00:01:46.900 --> 00:01:48.890 align:start position:0%
+them up matters and they come with a few
+other<00:01:47.100><c> problems</c><00:01:47.600><c> too.</c><00:01:48.000><c> The</c><00:01:48.100><c> first</c><00:01:48.400><c> problem</c><00:01:48.800><c> is</c>
+
+00:01:48.890 --> 00:01:48.900 align:start position:0%
+other problems too. The first problem is
+ 
+
+00:01:48.900 --> 00:01:50.590 align:start position:0%
+other problems too. The first problem is
+that<00:01:49.200><c> every</c><00:01:49.400><c> sub</c><00:01:49.700><c> agent</c><00:01:50.000><c> starts</c><00:01:50.400><c> from</c>
+
+00:01:50.590 --> 00:01:50.600 align:start position:0%
+that every sub agent starts from
+ 
+
+00:01:50.600 --> 00:01:51.790 align:start position:0%
+that every sub agent starts from
+scratch.<00:01:51.100><c> It</c><00:01:51.200><c> doesn't</c><00:01:51.500><c> see</c><00:01:51.700><c> your</c>
+
+00:01:51.790 --> 00:01:51.800 align:start position:0%
+scratch. It doesn't see your
+ 
+
+00:01:51.800 --> 00:01:53.690 align:start position:0%
+scratch. It doesn't see your
+conversation<00:01:52.600><c> or</c><00:01:52.800><c> the</c><00:01:52.900><c> files</c><00:01:53.300><c> your</c><00:01:53.400><c> main</c>
+
+00:01:53.690 --> 00:01:53.700 align:start position:0%
+conversation or the files your main
+ 
+
+00:01:53.700 --> 00:01:55.690 align:start position:0%
+conversation or the files your main
+session<00:01:54.000><c> has</c><00:01:54.200><c> already</c><00:01:54.600><c> read.</c><00:01:55.000><c> All</c><00:01:55.200><c> it</c><00:01:55.300><c> gets</c><00:01:55.600><c> is</c>
+
+00:01:55.690 --> 00:01:55.700 align:start position:0%
+session has already read. All it gets is
+ 
+
+00:01:55.700 --> 00:01:57.890 align:start position:0%
+session has already read. All it gets is
+a<00:01:55.800><c> short</c><00:01:56.200><c> prompt</c><00:01:56.600><c> from</c><00:01:56.800><c> Claude</c><00:01:57.100><c> about</c><00:01:57.300><c> the</c><00:01:57.400><c> job</c>
+
+00:01:57.890 --> 00:01:57.900 align:start position:0%
+a short prompt from Claude about the job
+ 
+
+00:01:57.900 --> 00:01:59.390 align:start position:0%
+a short prompt from Claude about the job
+and<00:01:58.000><c> then</c><00:01:58.100><c> it</c><00:01:58.200><c> has</c><00:01:58.400><c> to</c><00:01:58.600><c> load</c><00:01:58.800><c> your</c><00:01:59.000><c> project</c>
+
+00:01:59.390 --> 00:01:59.400 align:start position:0%
+and then it has to load your project
+ 
+
+00:01:59.400 --> 00:02:01.582 align:start position:0%
+and then it has to load your project
+rules<00:01:59.892><c> read</c><00:02:00.192><c> the</c><00:02:00.292><c> files</c><00:02:00.692><c> all</c><00:02:00.892><c> over</c><00:02:01.092><c> again.</c>
+
+00:02:01.582 --> 00:02:01.592 align:start position:0%
+rules read the files all over again.
+ 
+
+00:02:01.592 --> 00:02:03.582 align:start position:0%
+rules read the files all over again.
+Starting<00:02:01.992><c> fresh</c><00:02:02.292><c> sounds</c><00:02:02.692><c> like</c><00:02:02.892><c> a</c><00:02:02.892><c> good</c><00:02:03.192><c> thing,</c>
+
+00:02:03.582 --> 00:02:03.592 align:start position:0%
+Starting fresh sounds like a good thing,
+ 
+
+00:02:03.592 --> 00:02:05.382 align:start position:0%
+Starting fresh sounds like a good thing,
+but<00:02:03.692><c> it</c><00:02:03.792><c> becomes</c><00:02:04.192><c> a</c><00:02:04.292><c> problem</c><00:02:04.892><c> when</c><00:02:04.992><c> a</c><00:02:05.092><c> new</c>
+
+00:02:05.382 --> 00:02:05.392 align:start position:0%
+but it becomes a problem when a new
+ 
+
+00:02:05.392 --> 00:02:07.382 align:start position:0%
+but it becomes a problem when a new
+agent<00:02:05.692><c> has</c><00:02:05.892><c> to</c><00:02:05.992><c> read</c><00:02:06.292><c> the</c><00:02:06.292><c> same</c><00:02:06.692><c> files</c><00:02:07.192><c> your</c>
+
+00:02:07.382 --> 00:02:07.392 align:start position:0%
+agent has to read the same files your
+ 
+
+00:02:07.392 --> 00:02:09.282 align:start position:0%
+agent has to read the same files your
+main<00:02:07.692><c> session</c><00:02:08.092><c> already</c><00:02:08.492><c> went</c><00:02:08.792><c> through</c><00:02:09.092><c> and</c>
+
+00:02:09.282 --> 00:02:09.292 align:start position:0%
+main session already went through and
+ 
+
+00:02:09.292 --> 00:02:11.282 align:start position:0%
+main session already went through and
+all<00:02:09.492><c> of</c><00:02:09.592><c> that</c><00:02:09.892><c> counts</c><00:02:10.292><c> towards</c><00:02:10.692><c> your</c><00:02:10.892><c> usage</c>
+
+00:02:11.282 --> 00:02:11.292 align:start position:0%
+all of that counts towards your usage
+ 
+
+00:02:11.292 --> 00:02:12.982 align:start position:0%
+all of that counts towards your usage
+again.<00:02:11.692><c> The</c><00:02:11.792><c> second</c><00:02:12.092><c> problem</c><00:02:12.492><c> is</c><00:02:12.692><c> with</c><00:02:12.792><c> what</c>
+
+00:02:12.982 --> 00:02:12.992 align:start position:0%
+again. The second problem is with what
+ 
+
+00:02:12.992 --> 00:02:14.682 align:start position:0%
+again. The second problem is with what
+comes<00:02:13.292><c> back</c><00:02:13.592><c> from</c><00:02:13.792><c> your</c><00:02:13.892><c> sub</c><00:02:14.192><c> agent.</c><00:02:14.592><c> Your</c>
+
+00:02:14.682 --> 00:02:14.692 align:start position:0%
+comes back from your sub agent. Your
+ 
+
+00:02:14.692 --> 00:02:16.882 align:start position:0%
+comes back from your sub agent. Your
+main<00:02:15.092><c> session</c><00:02:15.492><c> only</c><00:02:15.792><c> gets</c><00:02:16.092><c> a</c><00:02:16.092><c> summary</c><00:02:16.592><c> of</c><00:02:16.792><c> what</c>
+
+00:02:16.882 --> 00:02:16.892 align:start position:0%
+main session only gets a summary of what
+ 
+
+00:02:16.892 --> 00:02:18.782 align:start position:0%
+main session only gets a summary of what
+the<00:02:16.992><c> sub</c><00:02:17.292><c> agent</c><00:02:17.592><c> did</c><00:02:17.892><c> and</c><00:02:18.092><c> most</c><00:02:18.292><c> of</c><00:02:18.392><c> the</c><00:02:18.492><c> time</c>
+
+00:02:18.782 --> 00:02:18.792 align:start position:0%
+the sub agent did and most of the time
+ 
+
+00:02:18.792 --> 00:02:20.782 align:start position:0%
+the sub agent did and most of the time
+that's<00:02:19.092><c> exactly</c><00:02:19.592><c> what</c><00:02:19.892><c> you</c><00:02:19.992><c> need.</c><00:02:20.292><c> If</c><00:02:20.392><c> a</c><00:02:20.492><c> sub</c>
+
+00:02:20.782 --> 00:02:20.792 align:start position:0%
+that's exactly what you need. If a sub
+ 
+
+00:02:20.792 --> 00:02:22.482 align:start position:0%
+that's exactly what you need. If a sub
+agent<00:02:21.092><c> does</c><00:02:21.292><c> a</c><00:02:21.392><c> lot</c><00:02:21.592><c> of</c><00:02:21.692><c> work,</c><00:02:22.092><c> your</c><00:02:22.192><c> main</c>
+
+00:02:22.482 --> 00:02:22.492 align:start position:0%
+agent does a lot of work, your main
+ 
+
+00:02:22.492 --> 00:02:24.382 align:start position:0%
+agent does a lot of work, your main
+session<00:02:22.892><c> doesn't</c><00:02:23.292><c> need</c><00:02:23.492><c> all</c><00:02:23.792><c> of</c><00:02:23.892><c> it</c><00:02:24.092><c> because</c>
+
+00:02:24.382 --> 00:02:24.392 align:start position:0%
+session doesn't need all of it because
+ 
+
+00:02:24.392 --> 00:02:26.082 align:start position:0%
+session doesn't need all of it because
+it<00:02:24.492><c> only</c><00:02:24.692><c> needs</c><00:02:25.092><c> the</c><00:02:25.192><c> answer.</c><00:02:25.692><c> But</c><00:02:25.792><c> that</c>
+
+00:02:26.082 --> 00:02:26.092 align:start position:0%
+it only needs the answer. But that
+ 
+
+00:02:26.092 --> 00:02:27.982 align:start position:0%
+it only needs the answer. But that
+summary<00:02:26.392><c> becomes</c><00:02:26.892><c> a</c><00:02:26.892><c> problem</c><00:02:27.392><c> when</c><00:02:27.492><c> the</c><00:02:27.592><c> next</c>
+
+00:02:27.982 --> 00:02:27.992 align:start position:0%
+summary becomes a problem when the next
+ 
+
+00:02:27.992 --> 00:02:29.882 align:start position:0%
+summary becomes a problem when the next
+agent<00:02:28.392><c> needs</c><00:02:28.692><c> the</c><00:02:28.792><c> actual</c><00:02:29.292><c> work.</c><00:02:29.692><c> If</c><00:02:29.792><c> you</c>
+
+00:02:29.882 --> 00:02:29.892 align:start position:0%
+agent needs the actual work. If you
+ 
+
+00:02:29.892 --> 00:02:32.082 align:start position:0%
+agent needs the actual work. If you
+split<00:02:30.292><c> one</c><00:02:30.492><c> job</c><00:02:30.792><c> into</c><00:02:30.992><c> steps</c><00:02:31.392><c> and</c><00:02:31.592><c> give</c><00:02:31.792><c> each</c>
+
+00:02:32.082 --> 00:02:32.092 align:start position:0%
+split one job into steps and give each
+ 
+
+00:02:32.092 --> 00:02:34.482 align:start position:0%
+split one job into steps and give each
+step<00:02:32.392><c> its</c><00:02:32.592><c> own</c><00:02:32.792><c> sub</c><00:02:33.092><c> agent,</c><00:02:33.492><c> every</c><00:02:33.792><c> step</c><00:02:34.192><c> only</c>
+
+00:02:34.482 --> 00:02:34.492 align:start position:0%
+step its own sub agent, every step only
+ 
+
+00:02:34.492 --> 00:02:36.482 align:start position:0%
+step its own sub agent, every step only
+gets<00:02:34.692><c> a</c><00:02:34.792><c> summary</c><00:02:35.192><c> of</c><00:02:35.292><c> the</c><00:02:35.392><c> one</c><00:02:35.692><c> before</c><00:02:36.092><c> it.</c><00:02:36.292><c> So</c>
+
+00:02:36.482 --> 00:02:36.492 align:start position:0%
+gets a summary of the one before it. So
+ 
+
+00:02:36.492 --> 00:02:38.582 align:start position:0%
+gets a summary of the one before it. So
+a bit<00:02:36.692><c> of</c><00:02:36.792><c> detail</c><00:02:37.292><c> gets</c><00:02:37.492><c> lost</c><00:02:37.992><c> each</c><00:02:38.192><c> time</c><00:02:38.492><c> the</c>
+
+00:02:38.582 --> 00:02:38.592 align:start position:0%
+a bit of detail gets lost each time the
+ 
+
+00:02:38.592 --> 00:02:40.682 align:start position:0%
+a bit of detail gets lost each time the
+work<00:02:38.892><c> is</c><00:02:38.992><c> passed</c><00:02:39.392><c> on.</c><00:02:39.692><c> Anthropic</c><00:02:40.292><c> compares</c>
+
+00:02:40.682 --> 00:02:40.692 align:start position:0%
+work is passed on. Anthropic compares
+ 
+
+00:02:40.692 --> 00:02:42.382 align:start position:0%
+work is passed on. Anthropic compares
+this<00:02:40.892><c> to</c><00:02:41.092><c> a</c><00:02:41.092><c> game</c><00:02:41.392><c> of</c><00:02:41.492><c> telephone</c><00:02:42.192><c> where</c><00:02:42.292><c> your</c>
+
+00:02:42.382 --> 00:02:42.392 align:start position:0%
+this to a game of telephone where your
+ 
+
+00:02:42.392 --> 00:02:44.482 align:start position:0%
+this to a game of telephone where your
+main<00:02:42.692><c> agent</c><00:02:43.092><c> carries</c><00:02:43.492><c> the</c><00:02:43.592><c> message</c><00:02:43.992><c> from</c><00:02:44.292><c> one</c>
+
+00:02:44.482 --> 00:02:44.492 align:start position:0%
+main agent carries the message from one
+ 
+
+00:02:44.492 --> 00:02:46.582 align:start position:0%
+main agent carries the message from one
+agent<00:02:44.892><c> to</c><00:02:44.992><c> the</c><00:02:45.092><c> next</c><00:02:45.592><c> and</c><00:02:45.692><c> your</c><00:02:45.792><c> main</c><00:02:46.092><c> session</c>
+
+00:02:46.582 --> 00:02:46.592 align:start position:0%
+agent to the next and your main session
+ 
+
+00:02:46.592 --> 00:02:48.482 align:start position:0%
+agent to the next and your main session
+can<00:02:46.792><c> only</c><00:02:47.092><c> put</c><00:02:47.292><c> together</c><00:02:47.692><c> the</c><00:02:47.892><c> results</c><00:02:48.292><c> that</c>
+
+00:02:48.482 --> 00:02:48.492 align:start position:0%
+can only put together the results that
+ 
+
+00:02:48.492 --> 00:02:50.382 align:start position:0%
+can only put together the results that
+came<00:02:48.792><c> back</c><00:02:48.992><c> to</c><00:02:49.192><c> it,</c><00:02:49.292><c> so</c><00:02:49.492><c> it</c><00:02:49.592><c> never</c><00:02:49.892><c> sees</c><00:02:50.292><c> the</c>
+
+00:02:50.382 --> 00:02:50.392 align:start position:0%
+came back to it, so it never sees the
+ 
+
+00:02:50.392 --> 00:02:52.482 align:start position:0%
+came back to it, so it never sees the
+full<00:02:50.792><c> picture</c><00:02:51.192><c> it</c><00:02:51.292><c> would</c><00:02:51.392><c> have</c><00:02:51.592><c> had</c><00:02:51.892><c> if</c><00:02:52.092><c> it</c><00:02:52.192><c> did</c>
+
+00:02:52.482 --> 00:02:52.492 align:start position:0%
+full picture it would have had if it did
+ 
+
+00:02:52.492 --> 00:02:54.582 align:start position:0%
+full picture it would have had if it did
+every<00:02:52.792><c> step</c><00:02:53.092><c> itself.</c><00:02:53.692><c> The</c><00:02:53.792><c> third</c><00:02:54.092><c> problem</c><00:02:54.492><c> is</c>
+
+00:02:54.582 --> 00:02:54.592 align:start position:0%
+every step itself. The third problem is
+ 
+
+00:02:54.592 --> 00:02:56.882 align:start position:0%
+every step itself. The third problem is
+that<00:02:54.792><c> custom</c><00:02:55.292><c> agents</c><00:02:55.692><c> pile</c><00:02:56.092><c> up.</c><00:02:56.292><c> Every</c><00:02:56.492><c> time</c><00:02:56.792><c> a</c>
+
+00:02:56.882 --> 00:02:56.892 align:start position:0%
+that custom agents pile up. Every time a
+ 
+
+00:02:56.892 --> 00:02:58.782 align:start position:0%
+that custom agents pile up. Every time a
+job<00:02:57.192><c> feels</c><00:02:57.492><c> a</c><00:02:57.492><c> little</c><00:02:57.792><c> different,</c><00:02:58.292><c> it's</c><00:02:58.492><c> easy</c>
+
+00:02:58.782 --> 00:02:58.792 align:start position:0%
+job feels a little different, it's easy
+ 
+
+00:02:58.792 --> 00:03:00.782 align:start position:0%
+job feels a little different, it's easy
+to<00:02:58.892><c> make</c><00:02:59.192><c> a</c><00:02:59.192><c> new</c><00:02:59.392><c> one</c><00:02:59.592><c> for</c><00:02:59.892><c> it</c><00:03:00.092><c> and</c><00:03:00.292><c> over</c><00:03:00.492><c> time</c>
+
+00:03:00.782 --> 00:03:00.792 align:start position:0%
+to make a new one for it and over time
+ 
+
+00:03:00.792 --> 00:03:02.482 align:start position:0%
+to make a new one for it and over time
+you<00:03:00.992><c> end</c><00:03:01.092><c> up</c><00:03:01.292><c> with</c><00:03:01.392><c> lots</c><00:03:01.692><c> of</c><00:03:01.792><c> agents</c><00:03:02.192><c> doing</c>
+
+00:03:02.482 --> 00:03:02.492 align:start position:0%
+you end up with lots of agents doing
+ 
+
+00:03:02.492 --> 00:03:04.282 align:start position:0%
+you end up with lots of agents doing
+almost<00:03:02.892><c> the</c><00:03:02.992><c> same</c><00:03:03.292><c> work,</c><00:03:03.592><c> which</c><00:03:03.792><c> Anthropic</c>
+
+00:03:04.282 --> 00:03:04.292 align:start position:0%
+almost the same work, which Anthropic
+ 
+
+00:03:04.292 --> 00:03:06.182 align:start position:0%
+almost the same work, which Anthropic
+calls<00:03:04.692><c> agent</c><00:03:04.992><c> sprawl.</c><00:03:05.492><c> That's</c><00:03:05.692><c> a</c><00:03:05.792><c> problem</c>
+
+00:03:06.182 --> 00:03:06.192 align:start position:0%
+calls agent sprawl. That's a problem
+ 
+
+00:03:06.192 --> 00:03:08.182 align:start position:0%
+calls agent sprawl. That's a problem
+because<00:03:06.592><c> Claude</c><00:03:06.992><c> reads</c><00:03:07.392><c> their</c><00:03:07.492><c> descriptions</c>
+
+00:03:08.182 --> 00:03:08.192 align:start position:0%
+because Claude reads their descriptions
+ 
+
+00:03:08.192 --> 00:03:10.482 align:start position:0%
+because Claude reads their descriptions
+to<00:03:08.392><c> pick</c><00:03:08.692><c> which</c><00:03:08.892><c> one</c><00:03:09.192><c> to</c><00:03:09.292><c> use,</c><00:03:09.692><c> so</c><00:03:09.892><c> when</c><00:03:10.092><c> two</c><00:03:10.292><c> of</c>
+
+00:03:10.482 --> 00:03:10.492 align:start position:0%
+to pick which one to use, so when two of
+ 
+
+00:03:10.492 --> 00:03:12.482 align:start position:0%
+to pick which one to use, so when two of
+them<00:03:10.692><c> sound</c><00:03:10.992><c> alike,</c><00:03:11.392><c> it</c><00:03:11.492><c> can</c><00:03:11.692><c> give</c><00:03:11.992><c> your</c><00:03:12.192><c> job</c>
+
+00:03:12.482 --> 00:03:12.492 align:start position:0%
+them sound alike, it can give your job
+ 
+
+00:03:12.492 --> 00:03:14.382 align:start position:0%
+them sound alike, it can give your job
+to<00:03:12.592><c> the</c><00:03:12.692><c> wrong</c><00:03:13.092><c> one.</c><00:03:13.392><c> And</c><00:03:13.492><c> the</c><00:03:13.592><c> fourth</c><00:03:13.992><c> problem</c>
+
+00:03:14.382 --> 00:03:14.392 align:start position:0%
+to the wrong one. And the fourth problem
+ 
+
+00:03:14.392 --> 00:03:16.382 align:start position:0%
+to the wrong one. And the fourth problem
+is<00:03:14.492><c> that</c><00:03:14.692><c> every</c><00:03:14.992><c> time</c><00:03:15.392><c> work</c><00:03:15.592><c> is</c><00:03:15.792><c> passed</c><00:03:16.192><c> from</c>
+
+00:03:16.382 --> 00:03:16.392 align:start position:0%
+is that every time work is passed from
+ 
+
+00:03:16.392 --> 00:03:18.182 align:start position:0%
+is that every time work is passed from
+one<00:03:16.592><c> agent</c><00:03:16.992><c> to</c><00:03:17.092><c> another,</c><00:03:17.492><c> your</c><00:03:17.692><c> workflow</c>
+
+00:03:18.182 --> 00:03:18.192 align:start position:0%
+one agent to another, your workflow
+ 
+
+00:03:18.192 --> 00:03:20.582 align:start position:0%
+one agent to another, your workflow
+slows<00:03:18.592><c> down.</c><00:03:19.092><c> One</c><00:03:19.292><c> of</c><00:03:19.392><c> Anthropic's</c><00:03:19.992><c> customers</c>
+
+00:03:20.582 --> 00:03:20.592 align:start position:0%
+slows down. One of Anthropic's customers
+ 
+
+00:03:20.592 --> 00:03:22.482 align:start position:0%
+slows down. One of Anthropic's customers
+tested<00:03:20.992><c> their</c><00:03:21.092><c> setup</c><00:03:21.492><c> with</c><00:03:21.692><c> lots</c><00:03:21.992><c> of</c><00:03:22.092><c> agents</c>
+
+00:03:22.482 --> 00:03:22.492 align:start position:0%
+tested their setup with lots of agents
+ 
+
+00:03:22.492 --> 00:03:24.282 align:start position:0%
+tested their setup with lots of agents
+against<00:03:22.792><c> a</c><00:03:22.892><c> single</c><00:03:23.292><c> agent</c><00:03:23.792><c> and</c><00:03:23.892><c> the</c><00:03:23.992><c> single</c>
+
+00:03:24.282 --> 00:03:24.292 align:start position:0%
+against a single agent and the single
+ 
+
+00:03:24.292 --> 00:03:26.282 align:start position:0%
+against a single agent and the single
+agent<00:03:24.692><c> ran</c><00:03:24.892><c> about</c><00:03:25.292><c> twice</c><00:03:25.492><c> as</c><00:03:25.692><c> fast</c><00:03:26.192><c> and</c>
+
+00:03:26.282 --> 00:03:26.292 align:start position:0%
+agent ran about twice as fast and
+ 
+
+00:03:26.292 --> 00:03:28.182 align:start position:0%
+agent ran about twice as fast and
+Anthropic's<00:03:26.892><c> team</c><00:03:27.192><c> saw</c><00:03:27.392><c> the</c><00:03:27.492><c> same</c><00:03:27.892><c> thing</c>
+
+00:03:28.182 --> 00:03:28.192 align:start position:0%
+Anthropic's team saw the same thing
+ 
+
+00:03:28.192 --> 00:03:30.382 align:start position:0%
+Anthropic's team saw the same thing
+across<00:03:28.592><c> several</c><00:03:28.892><c> companies.</c><00:03:29.592><c> One</c><00:03:29.792><c> main</c><00:03:30.092><c> agent</c>
+
+00:03:30.382 --> 00:03:30.392 align:start position:0%
+across several companies. One main agent
+ 
+
+00:03:30.392 --> 00:03:32.282 align:start position:0%
+across several companies. One main agent
+that<00:03:30.592><c> was</c><00:03:30.692><c> set</c><00:03:30.892><c> up</c><00:03:31.092><c> properly</c><00:03:31.692><c> usually</c><00:03:32.092><c> did</c>
+
+00:03:32.282 --> 00:03:32.292 align:start position:0%
+that was set up properly usually did
+ 
+
+00:03:32.292 --> 00:03:34.082 align:start position:0%
+that was set up properly usually did
+better<00:03:32.592><c> than</c><00:03:32.692><c> a</c><00:03:32.792><c> setup</c><00:03:33.292><c> full</c><00:03:33.492><c> of</c><00:03:33.592><c> badly</c>
+
+00:03:34.082 --> 00:03:34.092 align:start position:0%
+better than a setup full of badly
+ 
+
+00:03:34.092 --> 00:03:36.082 align:start position:0%
+better than a setup full of badly
+managed<00:03:34.492><c> sub</c><00:03:34.692><c> agents</c><00:03:35.092><c> and</c><00:03:35.292><c> it</c><00:03:35.392><c> often</c><00:03:35.692><c> costs</c>
+
+00:03:36.082 --> 00:03:36.092 align:start position:0%
+managed sub agents and it often costs
+ 
+
+00:03:36.092 --> 00:03:38.182 align:start position:0%
+managed sub agents and it often costs
+less<00:03:36.392><c> too.</c><00:03:36.692><c> That's</c><00:03:36.892><c> exactly</c><00:03:37.492><c> why</c><00:03:37.692><c> the</c><00:03:37.792><c> setup</c>
+
+00:03:38.182 --> 00:03:38.192 align:start position:0%
+less too. That's exactly why the setup
+ 
+
+00:03:38.192 --> 00:03:40.182 align:start position:0%
+less too. That's exactly why the setup
+matters<00:03:38.592><c> so</c><00:03:38.792><c> much.</c><00:03:39.192><c> But</c><00:03:39.292><c> before</c><00:03:39.692><c> we</c><00:03:39.792><c> move</c><00:03:39.992><c> to</c>
+
+00:03:40.182 --> 00:03:40.192 align:start position:0%
+matters so much. But before we move to
+ 
+
+00:03:40.192 --> 00:03:41.882 align:start position:0%
+matters so much. But before we move to
+the<00:03:40.292><c> first</c><00:03:40.592><c> tip,</c><00:03:40.892><c> let's</c><00:03:41.092><c> have</c><00:03:41.192><c> a</c><00:03:41.292><c> word</c><00:03:41.592><c> by</c><00:03:41.792><c> our</c>
+
+00:03:41.882 --> 00:03:41.892 align:start position:0%
+the first tip, let's have a word by our
+ 
+
+00:03:41.892 --> 00:03:44.282 align:start position:0%
+the first tip, let's have a word by our
+sponsor,<00:03:42.592><c> Stape.</c><00:03:43.192><c> You</c><00:03:43.292><c> ship</c><00:03:43.592><c> the</c><00:03:43.792><c> app</c><00:03:44.092><c> and</c>
+
+00:03:44.282 --> 00:03:44.292 align:start position:0%
+sponsor, Stape. You ship the app and
+ 
+
+00:03:44.292 --> 00:03:45.582 align:start position:0%
+sponsor, Stape. You ship the app and
+then<00:03:44.392><c> you</c><00:03:44.492><c> need</c><00:03:44.692><c> to</c><00:03:44.792><c> know</c><00:03:45.092><c> what</c><00:03:45.292><c> people</c>
+
+00:03:45.582 --> 00:03:45.592 align:start position:0%
+then you need to know what people
+ 
+
+00:03:45.592 --> 00:03:47.782 align:start position:0%
+then you need to know what people
+actually<00:03:46.092><c> do</c><00:03:46.292><c> inside</c><00:03:46.692><c> it,</c><00:03:46.892><c> so</c><00:03:46.992><c> you</c><00:03:47.192><c> open</c><00:03:47.492><c> Tag</c>
+
+00:03:47.782 --> 00:03:47.792 align:start position:0%
+actually do inside it, so you open Tag
+ 
+
+00:03:47.792 --> 00:03:49.582 align:start position:0%
+actually do inside it, so you open Tag
+Manager<00:03:48.392><c> and</c><00:03:48.492><c> suddenly</c><00:03:48.992><c> you're</c><00:03:49.092><c> clicking</c>
+
+00:03:49.582 --> 00:03:49.592 align:start position:0%
+Manager and suddenly you're clicking
+ 
+
+00:03:49.592 --> 00:03:51.682 align:start position:0%
+Manager and suddenly you're clicking
+through<00:03:49.792><c> tags</c><00:03:50.292><c> and</c><00:03:50.392><c> triggers</c><00:03:50.892><c> and</c><00:03:50.992><c> variables,</c>
+
+00:03:51.682 --> 00:03:51.692 align:start position:0%
+through tags and triggers and variables,
+ 
+
+00:03:51.692 --> 00:03:53.482 align:start position:0%
+through tags and triggers and variables,
+guessing<00:03:52.092><c> at</c><00:03:52.192><c> the</c><00:03:52.292><c> one</c><00:03:52.592><c> setting</c><00:03:52.992><c> that</c><00:03:53.192><c> makes</c><00:03:53.492><c> a</c>
+
+00:03:53.482 --> 00:03:53.492 align:start position:0%
+guessing at the one setting that makes a
+ 
+
+00:03:53.492 --> 00:03:55.882 align:start position:0%
+guessing at the one setting that makes a
+conversion<00:03:54.092><c> show</c><00:03:54.392><c> up.</c><00:03:54.592><c> Stape</c><00:03:55.092><c> built</c><00:03:55.292><c> a</c><00:03:55.392><c> free</c>
+
+00:03:55.882 --> 00:03:55.892 align:start position:0%
+conversion show up. Stape built a free
+ 
+
+00:03:55.892 --> 00:03:58.482 align:start position:0%
+conversion show up. Stape built a free
+open<00:03:56.192><c> source</c><00:03:56.592><c> Google</c><00:03:56.992><c> Tag</c><00:03:57.292><c> Manager</c><00:03:57.792><c> MCP</c>
+
+00:03:58.482 --> 00:03:58.492 align:start position:0%
+open source Google Tag Manager MCP
+ 
+
+00:03:58.492 --> 00:04:00.382 align:start position:0%
+open source Google Tag Manager MCP
+server<00:03:58.992><c> and</c><00:03:59.092><c> it</c><00:03:59.192><c> took</c><00:03:59.492><c> one</c><00:03:59.692><c> command</c><00:04:00.192><c> and</c><00:04:00.292><c> a</c>
+
+00:04:00.382 --> 00:04:00.392 align:start position:0%
+server and it took one command and a
+ 
+
+00:04:00.392 --> 00:04:02.182 align:start position:0%
+server and it took one command and a
+quick<00:04:00.692><c> sign</c><00:04:00.992><c> in</c><00:04:01.092><c> to</c><00:04:01.192><c> connect</c><00:04:01.592><c> it</c><00:04:01.692><c> to</c><00:04:01.892><c> Claude</c>
+
+00:04:02.182 --> 00:04:02.192 align:start position:0%
+quick sign in to connect it to Claude
+ 
+
+00:04:02.192 --> 00:04:04.484 align:start position:0%
+quick sign in to connect it to Claude
+code.<00:04:02.694><c> We</c><00:04:02.794><c> pointed</c><00:04:03.194><c> it</c><00:04:03.294><c> at</c><00:04:03.494><c> our</c><00:04:03.594><c> container</c><00:04:04.294><c> and</c>
+
+00:04:04.484 --> 00:04:04.494 align:start position:0%
+code. We pointed it at our container and
+ 
+
+00:04:04.494 --> 00:04:06.084 align:start position:0%
+code. We pointed it at our container and
+asked<00:04:04.794><c> for</c><00:04:04.894><c> what</c><00:04:05.094><c> we</c><00:04:05.294><c> needed</c><00:04:05.694><c> in</c><00:04:05.794><c> plain</c>
+
+00:04:06.084 --> 00:04:06.094 align:start position:0%
+asked for what we needed in plain
+ 
+
+00:04:06.094 --> 00:04:08.184 align:start position:0%
+asked for what we needed in plain
+English.<00:04:06.594><c> It</c><00:04:06.694><c> read</c><00:04:06.894><c> the</c><00:04:07.094><c> tags,</c><00:04:07.594><c> triggers,</c><00:04:07.994><c> and</c>
+
+00:04:08.184 --> 00:04:08.194 align:start position:0%
+English. It read the tags, triggers, and
+ 
+
+00:04:08.194 --> 00:04:10.084 align:start position:0%
+English. It read the tags, triggers, and
+variables<00:04:08.794><c> already</c><00:04:09.094><c> in</c><00:04:09.294><c> there,</c><00:04:09.694><c> then</c><00:04:09.794><c> built</c>
+
+00:04:10.084 --> 00:04:10.094 align:start position:0%
+variables already in there, then built
+ 
+
+00:04:10.094 --> 00:04:11.884 align:start position:0%
+variables already in there, then built
+the<00:04:10.194><c> ones</c><00:04:10.594><c> we</c><00:04:10.694><c> were</c><00:04:10.794><c> missing</c><00:04:11.294><c> in</c><00:04:11.394><c> a</c><00:04:11.494><c> separate</c>
+
+00:04:11.884 --> 00:04:11.894 align:start position:0%
+the ones we were missing in a separate
+ 
+
+00:04:11.894 --> 00:04:13.884 align:start position:0%
+the ones we were missing in a separate
+workspace<00:04:12.494><c> without</c><00:04:12.894><c> publishing</c><00:04:13.394><c> anything.</c>
+
+00:04:13.884 --> 00:04:13.894 align:start position:0%
+workspace without publishing anything.
+ 
+
+00:04:13.894 --> 00:04:15.384 align:start position:0%
+workspace without publishing anything.
+That<00:04:14.194><c> took</c><00:04:14.394><c> care</c><00:04:14.594><c> of</c><00:04:14.694><c> the</c><00:04:14.894><c> clicking</c><00:04:15.294><c> that</c>
+
+00:04:15.384 --> 00:04:15.394 align:start position:0%
+That took care of the clicking that
+ 
+
+00:04:15.394 --> 00:04:17.284 align:start position:0%
+That took care of the clicking that
+usually<00:04:15.894><c> eats</c><00:04:16.194><c> an</c><00:04:16.294><c> afternoon.</c><00:04:16.894><c> Then</c><00:04:17.094><c> we</c>
+
+00:04:17.284 --> 00:04:17.294 align:start position:0%
+usually eats an afternoon. Then we
+ 
+
+00:04:17.294 --> 00:04:19.484 align:start position:0%
+usually eats an afternoon. Then we
+opened<00:04:17.694><c> preview</c><00:04:18.094><c> mode,</c><00:04:18.494><c> checked</c><00:04:18.794><c> each</c><00:04:19.094><c> tag</c>
+
+00:04:19.484 --> 00:04:19.494 align:start position:0%
+opened preview mode, checked each tag
+ 
+
+00:04:19.494 --> 00:04:21.384 align:start position:0%
+opened preview mode, checked each tag
+fired<00:04:19.794><c> on</c><00:04:19.994><c> our</c><00:04:20.094><c> site,</c><00:04:20.494><c> and</c><00:04:20.694><c> published</c><00:04:21.094><c> only</c>
+
+00:04:21.384 --> 00:04:21.394 align:start position:0%
+fired on our site, and published only
+ 
+
+00:04:21.394 --> 00:04:23.084 align:start position:0%
+fired on our site, and published only
+when<00:04:21.594><c> we</c><00:04:21.694><c> were</c><00:04:21.894><c> happy.</c><00:04:22.394><c> Once</c><00:04:22.594><c> the</c><00:04:22.694><c> data's</c>
+
+00:04:23.084 --> 00:04:23.094 align:start position:0%
+when we were happy. Once the data's
+ 
+
+00:04:23.094 --> 00:04:25.484 align:start position:0%
+when we were happy. Once the data's
+coming<00:04:23.394><c> in,</c><00:04:23.694><c> Stape's</c><00:04:24.194><c> free</c><00:04:24.594><c> Google</c><00:04:24.894><c> Analytics</c>
+
+00:04:25.484 --> 00:04:25.494 align:start position:0%
+coming in, Stape's free Google Analytics
+ 
+
+00:04:25.494 --> 00:04:28.984 align:start position:0%
+coming in, Stape's free Google Analytics
+4<00:04:25.894><c> and</c><00:04:26.094><c> Google</c><00:04:26.494><c> Ads</c><00:04:26.894><c> MCP</c><00:04:27.594><c> servers</c><00:04:28.194><c> let</c><00:04:28.494><c> you</c><00:04:28.594><c> ask</c>
+
+00:04:28.984 --> 00:04:28.994 align:start position:0%
+4 and Google Ads MCP servers let you ask
+ 
+
+00:04:28.994 --> 00:04:31.284 align:start position:0%
+4 and Google Ads MCP servers let you ask
+how<00:04:29.194><c> signups</c><00:04:29.794><c> are</c><00:04:29.894><c> doing</c><00:04:30.394><c> and</c><00:04:30.494><c> which</c><00:04:30.694><c> campaign</c>
+
+00:04:31.284 --> 00:04:31.294 align:start position:0%
+how signups are doing and which campaign
+ 
+
+00:04:31.294 --> 00:04:33.184 align:start position:0%
+how signups are doing and which campaign
+brought<00:04:31.494><c> them</c><00:04:31.694><c> in.</c><00:04:31.994><c> Stape</c><00:04:32.394><c> also</c><00:04:32.794><c> hosts</c><00:04:33.094><c> the</c>
+
+00:04:33.184 --> 00:04:33.194 align:start position:0%
+brought them in. Stape also hosts the
+ 
+
+00:04:33.194 --> 00:04:35.284 align:start position:0%
+brought them in. Stape also hosts the
+server-side<00:04:33.894><c> setup</c><00:04:34.294><c> that</c><00:04:34.494><c> keeps</c><00:04:34.794><c> the</c><00:04:34.894><c> data</c>
+
+00:04:35.284 --> 00:04:35.294 align:start position:0%
+server-side setup that keeps the data
+ 
+
+00:04:35.294 --> 00:04:37.784 align:start position:0%
+server-side setup that keeps the data
+clean<00:04:35.594><c> once</c><00:04:35.894><c> you're</c><00:04:35.994><c> live,</c><00:04:36.394><c> starting</c><00:04:36.894><c> at</c><00:04:36.994><c> $17</c>
+
+00:04:37.784 --> 00:04:37.794 align:start position:0%
+clean once you're live, starting at $17
+ 
+
+00:04:37.794 --> 00:04:39.684 align:start position:0%
+clean once you're live, starting at $17
+a<00:04:37.894><c> month.</c><00:04:38.394><c> Go</c><00:04:38.594><c> and</c><00:04:38.694><c> check</c><00:04:38.894><c> out</c><00:04:39.094><c> Stape.</c><00:04:39.494><c> The</c>
+
+00:04:39.684 --> 00:04:39.694 align:start position:0%
+a month. Go and check out Stape. The
+ 
+
+00:04:39.694 --> 00:04:41.384 align:start position:0%
+a month. Go and check out Stape. The
+links<00:04:39.994><c> in</c><00:04:40.094><c> the</c><00:04:40.194><c> description</c><00:04:40.894><c> and</c><00:04:40.994><c> the</c><00:04:41.094><c> pinned</c>
+
+00:04:41.384 --> 00:04:41.394 align:start position:0%
+links in the description and the pinned
+ 
+
+00:04:41.394 --> 00:04:43.884 align:start position:0%
+links in the description and the pinned
+comment.<00:04:42.194><c> So</c><00:04:42.394><c> if</c><00:04:42.594><c> one</c><00:04:42.894><c> main</c><00:04:43.194><c> agent</c><00:04:43.494><c> usually</c>
+
+00:04:43.884 --> 00:04:43.894 align:start position:0%
+comment. So if one main agent usually
+ 
+
+00:04:43.894 --> 00:04:45.484 align:start position:0%
+comment. So if one main agent usually
+does<00:04:44.194><c> better,</c><00:04:44.594><c> the</c><00:04:44.694><c> first</c><00:04:44.994><c> thing</c><00:04:45.094><c> to</c><00:04:45.194><c> get</c>
+
+00:04:45.484 --> 00:04:45.494 align:start position:0%
+does better, the first thing to get
+ 
+
+00:04:45.494 --> 00:04:47.284 align:start position:0%
+does better, the first thing to get
+right<00:04:45.794><c> is</c><00:04:45.894><c> what</c><00:04:46.094><c> your</c><00:04:46.194><c> main</c><00:04:46.494><c> session</c><00:04:46.894><c> does</c><00:04:47.194><c> in</c>
+
+00:04:47.284 --> 00:04:47.294 align:start position:0%
+right is what your main session does in
+ 
+
+00:04:47.294 --> 00:04:48.984 align:start position:0%
+right is what your main session does in
+your<00:04:47.394><c> workflow.</c><00:04:48.094><c> A</c><00:04:48.094><c> lot</c><00:04:48.394><c> of</c><00:04:48.494><c> Claude</c><00:04:48.794><c> code</c>
+
+00:04:48.984 --> 00:04:48.994 align:start position:0%
+your workflow. A lot of Claude code
+ 
+
+00:04:48.994 --> 00:04:51.184 align:start position:0%
+your workflow. A lot of Claude code
+workflows<00:04:49.594><c> run</c><00:04:49.894><c> one</c><00:04:50.094><c> step</c><00:04:50.394><c> after</c><00:04:50.694><c> another.</c>
+
+00:04:51.184 --> 00:04:51.194 align:start position:0%
+workflows run one step after another.
+ 
+
+00:04:51.194 --> 00:04:52.884 align:start position:0%
+workflows run one step after another.
+You<00:04:51.294><c> normally</c><00:04:51.694><c> have</c><00:04:51.894><c> a</c><00:04:51.994><c> planning</c><00:04:52.394><c> agent</c><00:04:52.694><c> that</c>
+
+00:04:52.884 --> 00:04:52.894 align:start position:0%
+You normally have a planning agent that
+ 
+
+00:04:52.894 --> 00:04:54.884 align:start position:0%
+You normally have a planning agent that
+writes<00:04:53.194><c> the</c><00:04:53.294><c> plan,</c><00:04:53.894><c> then</c><00:04:53.994><c> the</c><00:04:54.094><c> main</c><00:04:54.494><c> agent</c>
+
+00:04:54.884 --> 00:04:54.894 align:start position:0%
+writes the plan, then the main agent
+ 
+
+00:04:54.894 --> 00:04:56.884 align:start position:0%
+writes the plan, then the main agent
+hands<00:04:55.194><c> that</c><00:04:55.394><c> plan</c><00:04:55.694><c> to</c><00:04:55.794><c> a</c><00:04:55.894><c> builder</c><00:04:56.294><c> and</c><00:04:56.494><c> sends</c>
+
+00:04:56.884 --> 00:04:56.894 align:start position:0%
+hands that plan to a builder and sends
+ 
+
+00:04:56.894 --> 00:04:58.984 align:start position:0%
+hands that plan to a builder and sends
+the result<00:04:57.494><c> onto</c><00:04:57.794><c> a</c><00:04:57.894><c> tester.</c><00:04:58.494><c> Your</c><00:04:58.694><c> main</c>
+
+00:04:58.984 --> 00:04:58.994 align:start position:0%
+the result onto a tester. Your main
+ 
+
+00:04:58.994 --> 00:05:00.984 align:start position:0%
+the result onto a tester. Your main
+session<00:04:59.394><c> just</c><00:04:59.694><c> passes</c><00:05:00.094><c> the</c><00:05:00.194><c> work</c><00:05:00.494><c> along</c><00:05:00.794><c> and</c>
+
+00:05:00.984 --> 00:05:00.994 align:start position:0%
+session just passes the work along and
+ 
+
+00:05:00.994 --> 00:05:03.084 align:start position:0%
+session just passes the work along and
+never<00:05:01.194><c> does</c><00:05:01.494><c> any</c><00:05:01.694><c> of</c><00:05:01.794><c> it.</c><00:05:01.994><c> But</c><00:05:02.194><c> Anthropic</c><00:05:02.794><c> says</c>
+
+00:05:03.084 --> 00:05:03.094 align:start position:0%
+never does any of it. But Anthropic says
+ 
+
+00:05:03.094 --> 00:05:05.084 align:start position:0%
+never does any of it. But Anthropic says
+the<00:05:03.194><c> model</c><00:05:03.494><c> can</c><00:05:03.694><c> now</c><00:05:03.894><c> handle</c><00:05:04.294><c> most</c><00:05:04.594><c> of</c><00:05:04.694><c> that</c><00:05:04.994><c> on</c>
+
+00:05:05.084 --> 00:05:05.094 align:start position:0%
+the model can now handle most of that on
+ 
+
+00:05:05.094 --> 00:05:07.184 align:start position:0%
+the model can now handle most of that on
+its<00:05:05.294><c> own.</c><00:05:05.694><c> So</c><00:05:05.894><c> what</c><00:05:06.094><c> they</c><00:05:06.194><c> recommend</c><00:05:06.794><c> is</c><00:05:06.894><c> just</c>
+
+00:05:07.184 --> 00:05:07.194 align:start position:0%
+its own. So what they recommend is just
+ 
+
+00:05:07.194 --> 00:05:09.384 align:start position:0%
+its own. So what they recommend is just
+one<00:05:07.494><c> model</c><00:05:07.894><c> in</c><00:05:08.094><c> one</c><00:05:08.394><c> session</c><00:05:08.794><c> that</c><00:05:08.994><c> plans</c><00:05:09.294><c> the</c>
+
+00:05:09.384 --> 00:05:09.394 align:start position:0%
+one model in one session that plans the
+ 
+
+00:05:09.394 --> 00:05:11.484 align:start position:0%
+one model in one session that plans the
+work<00:05:09.694><c> and</c><00:05:09.894><c> does</c><00:05:10.094><c> it</c><00:05:10.194><c> too.</c><00:05:10.694><c> It</c><00:05:10.794><c> writes</c><00:05:11.094><c> its</c><00:05:11.194><c> own</c>
+
+00:05:11.484 --> 00:05:11.494 align:start position:0%
+work and does it too. It writes its own
+ 
+
+00:05:11.494 --> 00:05:13.584 align:start position:0%
+work and does it too. It writes its own
+plan<00:05:11.794><c> at</c><00:05:11.894><c> the</c><00:05:11.994><c> start</c><00:05:12.494><c> and</c><00:05:12.594><c> updates</c><00:05:13.094><c> it</c><00:05:13.394><c> as</c><00:05:13.494><c> the</c>
+
+00:05:13.584 --> 00:05:13.594 align:start position:0%
+plan at the start and updates it as the
+ 
+
+00:05:13.594 --> 00:05:15.684 align:start position:0%
+plan at the start and updates it as the
+results<00:05:14.094><c> come</c><00:05:14.294><c> in.</c><00:05:14.494><c> When</c><00:05:14.694><c> each</c><00:05:14.994><c> step</c><00:05:15.194><c> of</c><00:05:15.394><c> a</c><00:05:15.394><c> job</c>
+
+00:05:15.684 --> 00:05:15.694 align:start position:0%
+results come in. When each step of a job
+ 
+
+00:05:15.694 --> 00:05:17.684 align:start position:0%
+results come in. When each step of a job
+depends<00:05:16.194><c> on</c><00:05:16.294><c> what</c><00:05:16.594><c> the</c><00:05:16.694><c> last</c><00:05:16.894><c> step</c><00:05:17.194><c> found,</c><00:05:17.594><c> the</c>
+
+00:05:17.684 --> 00:05:17.694 align:start position:0%
+depends on what the last step found, the
+ 
+
+00:05:17.694 --> 00:05:19.484 align:start position:0%
+depends on what the last step found, the
+whole<00:05:18.094><c> job</c><00:05:18.294><c> should</c><00:05:18.594><c> stay</c><00:05:18.894><c> in</c><00:05:19.094><c> your</c><00:05:19.194><c> main</c>
+
+00:05:19.484 --> 00:05:19.494 align:start position:0%
+whole job should stay in your main
+ 
+
+00:05:19.494 --> 00:05:21.084 align:start position:0%
+whole job should stay in your main
+session.<00:05:19.994><c> So</c><00:05:20.094><c> you</c><00:05:20.294><c> don't</c><00:05:20.494><c> need</c><00:05:20.694><c> to</c><00:05:20.794><c> build</c>
+
+00:05:21.084 --> 00:05:21.094 align:start position:0%
+session. So you don't need to build
+ 
+
+00:05:21.094 --> 00:05:23.184 align:start position:0%
+session. So you don't need to build
+custom<00:05:21.594><c> agents</c><00:05:21.994><c> for</c><00:05:22.194><c> your</c><00:05:22.294><c> workflows.</c><00:05:22.994><c> On</c><00:05:23.094><c> a</c>
+
+00:05:23.184 --> 00:05:23.194 align:start position:0%
+custom agents for your workflows. On a
+ 
+
+00:05:23.194 --> 00:05:25.384 align:start position:0%
+custom agents for your workflows. On a
+task<00:05:23.694><c> where</c><00:05:23.794><c> the</c><00:05:23.994><c> parts</c><00:05:24.394><c> rely</c><00:05:24.694><c> on</c><00:05:24.794><c> each</c><00:05:25.094><c> other,</c>
+
+00:05:25.384 --> 00:05:25.394 align:start position:0%
+task where the parts rely on each other,
+ 
+
+00:05:25.394 --> 00:05:27.084 align:start position:0%
+task where the parts rely on each other,
+you<00:05:25.494><c> can</c><00:05:25.594><c> just</c><00:05:25.894><c> give</c><00:05:26.094><c> your</c><00:05:26.294><c> main</c><00:05:26.594><c> session</c><00:05:26.994><c> the</c>
+
+00:05:27.084 --> 00:05:27.094 align:start position:0%
+you can just give your main session the
+ 
+
+00:05:27.094 --> 00:05:28.884 align:start position:0%
+you can just give your main session the
+goal<00:05:27.594><c> and</c><00:05:27.694><c> let</c><00:05:27.794><c> it</c><00:05:27.994><c> work</c><00:05:28.294><c> out</c><00:05:28.394><c> the</c><00:05:28.494><c> steps</c>
+
+00:05:28.884 --> 00:05:28.894 align:start position:0%
+goal and let it work out the steps
+ 
+
+00:05:28.894 --> 00:05:31.084 align:start position:0%
+goal and let it work out the steps
+itself.<00:05:29.594><c> Now</c><00:05:29.894><c> when</c><00:05:29.994><c> the</c><00:05:30.094><c> work</c><00:05:30.394><c> gets</c><00:05:30.594><c> too</c><00:05:30.794><c> much</c>
+
+00:05:31.084 --> 00:05:31.094 align:start position:0%
+itself. Now when the work gets too much
+ 
+
+00:05:31.094 --> 00:05:33.084 align:start position:0%
+itself. Now when the work gets too much
+for<00:05:31.194><c> your</c><00:05:31.394><c> main</c><00:05:31.694><c> session,</c><00:05:32.194><c> the</c><00:05:32.294><c> next</c><00:05:32.594><c> step</c><00:05:32.894><c> is</c>
+
+00:05:33.084 --> 00:05:33.094 align:start position:0%
+for your main session, the next step is
+ 
+
+00:05:33.094 --> 00:05:35.184 align:start position:0%
+for your main session, the next step is
+to<00:05:33.194><c> decide</c><00:05:33.594><c> which</c><00:05:33.894><c> jobs</c><00:05:34.294><c> get</c><00:05:34.494><c> their</c><00:05:34.694><c> own</c><00:05:34.894><c> sub</c>
+
+00:05:35.184 --> 00:05:35.194 align:start position:0%
+to decide which jobs get their own sub
+ 
+
+00:05:35.194 --> 00:05:37.384 align:start position:0%
+to decide which jobs get their own sub
+agent.<00:05:35.694><c> And</c><00:05:35.794><c> since</c><00:05:36.094><c> every</c><00:05:36.394><c> sub</c><00:05:36.694><c> agent</c><00:05:36.994><c> starts</c>
+
+00:05:37.384 --> 00:05:37.394 align:start position:0%
+agent. And since every sub agent starts
+ 
+
+00:05:37.394 --> 00:05:39.184 align:start position:0%
+agent. And since every sub agent starts
+from<00:05:37.494><c> scratch,</c><00:05:38.094><c> Anthropic</c><00:05:38.594><c> gives</c><00:05:38.894><c> three</c>
+
+00:05:39.184 --> 00:05:39.194 align:start position:0%
+from scratch, Anthropic gives three
+ 
+
+00:05:39.194 --> 00:05:41.284 align:start position:0%
+from scratch, Anthropic gives three
+cases<00:05:39.694><c> where</c><00:05:39.894><c> that</c><00:05:40.094><c> cost</c><00:05:40.494><c> is</c><00:05:40.594><c> worth</c><00:05:40.894><c> it.</c><00:05:41.094><c> The</c>
+
+00:05:41.284 --> 00:05:41.294 align:start position:0%
+cases where that cost is worth it. The
+ 
+
+00:05:41.294 --> 00:05:43.184 align:start position:0%
+cases where that cost is worth it. The
+first<00:05:41.594><c> case</c><00:05:41.894><c> is</c><00:05:42.094><c> when</c><00:05:42.294><c> your</c><00:05:42.494><c> main</c><00:05:42.794><c> session</c>
+
+00:05:43.184 --> 00:05:43.194 align:start position:0%
+first case is when your main session
+ 
+
+00:05:43.194 --> 00:05:45.084 align:start position:0%
+first case is when your main session
+starts<00:05:43.494><c> doing</c><00:05:43.794><c> worse</c><00:05:44.094><c> because</c><00:05:44.494><c> it's</c><00:05:44.594><c> carrying</c>
+
+00:05:45.084 --> 00:05:45.094 align:start position:0%
+starts doing worse because it's carrying
+ 
+
+00:05:45.094 --> 00:05:46.884 align:start position:0%
+starts doing worse because it's carrying
+too<00:05:45.294><c> much</c><00:05:45.494><c> from</c><00:05:45.694><c> the</c><00:05:45.794><c> job</c><00:05:46.094><c> it's</c><00:05:46.294><c> on.</c><00:05:46.594><c> You</c><00:05:46.694><c> might</c>
+
+00:05:46.884 --> 00:05:46.894 align:start position:0%
+too much from the job it's on. You might
+ 
+
+00:05:46.894 --> 00:05:48.384 align:start position:0%
+too much from the job it's on. You might
+think<00:05:47.094><c> that's</c><00:05:47.394><c> a</c><00:05:47.394><c> sign</c><00:05:47.794><c> to</c><00:05:47.894><c> start</c><00:05:48.194><c> a</c><00:05:48.294><c> new</c>
+
+00:05:48.384 --> 00:05:48.394 align:start position:0%
+think that's a sign to start a new
+ 
+
+00:05:48.394 --> 00:05:50.084 align:start position:0%
+think that's a sign to start a new
+session,<00:05:48.894><c> but</c><00:05:48.994><c> then</c><00:05:49.294><c> you'd</c><00:05:49.394><c> lose</c><00:05:49.694><c> the</c><00:05:49.794><c> plan</c>
+
+00:05:50.084 --> 00:05:50.094 align:start position:0%
+session, but then you'd lose the plan
+ 
+
+00:05:50.094 --> 00:05:52.484 align:start position:0%
+session, but then you'd lose the plan
+and<00:05:50.294><c> every</c><00:05:50.594><c> decision</c><00:05:51.094><c> it's</c><00:05:51.294><c> made</c><00:05:51.494><c> so</c><00:05:51.694><c> far.</c><00:05:52.194><c> So</c>
+
+00:05:52.484 --> 00:05:52.494 align:start position:0%
+and every decision it's made so far. So
+ 
+
+00:05:52.494 --> 00:05:54.284 align:start position:0%
+and every decision it's made so far. So
+the<00:05:52.594><c> parts</c><00:05:52.994><c> of</c><00:05:53.094><c> the</c><00:05:53.194><c> job</c><00:05:53.494><c> your</c><00:05:53.594><c> main</c><00:05:53.894><c> session</c>
+
+00:05:54.284 --> 00:05:54.294 align:start position:0%
+the parts of the job your main session
+ 
+
+00:05:54.294 --> 00:05:56.584 align:start position:0%
+the parts of the job your main session
+won't<00:05:54.494><c> need</c><00:05:54.694><c> again</c><00:05:55.294><c> can</c><00:05:55.394><c> go</c><00:05:55.594><c> to</c><00:05:55.694><c> a</c><00:05:55.794><c> sub</c><00:05:56.094><c> agent.</c>
+
+00:05:56.584 --> 00:05:56.594 align:start position:0%
+won't need again can go to a sub agent.
+ 
+
+00:05:56.594 --> 00:05:58.584 align:start position:0%
+won't need again can go to a sub agent.
+For<00:05:56.694><c> example,</c><00:05:57.194><c> if</c><00:05:57.394><c> you</c><00:05:57.494><c> need</c><00:05:57.794><c> tests</c><00:05:58.194><c> written</c>
+
+00:05:58.584 --> 00:05:58.594 align:start position:0%
+For example, if you need tests written
+ 
+
+00:05:58.594 --> 00:06:00.284 align:start position:0%
+For example, if you need tests written
+for<00:05:58.794><c> a</c><00:05:58.794><c> feature</c><00:05:59.194><c> before</c><00:05:59.594><c> you</c><00:05:59.694><c> build</c><00:05:59.994><c> it,</c><00:06:00.194><c> your</c>
+
+00:06:00.284 --> 00:06:00.294 align:start position:0%
+for a feature before you build it, your
+ 
+
+00:06:00.294 --> 00:06:02.084 align:start position:0%
+for a feature before you build it, your
+main<00:06:00.594><c> session</c><00:06:00.994><c> doesn't</c><00:06:01.294><c> need</c><00:06:01.494><c> to</c><00:06:01.594><c> know</c><00:06:01.894><c> how</c>
+
+00:06:02.084 --> 00:06:02.094 align:start position:0%
+main session doesn't need to know how
+ 
+
+00:06:02.094 --> 00:06:03.684 align:start position:0%
+main session doesn't need to know how
+those<00:06:02.394><c> tests</c><00:06:02.694><c> were</c><00:06:02.894><c> written.</c><00:06:03.294><c> That's</c><00:06:03.494><c> when</c>
+
+00:06:03.684 --> 00:06:03.694 align:start position:0%
+those tests were written. That's when
+ 
+
+00:06:03.694 --> 00:06:05.485 align:start position:0%
+those tests were written. That's when
+you<00:06:03.794><c> need</c><00:06:03.994><c> to</c><00:06:04.094><c> use</c><00:06:04.394><c> a</c><00:06:04.494><c> separate</c><00:06:04.895><c> agent.</c><00:06:05.395><c> The</c>
+
+00:06:05.485 --> 00:06:05.495 align:start position:0%
+you need to use a separate agent. The
+ 
+
+00:06:05.495 --> 00:06:07.185 align:start position:0%
+you need to use a separate agent. The
+second<00:06:05.795><c> case</c><00:06:06.095><c> is</c><00:06:06.195><c> when</c><00:06:06.395><c> you</c><00:06:06.495><c> need</c><00:06:06.695><c> several</c>
+
+00:06:07.185 --> 00:06:07.195 align:start position:0%
+second case is when you need several
+ 
+
+00:06:07.195 --> 00:06:09.185 align:start position:0%
+second case is when you need several
+jobs<00:06:07.495><c> running</c><00:06:07.895><c> side-by-side,</c><00:06:08.795><c> each</c><00:06:08.995><c> on</c><00:06:09.095><c> a</c>
+
+00:06:09.185 --> 00:06:09.195 align:start position:0%
+jobs running side-by-side, each on a
+ 
+
+00:06:09.195 --> 00:06:11.285 align:start position:0%
+jobs running side-by-side, each on a
+clean<00:06:09.595><c> context</c><00:06:10.095><c> window,</c><00:06:10.495><c> and</c><00:06:10.695><c> you</c><00:06:10.695><c> can</c><00:06:10.895><c> throw</c>
+
+00:06:11.285 --> 00:06:11.295 align:start position:0%
+clean context window, and you can throw
+ 
+
+00:06:11.295 --> 00:06:12.985 align:start position:0%
+clean context window, and you can throw
+each<00:06:11.595><c> one</c><00:06:11.695><c> away</c><00:06:12.095><c> once</c><00:06:12.295><c> it's</c><00:06:12.495><c> done.</c><00:06:12.895><c> For</c>
+
+00:06:12.985 --> 00:06:12.995 align:start position:0%
+each one away once it's done. For
+ 
+
+00:06:12.995 --> 00:06:14.785 align:start position:0%
+each one away once it's done. For
+example,<00:06:13.595><c> if</c><00:06:13.695><c> you</c><00:06:13.795><c> need</c><00:06:13.995><c> a</c><00:06:14.095><c> few</c><00:06:14.295><c> separate</c>
+
+00:06:14.785 --> 00:06:14.795 align:start position:0%
+example, if you need a few separate
+ 
+
+00:06:14.795 --> 00:06:16.985 align:start position:0%
+example, if you need a few separate
+pages<00:06:15.195><c> built</c><00:06:15.495><c> at</c><00:06:15.595><c> the</c><00:06:15.695><c> same</c><00:06:15.895><c> time,</c><00:06:16.395><c> each</c><00:06:16.695><c> page</c>
+
+00:06:16.985 --> 00:06:16.995 align:start position:0%
+pages built at the same time, each page
+ 
+
+00:06:16.995 --> 00:06:19.085 align:start position:0%
+pages built at the same time, each page
+can<00:06:17.195><c> go</c><00:06:17.395><c> to</c><00:06:17.495><c> its</c><00:06:17.695><c> own</c><00:06:17.995><c> sub</c><00:06:18.295><c> agent.</c><00:06:18.795><c> None</c><00:06:18.995><c> of</c>
+
+00:06:19.085 --> 00:06:19.095 align:start position:0%
+can go to its own sub agent. None of
+ 
+
+00:06:19.095 --> 00:06:20.585 align:start position:0%
+can go to its own sub agent. None of
+them<00:06:19.295><c> needs</c><00:06:19.595><c> to</c><00:06:19.695><c> know</c><00:06:19.795><c> what's</c><00:06:19.995><c> happening</c><00:06:20.495><c> on</c>
+
+00:06:20.585 --> 00:06:20.595 align:start position:0%
+them needs to know what's happening on
+ 
+
+00:06:20.595 --> 00:06:22.685 align:start position:0%
+them needs to know what's happening on
+the<00:06:20.695><c> other</c><00:06:20.895><c> pages.</c><00:06:21.595><c> So</c><00:06:21.695><c> whenever</c><00:06:22.095><c> jobs</c><00:06:22.395><c> can</c>
+
+00:06:22.685 --> 00:06:22.695 align:start position:0%
+the other pages. So whenever jobs can
+ 
+
+00:06:22.695 --> 00:06:24.485 align:start position:0%
+the other pages. So whenever jobs can
+run<00:06:22.895><c> side-by-side</c><00:06:23.695><c> without</c><00:06:24.095><c> needing</c><00:06:24.395><c> each</c>
+
+00:06:24.485 --> 00:06:24.495 align:start position:0%
+run side-by-side without needing each
+ 
+
+00:06:24.495 --> 00:06:26.185 align:start position:0%
+run side-by-side without needing each
+other,<00:06:24.895><c> you</c><00:06:24.895><c> can</c><00:06:25.095><c> give</c><00:06:25.395><c> each</c><00:06:25.595><c> one</c><00:06:25.795><c> its</c><00:06:25.995><c> own</c>
+
+00:06:26.185 --> 00:06:26.195 align:start position:0%
+other, you can give each one its own
+ 
+
+00:06:26.195 --> 00:06:28.485 align:start position:0%
+other, you can give each one its own
+agent.<00:06:26.695><c> The</c><00:06:26.795><c> third</c><00:06:27.095><c> case</c><00:06:27.495><c> is</c><00:06:27.595><c> when</c><00:06:27.795><c> one</c><00:06:28.095><c> agent</c>
+
+00:06:28.485 --> 00:06:28.495 align:start position:0%
+agent. The third case is when one agent
+ 
+
+00:06:28.495 --> 00:06:30.385 align:start position:0%
+agent. The third case is when one agent
+keeps<00:06:28.795><c> picking</c><00:06:29.195><c> the</c><00:06:29.295><c> wrong</c><00:06:29.695><c> tools</c><00:06:30.095><c> or</c><00:06:30.195><c> when</c>
+
+00:06:30.385 --> 00:06:30.395 align:start position:0%
+keeps picking the wrong tools or when
+ 
+
+00:06:30.395 --> 00:06:32.185 align:start position:0%
+keeps picking the wrong tools or when
+the<00:06:30.495><c> instructions</c><00:06:31.195><c> you've</c><00:06:31.395><c> given</c><00:06:31.695><c> it</c><00:06:31.795><c> clash</c>
+
+00:06:32.185 --> 00:06:32.195 align:start position:0%
+the instructions you've given it clash
+ 
+
+00:06:32.195 --> 00:06:33.885 align:start position:0%
+the instructions you've given it clash
+with<00:06:32.395><c> each</c><00:06:32.595><c> other.</c><00:06:32.995><c> The</c><00:06:32.995><c> fix</c><00:06:33.395><c> there</c><00:06:33.595><c> is</c><00:06:33.795><c> to</c>
+
+00:06:33.885 --> 00:06:33.895 align:start position:0%
+with each other. The fix there is to
+ 
+
+00:06:33.895 --> 00:06:36.185 align:start position:0%
+with each other. The fix there is to
+split<00:06:34.295><c> the</c><00:06:34.395><c> work</c><00:06:34.695><c> across</c><00:06:35.095><c> separate</c><00:06:35.595><c> agents</c><00:06:35.995><c> so</c>
+
+00:06:36.185 --> 00:06:36.195 align:start position:0%
+split the work across separate agents so
+ 
+
+00:06:36.195 --> 00:06:38.285 align:start position:0%
+split the work across separate agents so
+each<00:06:36.495><c> one</c><00:06:36.795><c> only</c><00:06:37.095><c> gets</c><00:06:37.295><c> a</c><00:06:37.395><c> few</c><00:06:37.695><c> tools</c><00:06:38.095><c> and</c>
+
+00:06:38.285 --> 00:06:38.295 align:start position:0%
+each one only gets a few tools and
+ 
+
+00:06:38.295 --> 00:06:40.585 align:start position:0%
+each one only gets a few tools and
+instructions<00:06:38.895><c> that</c><00:06:39.095><c> fit</c><00:06:39.395><c> together.</c><00:06:39.895><c> So</c><00:06:40.195><c> a</c><00:06:40.295><c> sub</c>
+
+00:06:40.585 --> 00:06:40.595 align:start position:0%
+instructions that fit together. So a sub
+ 
+
+00:06:40.595 --> 00:06:42.585 align:start position:0%
+instructions that fit together. So a sub
+agent<00:06:40.895><c> that</c><00:06:41.095><c> exists</c><00:06:41.595><c> just</c><00:06:41.795><c> because</c><00:06:42.095><c> a</c><00:06:42.195><c> job</c>
+
+00:06:42.585 --> 00:06:42.595 align:start position:0%
+agent that exists just because a job
+ 
+
+00:06:42.595 --> 00:06:44.685 align:start position:0%
+agent that exists just because a job
+feels<00:06:42.895><c> separate,</c><00:06:43.495><c> like</c><00:06:43.595><c> a</c><00:06:43.695><c> design</c><00:06:44.095><c> agent</c><00:06:44.495><c> or</c><00:06:44.695><c> a</c>
+
+00:06:44.685 --> 00:06:44.695 align:start position:0%
+feels separate, like a design agent or a
+ 
+
+00:06:44.695 --> 00:06:46.985 align:start position:0%
+feels separate, like a design agent or a
+styling<00:06:45.195><c> agent,</c><00:06:45.595><c> usually</c><00:06:45.995><c> doesn't</c><00:06:46.395><c> pass</c><00:06:46.695><c> any</c>
+
+00:06:46.985 --> 00:06:46.995 align:start position:0%
+styling agent, usually doesn't pass any
+ 
+
+00:06:46.995 --> 00:06:48.785 align:start position:0%
+styling agent, usually doesn't pass any
+of<00:06:47.095><c> these</c><00:06:47.295><c> three</c><00:06:47.595><c> cases.</c><00:06:48.195><c> Anthropic</c>
+
+00:06:48.785 --> 00:06:48.795 align:start position:0%
+of these three cases. Anthropic
+ 
+
+00:06:48.795 --> 00:06:50.685 align:start position:0%
+of these three cases. Anthropic
+describes<00:06:49.295><c> the</c><00:06:49.495><c> same</c><00:06:49.695><c> mistake</c><00:06:50.195><c> as</c><00:06:50.395><c> giving</c>
+
+00:06:50.685 --> 00:06:50.695 align:start position:0%
+describes the same mistake as giving
+ 
+
+00:06:50.695 --> 00:06:53.085 align:start position:0%
+describes the same mistake as giving
+every<00:06:51.095><c> type</c><00:06:51.295><c> of</c><00:06:51.495><c> problem</c><00:06:51.895><c> its</c><00:06:52.095><c> own</c><00:06:52.295><c> sub</c><00:06:52.595><c> agent.</c>
+
+00:06:53.085 --> 00:06:53.095 align:start position:0%
+every type of problem its own sub agent.
+ 
+
+00:06:53.095 --> 00:06:54.885 align:start position:0%
+every type of problem its own sub agent.
+If<00:06:53.195><c> a</c><00:06:53.295><c> job</c><00:06:53.495><c> doesn't</c><00:06:53.895><c> fit</c><00:06:54.195><c> any</c><00:06:54.395><c> of</c><00:06:54.495><c> the</c><00:06:54.595><c> three</c>
+
+00:06:54.885 --> 00:06:54.895 align:start position:0%
+If a job doesn't fit any of the three
+ 
+
+00:06:54.895 --> 00:06:56.485 align:start position:0%
+If a job doesn't fit any of the three
+cases,<00:06:55.395><c> it</c><00:06:55.495><c> should</c><00:06:55.695><c> stay</c><00:06:55.995><c> in</c><00:06:56.095><c> your</c><00:06:56.295><c> main</c>
+
+00:06:56.485 --> 00:06:56.495 align:start position:0%
+cases, it should stay in your main
+ 
+
+00:06:56.495 --> 00:06:58.385 align:start position:0%
+cases, it should stay in your main
+session,<00:06:57.095><c> but</c><00:06:57.195><c> you</c><00:06:57.295><c> still</c><00:06:57.595><c> need</c><00:06:57.795><c> to</c><00:06:57.895><c> set</c><00:06:58.095><c> it</c><00:06:58.295><c> up</c>
+
+00:06:58.385 --> 00:06:58.395 align:start position:0%
+session, but you still need to set it up
+ 
+
+00:06:58.395 --> 00:07:00.285 align:start position:0%
+session, but you still need to set it up
+carefully<00:06:59.095><c> and</c><00:06:59.195><c> we'll</c><00:06:59.395><c> get</c><00:06:59.595><c> to</c><00:06:59.695><c> how</c><00:06:59.895><c> later</c><00:07:00.195><c> in</c>
+
+00:07:00.285 --> 00:07:00.295 align:start position:0%
+carefully and we'll get to how later in
+ 
+
+00:07:00.295 --> 00:07:01.885 align:start position:0%
+carefully and we'll get to how later in
+the<00:07:00.495><c> video.</c><00:07:00.895><c> But</c><00:07:01.095><c> before</c><00:07:01.395><c> we</c><00:07:01.495><c> move</c><00:07:01.695><c> to</c><00:07:01.795><c> the</c>
+
+00:07:01.885 --> 00:07:01.895 align:start position:0%
+the video. But before we move to the
+ 
+
+00:07:01.895 --> 00:07:03.585 align:start position:0%
+the video. But before we move to the
+first<00:07:02.295><c> tip,</c><00:07:02.495><c> it</c><00:07:02.695><c> would</c><00:07:02.795><c> be</c><00:07:02.895><c> great</c><00:07:03.295><c> if</c><00:07:03.495><c> you</c>
+
+00:07:03.585 --> 00:07:03.595 align:start position:0%
+first tip, it would be great if you
+ 
+
+00:07:03.595 --> 00:07:05.285 align:start position:0%
+first tip, it would be great if you
+subscribe<00:07:04.195><c> to</c><00:07:04.295><c> the</c><00:07:04.395><c> channel</c><00:07:04.795><c> and</c><00:07:04.995><c> hit</c><00:07:05.195><c> the</c>
+
+00:07:05.285 --> 00:07:05.295 align:start position:0%
+subscribe to the channel and hit the
+ 
+
+00:07:05.295 --> 00:07:07.085 align:start position:0%
+subscribe to the channel and hit the
+hype<00:07:05.595><c> button.</c><00:07:05.995><c> This</c><00:07:06.195><c> small</c><00:07:06.595><c> gesture</c><00:07:06.995><c> of</c>
+
+00:07:07.085 --> 00:07:07.095 align:start position:0%
+hype button. This small gesture of
+ 
+
+00:07:07.095 --> 00:07:09.585 align:start position:0%
+hype button. This small gesture of
+support<00:07:07.495><c> goes</c><00:07:07.795><c> a</c><00:07:07.795><c> long</c><00:07:08.195><c> way</c><00:07:08.395><c> for</c><00:07:08.595><c> us.</c><00:07:09.195><c> And</c><00:07:09.295><c> even</c>
+
+00:07:09.585 --> 00:07:09.595 align:start position:0%
+support goes a long way for us. And even
+ 
+
+00:07:09.595 --> 00:07:11.485 align:start position:0%
+support goes a long way for us. And even
+when<00:07:09.695><c> a</c><00:07:09.795><c> job</c><00:07:10.095><c> passes</c><00:07:10.495><c> one</c><00:07:10.695><c> of</c><00:07:10.795><c> those</c><00:07:10.995><c> cases,</c>
+
+00:07:11.485 --> 00:07:11.495 align:start position:0%
+when a job passes one of those cases,
+ 
+
+00:07:11.495 --> 00:07:13.185 align:start position:0%
+when a job passes one of those cases,
+how<00:07:11.795><c> you</c><00:07:11.895><c> split</c><00:07:12.195><c> it</c><00:07:12.395><c> off</c><00:07:12.595><c> from</c><00:07:12.795><c> your</c><00:07:12.895><c> main</c>
+
+00:07:13.185 --> 00:07:13.195 align:start position:0%
+how you split it off from your main
+ 
+
+00:07:13.195 --> 00:07:15.085 align:start position:0%
+how you split it off from your main
+session<00:07:13.695><c> matters</c><00:07:14.095><c> just</c><00:07:14.395><c> as</c><00:07:14.495><c> much.</c><00:07:14.895><c> If</c><00:07:14.995><c> you</c>
+
+00:07:15.085 --> 00:07:15.095 align:start position:0%
+session matters just as much. If you
+ 
+
+00:07:15.095 --> 00:07:17.185 align:start position:0%
+session matters just as much. If you
+split<00:07:15.495><c> the</c><00:07:15.595><c> work</c><00:07:15.895><c> by</c><00:07:15.995><c> type</c><00:07:16.295><c> of</c><00:07:16.395><c> task,</c><00:07:16.795><c> you</c><00:07:16.895><c> get</c>
+
+00:07:17.185 --> 00:07:17.195 align:start position:0%
+split the work by type of task, you get
+ 
+
+00:07:17.195 --> 00:07:19.085 align:start position:0%
+split the work by type of task, you get
+two<00:07:17.395><c> agents</c><00:07:17.795><c> working</c><00:07:18.095><c> on</c><00:07:18.295><c> the</c><00:07:18.395><c> same</c><00:07:18.695><c> part</c><00:07:18.895><c> of</c>
+
+00:07:19.085 --> 00:07:19.095 align:start position:0%
+two agents working on the same part of
+ 
+
+00:07:19.095 --> 00:07:20.685 align:start position:0%
+two agents working on the same part of
+your<00:07:19.195><c> app</c><00:07:19.495><c> and</c><00:07:19.595><c> they</c><00:07:19.695><c> can</c><00:07:19.895><c> end</c><00:07:20.095><c> up</c><00:07:20.295><c> writing</c>
+
+00:07:20.685 --> 00:07:20.695 align:start position:0%
+your app and they can end up writing
+ 
+
+00:07:20.695 --> 00:07:22.685 align:start position:0%
+your app and they can end up writing
+over<00:07:20.895><c> each</c><00:07:21.095><c> other's</c><00:07:21.395><c> changes.</c><00:07:22.095><c> Anthropic's</c>
+
+00:07:22.685 --> 00:07:22.695 align:start position:0%
+over each other's changes. Anthropic's
+ 
+
+00:07:22.695 --> 00:07:24.685 align:start position:0%
+over each other's changes. Anthropic's
+rule<00:07:22.995><c> is</c><00:07:23.095><c> to</c><00:07:23.295><c> split</c><00:07:23.595><c> your</c><00:07:23.795><c> app</c><00:07:23.995><c> by</c><00:07:24.195><c> context</c>
+
+00:07:24.685 --> 00:07:24.695 align:start position:0%
+rule is to split your app by context
+ 
+
+00:07:24.695 --> 00:07:26.985 align:start position:0%
+rule is to split your app by context
+instead,<00:07:25.195><c> so</c><00:07:25.395><c> each</c><00:07:25.695><c> agent</c><00:07:26.095><c> gets</c><00:07:26.295><c> its</c><00:07:26.495><c> own</c><00:07:26.795><c> part</c>
+
+00:07:26.985 --> 00:07:26.995 align:start position:0%
+instead, so each agent gets its own part
+ 
+
+00:07:26.995 --> 00:07:29.185 align:start position:0%
+instead, so each agent gets its own part
+of<00:07:27.195><c> it.</c><00:07:27.295><c> Two</c><00:07:27.595><c> agents</c><00:07:27.895><c> on</c><00:07:28.095><c> the</c><00:07:28.095><c> same</c><00:07:28.495><c> part</c><00:07:28.795><c> also</c>
+
+00:07:29.185 --> 00:07:29.195 align:start position:0%
+of it. Two agents on the same part also
+ 
+
+00:07:29.195 --> 00:07:31.085 align:start position:0%
+of it. Two agents on the same part also
+keep<00:07:29.495><c> passing</c><00:07:29.895><c> work</c><00:07:30.195><c> back</c><00:07:30.395><c> and</c><00:07:30.595><c> forth</c><00:07:30.895><c> and</c>
+
+00:07:31.085 --> 00:07:31.095 align:start position:0%
+keep passing work back and forth and
+ 
+
+00:07:31.095 --> 00:07:32.985 align:start position:0%
+keep passing work back and forth and
+that's<00:07:31.395><c> the</c><00:07:31.495><c> game</c><00:07:31.695><c> of</c><00:07:31.895><c> telephone</c><00:07:32.295><c> again.</c><00:07:32.795><c> But</c>
+
+00:07:32.985 --> 00:07:32.995 align:start position:0%
+that's the game of telephone again. But
+ 
+
+00:07:32.995 --> 00:07:34.885 align:start position:0%
+that's the game of telephone again. But
+when<00:07:33.095><c> the</c><00:07:33.295><c> agents</c><00:07:33.695><c> work</c><00:07:33.995><c> on</c><00:07:34.095><c> separate</c><00:07:34.495><c> parts</c>
+
+00:07:34.885 --> 00:07:34.895 align:start position:0%
+when the agents work on separate parts
+ 
+
+00:07:34.895 --> 00:07:36.785 align:start position:0%
+when the agents work on separate parts
+of<00:07:34.995><c> your</c><00:07:35.195><c> app,</c><00:07:35.495><c> they</c><00:07:35.695><c> only</c><00:07:35.995><c> need</c><00:07:36.095><c> to</c><00:07:36.295><c> hand</c><00:07:36.495><c> back</c>
+
+00:07:36.785 --> 00:07:36.795 align:start position:0%
+of your app, they only need to hand back
+ 
+
+00:07:36.795 --> 00:07:38.585 align:start position:0%
+of your app, they only need to hand back
+a<00:07:36.895><c> short</c><00:07:37.195><c> summary</c><00:07:37.795><c> because</c><00:07:37.995><c> nothing</c><00:07:38.395><c> else</c>
+
+00:07:38.585 --> 00:07:38.595 align:start position:0%
+a short summary because nothing else
+ 
+
+00:07:38.595 --> 00:07:40.585 align:start position:0%
+a short summary because nothing else
+depends<00:07:39.095><c> on</c><00:07:39.295><c> how</c><00:07:39.495><c> they</c><00:07:39.695><c> did</c><00:07:39.895><c> the</c><00:07:39.995><c> work.</c><00:07:40.495><c> The</c>
+
+00:07:40.585 --> 00:07:40.595 align:start position:0%
+depends on how they did the work. The
+ 
+
+00:07:40.595 --> 00:07:42.285 align:start position:0%
+depends on how they did the work. The
+same<00:07:40.795><c> goes</c><00:07:41.095><c> for</c><00:07:41.195><c> research</c><00:07:41.695><c> where</c><00:07:41.895><c> you</c><00:07:41.995><c> only</c>
+
+00:07:42.285 --> 00:07:42.295 align:start position:0%
+same goes for research where you only
+ 
+
+00:07:42.295 --> 00:07:44.285 align:start position:0%
+same goes for research where you only
+care<00:07:42.495><c> about</c><00:07:42.795><c> the</c><00:07:42.895><c> answer</c><00:07:43.395><c> and</c><00:07:43.495><c> not</c><00:07:43.795><c> how</c><00:07:43.895><c> it</c><00:07:44.095><c> was</c>
+
+00:07:44.285 --> 00:07:44.295 align:start position:0%
+care about the answer and not how it was
+ 
+
+00:07:44.295 --> 00:07:46.385 align:start position:0%
+care about the answer and not how it was
+found<00:07:44.695><c> or</c><00:07:44.795><c> for</c><00:07:44.995><c> reviewing</c><00:07:45.495><c> finished</c><00:07:45.895><c> work.</c><00:07:46.295><c> A</c>
+
+00:07:46.385 --> 00:07:46.395 align:start position:0%
+found or for reviewing finished work. A
+ 
+
+00:07:46.395 --> 00:07:48.185 align:start position:0%
+found or for reviewing finished work. A
+good<00:07:46.495><c> example</c><00:07:47.095><c> is</c><00:07:47.195><c> a</c><00:07:47.295><c> reviewer</c><00:07:47.695><c> that</c><00:07:47.895><c> only</c>
+
+00:07:48.185 --> 00:07:48.195 align:start position:0%
+good example is a reviewer that only
+ 
+
+00:07:48.195 --> 00:07:50.185 align:start position:0%
+good example is a reviewer that only
+sees<00:07:48.495><c> the</c><00:07:48.595><c> changes</c><00:07:49.095><c> and</c><00:07:49.295><c> sends</c><00:07:49.595><c> back</c><00:07:49.895><c> a</c><00:07:49.895><c> short</c>
+
+00:07:50.185 --> 00:07:50.195 align:start position:0%
+sees the changes and sends back a short
+ 
+
+00:07:50.195 --> 00:07:52.385 align:start position:0%
+sees the changes and sends back a short
+report.<00:07:50.795><c> Anthropic</c><00:07:51.295><c> also</c><00:07:51.595><c> says</c><00:07:51.895><c> to</c><00:07:51.995><c> start</c>
+
+00:07:52.385 --> 00:07:52.395 align:start position:0%
+report. Anthropic also says to start
+ 
+
+00:07:52.395 --> 00:07:54.285 align:start position:0%
+report. Anthropic also says to start
+with<00:07:52.495><c> the</c><00:07:52.695><c> simplest</c><00:07:53.195><c> setup</c><00:07:53.495><c> that</c><00:07:53.695><c> could</c><00:07:53.895><c> work,</c>
+
+00:07:54.285 --> 00:07:54.295 align:start position:0%
+with the simplest setup that could work,
+ 
+
+00:07:54.295 --> 00:07:56.085 align:start position:0%
+with the simplest setup that could work,
+like<00:07:54.495><c> one</c><00:07:54.695><c> agent</c><00:07:55.095><c> that</c><00:07:55.295><c> builds</c><00:07:55.595><c> and</c><00:07:55.695><c> one</c><00:07:55.895><c> that</c>
+
+00:07:56.085 --> 00:07:56.095 align:start position:0%
+like one agent that builds and one that
+ 
+
+00:07:56.095 --> 00:07:57.885 align:start position:0%
+like one agent that builds and one that
+checks.<00:07:56.595><c> So</c><00:07:56.695><c> the</c><00:07:56.895><c> only</c><00:07:57.095><c> sub</c><00:07:57.395><c> agents</c><00:07:57.695><c> worth</c>
+
+00:07:57.885 --> 00:07:57.895 align:start position:0%
+checks. So the only sub agents worth
+ 
+
+00:07:57.895 --> 00:07:59.785 align:start position:0%
+checks. So the only sub agents worth
+keeping<00:07:58.395><c> are</c><00:07:58.595><c> the</c><00:07:58.695><c> ones</c><00:07:58.995><c> that</c><00:07:59.195><c> pass</c><00:07:59.595><c> one</c><00:07:59.695><c> of</c>
+
+00:07:59.785 --> 00:07:59.795 align:start position:0%
+keeping are the ones that pass one of
+ 
+
+00:07:59.795 --> 00:08:02.085 align:start position:0%
+keeping are the ones that pass one of
+the<00:07:59.895><c> three</c><00:08:00.195><c> cases.</c><00:08:00.995><c> Besides</c><00:08:01.395><c> how</c><00:08:01.595><c> you</c><00:08:01.695><c> split</c>
+
+00:08:02.085 --> 00:08:02.095 align:start position:0%
+the three cases. Besides how you split
+ 
+
+00:08:02.095 --> 00:08:03.585 align:start position:0%
+the three cases. Besides how you split
+the<00:08:02.195><c> work,</c><00:08:02.595><c> there's</c><00:08:02.795><c> another</c><00:08:03.095><c> way</c><00:08:03.295><c> you</c><00:08:03.395><c> can</c>
+
+00:08:03.585 --> 00:08:03.595 align:start position:0%
+the work, there's another way you can
+ 
+
+00:08:03.595 --> 00:08:05.485 align:start position:0%
+the work, there's another way you can
+set<00:08:03.695><c> up</c><00:08:03.895><c> agents</c><00:08:04.295><c> wrong.</c><00:08:04.695><c> When</c><00:08:04.895><c> one</c><00:08:05.095><c> agent</c>
+
+00:08:05.485 --> 00:08:05.495 align:start position:0%
+set up agents wrong. When one agent
+ 
+
+00:08:05.495 --> 00:08:07.485 align:start position:0%
+set up agents wrong. When one agent
+always<00:08:05.895><c> has</c><00:08:06.095><c> to</c><00:08:06.195><c> wait</c><00:08:06.495><c> for</c><00:08:06.595><c> another</c><00:08:06.895><c> to</c><00:08:07.095><c> finish</c>
+
+00:08:07.485 --> 00:08:07.495 align:start position:0%
+always has to wait for another to finish
+ 
+
+00:08:07.495 --> 00:08:09.487 align:start position:0%
+always has to wait for another to finish
+so<00:08:07.595><c> it</c><00:08:07.697><c> can</c><00:08:07.897><c> work</c><00:08:08.197><c> on</c><00:08:08.297><c> its</c><00:08:08.497><c> output.</c><00:08:09.097><c> Those</c><00:08:09.297><c> two</c>
+
+00:08:09.487 --> 00:08:09.497 align:start position:0%
+so it can work on its output. Those two
+ 
+
+00:08:09.497 --> 00:08:11.587 align:start position:0%
+so it can work on its output. Those two
+agents<00:08:09.997><c> are</c><00:08:10.097><c> really</c><00:08:10.397><c> doing</c><00:08:10.797><c> one</c><00:08:11.097><c> job.</c>
+
+00:08:11.587 --> 00:08:11.597 align:start position:0%
+agents are really doing one job.
+ 
+
+00:08:11.597 --> 00:08:13.687 align:start position:0%
+agents are really doing one job.
+Anthropic<00:08:12.097><c> calls</c><00:08:12.497><c> that</c><00:08:12.697><c> a</c><00:08:12.697><c> tightly</c><00:08:13.297><c> coupled</c>
+
+00:08:13.687 --> 00:08:13.697 align:start position:0%
+Anthropic calls that a tightly coupled
+ 
+
+00:08:13.697 --> 00:08:15.587 align:start position:0%
+Anthropic calls that a tightly coupled
+pair<00:08:13.997><c> and</c><00:08:14.097><c> says</c><00:08:14.397><c> you</c><00:08:14.497><c> shouldn't</c><00:08:14.897><c> split</c><00:08:15.297><c> work</c>
+
+00:08:15.587 --> 00:08:15.597 align:start position:0%
+pair and says you shouldn't split work
+ 
+
+00:08:15.597 --> 00:08:17.587 align:start position:0%
+pair and says you shouldn't split work
+between<00:08:15.997><c> agents</c><00:08:16.397><c> this</c><00:08:16.597><c> way.</c><00:08:16.897><c> The</c><00:08:16.997><c> same</c><00:08:17.297><c> goes</c>
+
+00:08:17.587 --> 00:08:17.597 align:start position:0%
+between agents this way. The same goes
+ 
+
+00:08:17.597 --> 00:08:19.487 align:start position:0%
+between agents this way. The same goes
+for<00:08:17.697><c> two</c><00:08:17.897><c> sub</c><00:08:18.197><c> agents</c><00:08:18.597><c> that</c><00:08:18.797><c> work</c><00:08:18.997><c> on</c><00:08:19.097><c> the</c><00:08:19.197><c> same</c>
+
+00:08:19.487 --> 00:08:19.497 align:start position:0%
+for two sub agents that work on the same
+ 
+
+00:08:19.497 --> 00:08:21.587 align:start position:0%
+for two sub agents that work on the same
+data<00:08:19.997><c> or</c><00:08:20.097><c> that</c><00:08:20.197><c> almost</c><00:08:20.697><c> always</c><00:08:21.097><c> get</c><00:08:21.297><c> called</c>
+
+00:08:21.587 --> 00:08:21.597 align:start position:0%
+data or that almost always get called
+ 
+
+00:08:21.597 --> 00:08:23.787 align:start position:0%
+data or that almost always get called
+together.<00:08:22.097><c> Every</c><00:08:22.397><c> time</c><00:08:22.697><c> work</c><00:08:22.997><c> passes</c><00:08:23.397><c> between</c>
+
+00:08:23.787 --> 00:08:23.797 align:start position:0%
+together. Every time work passes between
+ 
+
+00:08:23.797 --> 00:08:25.487 align:start position:0%
+together. Every time work passes between
+them,<00:08:24.097><c> there's</c><00:08:24.297><c> another</c><00:08:24.597><c> fresh</c><00:08:24.997><c> start</c><00:08:25.397><c> and</c>
+
+00:08:25.487 --> 00:08:25.497 align:start position:0%
+them, there's another fresh start and
+ 
+
+00:08:25.497 --> 00:08:27.587 align:start position:0%
+them, there's another fresh start and
+another<00:08:25.797><c> summary</c><00:08:26.297><c> that</c><00:08:26.497><c> loses</c><00:08:26.897><c> detail,</c><00:08:27.397><c> so</c>
+
+00:08:27.587 --> 00:08:27.597 align:start position:0%
+another summary that loses detail, so
+ 
+
+00:08:27.597 --> 00:08:29.387 align:start position:0%
+another summary that loses detail, so
+they<00:08:27.697><c> should</c><00:08:27.997><c> just</c><00:08:28.297><c> be</c><00:08:28.397><c> one</c><00:08:28.697><c> agent.</c><00:08:29.097><c> If</c><00:08:29.297><c> your</c>
+
+00:08:29.387 --> 00:08:29.397 align:start position:0%
+they should just be one agent. If your
+ 
+
+00:08:29.397 --> 00:08:31.487 align:start position:0%
+they should just be one agent. If your
+setup<00:08:29.897><c> already</c><00:08:30.197><c> has</c><00:08:30.497><c> pairs</c><00:08:30.797><c> like</c><00:08:30.997><c> this,</c>
+
+00:08:31.487 --> 00:08:31.497 align:start position:0%
+setup already has pairs like this,
+ 
+
+00:08:31.497 --> 00:08:33.487 align:start position:0%
+setup already has pairs like this,
+Anthropic<00:08:31.997><c> says</c><00:08:32.297><c> to</c><00:08:32.397><c> merge</c><00:08:32.697><c> the</c><00:08:32.797><c> ones</c><00:08:33.097><c> you</c><00:08:33.197><c> use</c>
+
+00:08:33.487 --> 00:08:33.497 align:start position:0%
+Anthropic says to merge the ones you use
+ 
+
+00:08:33.497 --> 00:08:35.387 align:start position:0%
+Anthropic says to merge the ones you use
+the<00:08:33.597><c> most</c><00:08:33.897><c> first.</c><00:08:34.397><c> But</c><00:08:34.597><c> the</c><00:08:34.697><c> reviewer</c><00:08:35.197><c> is</c><00:08:35.297><c> the</c>
+
+00:08:35.387 --> 00:08:35.397 align:start position:0%
+the most first. But the reviewer is the
+ 
+
+00:08:35.397 --> 00:08:37.287 align:start position:0%
+the most first. But the reviewer is the
+exception<00:08:36.097><c> because</c><00:08:36.397><c> Anthropic</c><00:08:36.897><c> lists</c>
+
+00:08:37.287 --> 00:08:37.297 align:start position:0%
+exception because Anthropic lists
+ 
+
+00:08:37.297 --> 00:08:39.487 align:start position:0%
+exception because Anthropic lists
+reviewing<00:08:37.797><c> work</c><00:08:38.097><c> as</c><00:08:38.297><c> a</c><00:08:38.397><c> good</c><00:08:38.597><c> job</c><00:08:38.997><c> for</c><00:08:39.097><c> a</c><00:08:39.197><c> sub</c>
+
+00:08:39.487 --> 00:08:39.497 align:start position:0%
+reviewing work as a good job for a sub
+ 
+
+00:08:39.497 --> 00:08:41.987 align:start position:0%
+reviewing work as a good job for a sub
+agent.<00:08:39.997><c> So</c><00:08:40.297><c> even</c><00:08:40.597><c> though</c><00:08:40.897><c> our</c><00:08:41.097><c> reviewer</c><00:08:41.597><c> agent</c>
+
+00:08:41.987 --> 00:08:41.997 align:start position:0%
+agent. So even though our reviewer agent
+ 
+
+00:08:41.997 --> 00:08:43.887 align:start position:0%
+agent. So even though our reviewer agent
+always<00:08:42.397><c> runs</c><00:08:42.697><c> right</c><00:08:42.997><c> after</c><00:08:43.297><c> the</c><00:08:43.297><c> builder,</c><00:08:43.797><c> we</c>
+
+00:08:43.887 --> 00:08:43.897 align:start position:0%
+always runs right after the builder, we
+ 
+
+00:08:43.897 --> 00:08:45.687 align:start position:0%
+always runs right after the builder, we
+also<00:08:44.197><c> keep</c><00:08:44.397><c> the</c><00:08:44.597><c> two</c><00:08:44.697><c> separate</c><00:08:45.297><c> like</c><00:08:45.497><c> how</c>
+
+00:08:45.687 --> 00:08:45.697 align:start position:0%
+also keep the two separate like how
+ 
+
+00:08:45.697 --> 00:08:47.287 align:start position:0%
+also keep the two separate like how
+we've<00:08:45.897><c> always</c><00:08:46.197><c> shown</c><00:08:46.497><c> you</c><00:08:46.597><c> in</c><00:08:46.697><c> our</c><00:08:46.897><c> previous</c>
+
+00:08:47.287 --> 00:08:47.297 align:start position:0%
+we've always shown you in our previous
+ 
+
+00:08:47.297 --> 00:08:48.987 align:start position:0%
+we've always shown you in our previous
+videos.<00:08:47.797><c> That's</c><00:08:48.097><c> because</c><00:08:48.397><c> the</c><00:08:48.497><c> reviewer</c>
+
+00:08:48.987 --> 00:08:48.997 align:start position:0%
+videos. That's because the reviewer
+ 
+
+00:08:48.997 --> 00:08:50.787 align:start position:0%
+videos. That's because the reviewer
+needs<00:08:49.297><c> to</c><00:08:49.497><c> look</c><00:08:49.697><c> at</c><00:08:49.797><c> the</c><00:08:49.897><c> work</c><00:08:50.297><c> without</c><00:08:50.697><c> the</c>
+
+00:08:50.787 --> 00:08:50.797 align:start position:0%
+needs to look at the work without the
+ 
+
+00:08:50.797 --> 00:08:52.787 align:start position:0%
+needs to look at the work without the
+builder's<00:08:51.197><c> reasoning</c><00:08:51.797><c> in</c><00:08:51.897><c> its</c><00:08:52.097><c> head.</c><00:08:52.597><c> Once</c>
+
+00:08:52.787 --> 00:08:52.797 align:start position:0%
+builder's reasoning in its head. Once
+ 
+
+00:08:52.797 --> 00:08:54.687 align:start position:0%
+builder's reasoning in its head. Once
+you<00:08:52.897><c> know</c><00:08:53.097><c> which</c><00:08:53.397><c> jobs</c><00:08:53.697><c> get</c><00:08:53.897><c> their</c><00:08:54.097><c> own</c><00:08:54.297><c> agent,</c>
+
+00:08:54.687 --> 00:08:54.697 align:start position:0%
+you know which jobs get their own agent,
+ 
+
+00:08:54.697 --> 00:08:56.587 align:start position:0%
+you know which jobs get their own agent,
+the<00:08:54.797><c> next</c><00:08:55.097><c> question</c><00:08:55.497><c> is</c><00:08:55.697><c> where</c><00:08:55.997><c> each</c><00:08:56.297><c> job's</c>
+
+00:08:56.587 --> 00:08:56.597 align:start position:0%
+the next question is where each job's
+ 
+
+00:08:56.597 --> 00:08:58.487 align:start position:0%
+the next question is where each job's
+instructions<00:08:57.197><c> should</c><00:08:57.397><c> go.</c><00:08:57.797><c> So</c><00:08:57.997><c> if</c><00:08:58.097><c> you</c><00:08:58.197><c> keep</c>
+
+00:08:58.487 --> 00:08:58.497 align:start position:0%
+instructions should go. So if you keep
+ 
+
+00:08:58.497 --> 00:09:00.087 align:start position:0%
+instructions should go. So if you keep
+telling<00:08:58.797><c> Claude</c><00:08:59.097><c> to</c><00:08:59.297><c> start</c><00:08:59.497><c> an</c><00:08:59.697><c> agent</c><00:08:59.997><c> that</c>
+
+00:09:00.087 --> 00:09:00.097 align:start position:0%
+telling Claude to start an agent that
+ 
+
+00:09:00.097 --> 00:09:01.887 align:start position:0%
+telling Claude to start an agent that
+reviews<00:09:00.597><c> your</c><00:09:00.697><c> code</c><00:09:01.097><c> your</c><00:09:01.197><c> way,</c><00:09:01.597><c> those</c>
+
+00:09:01.887 --> 00:09:01.897 align:start position:0%
+reviews your code your way, those
+ 
+
+00:09:01.897 --> 00:09:03.687 align:start position:0%
+reviews your code your way, those
+instructions<00:09:02.497><c> should</c><00:09:02.697><c> become</c><00:09:03.097><c> a</c><00:09:03.097><c> skill.</c><00:09:03.597><c> And</c>
+
+00:09:03.687 --> 00:09:03.697 align:start position:0%
+instructions should become a skill. And
+ 
+
+00:09:03.697 --> 00:09:05.487 align:start position:0%
+instructions should become a skill. And
+a<00:09:03.797><c> review</c><00:09:04.097><c> is</c><00:09:04.297><c> one</c><00:09:04.397><c> of</c><00:09:04.497><c> the</c><00:09:04.597><c> jobs</c><00:09:04.897><c> that</c><00:09:05.097><c> works</c>
+
+00:09:05.487 --> 00:09:05.497 align:start position:0%
+a review is one of the jobs that works
+ 
+
+00:09:05.497 --> 00:09:07.387 align:start position:0%
+a review is one of the jobs that works
+well<00:09:05.697><c> as</c><00:09:05.797><c> a</c><00:09:05.897><c> sub</c><00:09:06.197><c> agent</c><00:09:06.497><c> because</c><00:09:06.797><c> the</c><00:09:06.897><c> reviewer</c>
+
+00:09:07.387 --> 00:09:07.397 align:start position:0%
+well as a sub agent because the reviewer
+ 
+
+00:09:07.397 --> 00:09:09.087 align:start position:0%
+well as a sub agent because the reviewer
+needs<00:09:07.697><c> to</c><00:09:07.797><c> look</c><00:09:07.997><c> at</c><00:09:08.097><c> the</c><00:09:08.197><c> work</c><00:09:08.497><c> with</c><00:09:08.697><c> fresh</c>
+
+00:09:09.087 --> 00:09:09.097 align:start position:0%
+needs to look at the work with fresh
+ 
+
+00:09:09.097 --> 00:09:10.987 align:start position:0%
+needs to look at the work with fresh
+eyes.<00:09:09.397><c> So</c><00:09:09.497><c> you</c><00:09:09.697><c> give</c><00:09:09.997><c> that</c><00:09:10.197><c> skill</c><00:09:10.497><c> to</c><00:09:10.597><c> the</c><00:09:10.697><c> sub</c>
+
+00:09:10.987 --> 00:09:10.997 align:start position:0%
+eyes. So you give that skill to the sub
+ 
+
+00:09:10.997 --> 00:09:12.787 align:start position:0%
+eyes. So you give that skill to the sub
+agent<00:09:11.397><c> and</c><00:09:11.497><c> it</c><00:09:11.597><c> should</c><00:09:11.897><c> be</c><00:09:11.997><c> the</c><00:09:12.197><c> only</c><00:09:12.397><c> one</c><00:09:12.597><c> it</c>
+
+00:09:12.787 --> 00:09:12.797 align:start position:0%
+agent and it should be the only one it
+ 
+
+00:09:12.797 --> 00:09:14.787 align:start position:0%
+agent and it should be the only one it
+loads.<00:09:13.297><c> And</c><00:09:13.397><c> if</c><00:09:13.497><c> your</c><00:09:13.697><c> main</c><00:09:13.997><c> session</c><00:09:14.497><c> needs</c>
+
+00:09:14.787 --> 00:09:14.797 align:start position:0%
+loads. And if your main session needs
+ 
+
+00:09:14.797 --> 00:09:16.587 align:start position:0%
+loads. And if your main session needs
+those<00:09:14.997><c> review</c><00:09:15.397><c> rules</c><00:09:15.697><c> while</c><00:09:15.897><c> it's</c><00:09:16.097><c> building,</c>
+
+00:09:16.587 --> 00:09:16.597 align:start position:0%
+those review rules while it's building,
+ 
+
+00:09:16.597 --> 00:09:18.487 align:start position:0%
+those review rules while it's building,
+it<00:09:16.697><c> can</c><00:09:16.897><c> just</c><00:09:17.097><c> load</c><00:09:17.397><c> that</c><00:09:17.597><c> skill.</c><00:09:17.997><c> So</c><00:09:18.197><c> you</c><00:09:18.297><c> only</c>
+
+00:09:18.487 --> 00:09:18.497 align:start position:0%
+it can just load that skill. So you only
+ 
+
+00:09:18.497 --> 00:09:20.387 align:start position:0%
+it can just load that skill. So you only
+need<00:09:18.697><c> to</c><00:09:18.797><c> write</c><00:09:19.097><c> the</c><00:09:19.197><c> instructions</c><00:09:19.797><c> once.</c><00:09:20.297><c> A</c>
+
+00:09:20.387 --> 00:09:20.397 align:start position:0%
+need to write the instructions once. A
+ 
+
+00:09:20.397 --> 00:09:22.487 align:start position:0%
+need to write the instructions once. A
+skill<00:09:20.697><c> costs</c><00:09:21.097><c> less</c><00:09:21.397><c> than</c><00:09:21.597><c> a</c><00:09:21.697><c> sub</c><00:09:21.897><c> agent</c><00:09:22.297><c> here</c>
+
+00:09:22.487 --> 00:09:22.497 align:start position:0%
+skill costs less than a sub agent here
+ 
+
+00:09:22.497 --> 00:09:24.787 align:start position:0%
+skill costs less than a sub agent here
+because<00:09:22.897><c> only</c><00:09:23.297><c> its</c><00:09:23.397><c> short</c><00:09:23.697><c> description</c><00:09:24.297><c> loads</c>
+
+00:09:24.787 --> 00:09:24.797 align:start position:0%
+because only its short description loads
+ 
+
+00:09:24.797 --> 00:09:26.487 align:start position:0%
+because only its short description loads
+until<00:09:25.097><c> the</c><00:09:25.297><c> skill</c><00:09:25.497><c> is</c><00:09:25.697><c> needed</c><00:09:26.097><c> and</c><00:09:26.297><c> then</c><00:09:26.397><c> the</c>
+
+00:09:26.487 --> 00:09:26.497 align:start position:0%
+until the skill is needed and then the
+ 
+
+00:09:26.497 --> 00:09:28.887 align:start position:0%
+until the skill is needed and then the
+whole<00:09:26.797><c> thing</c><00:09:27.097><c> loads.</c><00:09:27.797><c> But</c><00:09:27.997><c> a</c><00:09:28.097><c> sub</c><00:09:28.297><c> agent</c><00:09:28.697><c> with</c>
+
+00:09:28.887 --> 00:09:28.897 align:start position:0%
+whole thing loads. But a sub agent with
+ 
+
+00:09:28.897 --> 00:09:30.987 align:start position:0%
+whole thing loads. But a sub agent with
+one<00:09:29.097><c> skill</c><00:09:29.397><c> can</c><00:09:29.597><c> still</c><00:09:29.897><c> end</c><00:09:30.097><c> up</c><00:09:30.197><c> loading</c><00:09:30.597><c> a</c><00:09:30.697><c> lot</c>
+
+00:09:30.987 --> 00:09:30.997 align:start position:0%
+one skill can still end up loading a lot
+ 
+
+00:09:30.997 --> 00:09:33.087 align:start position:0%
+one skill can still end up loading a lot
+more<00:09:31.197><c> than</c><00:09:31.297><c> that</c><00:09:31.497><c> skill.</c><00:09:31.997><c> So</c><00:09:32.197><c> each</c><00:09:32.497><c> sub</c><00:09:32.697><c> agent</c>
+
+00:09:33.087 --> 00:09:33.097 align:start position:0%
+more than that skill. So each sub agent
+ 
+
+00:09:33.097 --> 00:09:34.987 align:start position:0%
+more than that skill. So each sub agent
+needs<00:09:33.297><c> to</c><00:09:33.397><c> be</c><00:09:33.597><c> set</c><00:09:33.897><c> up</c><00:09:33.997><c> with</c><00:09:34.197><c> only</c><00:09:34.497><c> what</c><00:09:34.697><c> its</c>
+
+00:09:34.987 --> 00:09:34.997 align:start position:0%
+needs to be set up with only what its
+ 
+
+00:09:34.997 --> 00:09:36.887 align:start position:0%
+needs to be set up with only what its
+job<00:09:35.197><c> needs</c><00:09:35.697><c> and</c><00:09:35.797><c> you</c><00:09:35.897><c> don't</c><00:09:36.097><c> have</c><00:09:36.297><c> to</c><00:09:36.397><c> edit</c><00:09:36.697><c> any</c>
+
+00:09:36.887 --> 00:09:36.897 align:start position:0%
+job needs and you don't have to edit any
+ 
+
+00:09:36.897 --> 00:09:38.887 align:start position:0%
+job needs and you don't have to edit any
+files<00:09:37.297><c> for</c><00:09:37.397><c> this</c><00:09:37.697><c> because</c><00:09:37.997><c> you</c><00:09:38.097><c> can</c><00:09:38.297><c> just</c><00:09:38.597><c> ask</c>
+
+00:09:38.887 --> 00:09:38.897 align:start position:0%
+files for this because you can just ask
+ 
+
+00:09:38.897 --> 00:09:41.087 align:start position:0%
+files for this because you can just ask
+Claude<00:09:39.197><c> code</c><00:09:39.497><c> to</c><00:09:39.697><c> set</c><00:09:39.897><c> up</c><00:09:40.097><c> each</c><00:09:40.297><c> sub</c><00:09:40.597><c> agent</c><00:09:40.897><c> for</c>
+
+00:09:41.087 --> 00:09:41.097 align:start position:0%
+Claude code to set up each sub agent for
+ 
+
+00:09:41.097 --> 00:09:43.187 align:start position:0%
+Claude code to set up each sub agent for
+you.<00:09:41.497><c> First,</c><00:09:41.897><c> you</c><00:09:41.997><c> can</c><00:09:42.197><c> ask</c><00:09:42.497><c> Claude</c><00:09:42.797><c> code</c><00:09:43.097><c> to</c>
+
+00:09:43.187 --> 00:09:43.197 align:start position:0%
+you. First, you can ask Claude code to
+ 
+
+00:09:43.197 --> 00:09:45.187 align:start position:0%
+you. First, you can ask Claude code to
+set<00:09:43.397><c> up</c><00:09:43.597><c> your</c><00:09:43.797><c> agent</c><00:09:44.197><c> so</c><00:09:44.297><c> it</c><00:09:44.397><c> only</c><00:09:44.697><c> gets</c><00:09:44.897><c> that</c>
+
+00:09:45.187 --> 00:09:45.197 align:start position:0%
+set up your agent so it only gets that
+ 
+
+00:09:45.197 --> 00:09:47.287 align:start position:0%
+set up your agent so it only gets that
+one<00:09:45.397><c> skill</c><00:09:45.897><c> and</c><00:09:46.097><c> isn't</c><00:09:46.297><c> allowed</c><00:09:46.597><c> to</c><00:09:46.797><c> load</c><00:09:47.097><c> any</c>
+
+00:09:47.287 --> 00:09:47.297 align:start position:0%
+one skill and isn't allowed to load any
+ 
+
+00:09:47.297 --> 00:09:49.287 align:start position:0%
+one skill and isn't allowed to load any
+others.<00:09:47.797><c> You</c><00:09:47.897><c> need</c><00:09:48.097><c> to</c><00:09:48.197><c> ask</c><00:09:48.497><c> for</c><00:09:48.597><c> both</c><00:09:48.897><c> parts</c>
+
+00:09:49.287 --> 00:09:49.297 align:start position:0%
+others. You need to ask for both parts
+ 
+
+00:09:49.297 --> 00:09:50.787 align:start position:0%
+others. You need to ask for both parts
+because<00:09:49.497><c> an</c><00:09:49.697><c> agent</c><00:09:49.997><c> that's</c><00:09:50.297><c> just</c><00:09:50.497><c> given</c><00:09:50.697><c> a</c>
+
+00:09:50.787 --> 00:09:50.797 align:start position:0%
+because an agent that's just given a
+ 
+
+00:09:50.797 --> 00:09:52.987 align:start position:0%
+because an agent that's just given a
+skill<00:09:51.297><c> can</c><00:09:51.397><c> still</c><00:09:51.797><c> go</c><00:09:51.997><c> and</c><00:09:52.097><c> find</c><00:09:52.397><c> other</c><00:09:52.597><c> skills</c>
+
+00:09:52.987 --> 00:09:52.997 align:start position:0%
+skill can still go and find other skills
+ 
+
+00:09:52.997 --> 00:09:55.087 align:start position:0%
+skill can still go and find other skills
+on<00:09:53.197><c> its</c><00:09:53.297><c> own.</c><00:09:53.697><c> You</c><00:09:53.697><c> can</c><00:09:53.897><c> also</c><00:09:54.197><c> ask</c><00:09:54.397><c> Claude</c><00:09:54.797><c> code</c>
+
+00:09:55.087 --> 00:09:55.097 align:start position:0%
+on its own. You can also ask Claude code
+ 
+
+00:09:55.097 --> 00:09:56.987 align:start position:0%
+on its own. You can also ask Claude code
+to<00:09:55.297><c> leave</c><00:09:55.497><c> your</c><00:09:55.697><c> project</c><00:09:56.097><c> rules</c><00:09:56.497><c> out</c><00:09:56.697><c> of</c><00:09:56.797><c> the</c>
+
+00:09:56.987 --> 00:09:56.997 align:start position:0%
+to leave your project rules out of the
+ 
+
+00:09:56.997 --> 00:09:58.687 align:start position:0%
+to leave your project rules out of the
+agent<00:09:57.297><c> if</c><00:09:57.497><c> the</c><00:09:57.597><c> job</c><00:09:57.897><c> doesn't</c><00:09:58.197><c> need</c><00:09:58.397><c> them.</c>
+
+00:09:58.687 --> 00:09:58.697 align:start position:0%
+agent if the job doesn't need them.
+ 
+
+00:09:58.697 --> 00:10:00.487 align:start position:0%
+agent if the job doesn't need them.
+Claude<00:09:58.997><c> code's</c><00:09:59.397><c> own</c><00:09:59.597><c> search</c><00:09:59.997><c> and</c><00:10:00.097><c> planning</c>
+
+00:10:00.487 --> 00:10:00.497 align:start position:0%
+Claude code's own search and planning
+ 
+
+00:10:00.497 --> 00:10:02.687 align:start position:0%
+Claude code's own search and planning
+sub<00:10:00.797><c> agents</c><00:10:01.197><c> already</c><00:10:01.597><c> start</c><00:10:01.997><c> without</c><00:10:02.297><c> them</c><00:10:02.497><c> to</c>
+
+00:10:02.687 --> 00:10:02.697 align:start position:0%
+sub agents already start without them to
+ 
+
+00:10:02.697 --> 00:10:04.487 align:start position:0%
+sub agents already start without them to
+keep<00:10:02.897><c> research</c><00:10:03.397><c> fast</c><00:10:03.797><c> and</c><00:10:03.897><c> cheap.</c><00:10:04.297><c> And</c><00:10:04.397><c> for</c>
+
+00:10:04.487 --> 00:10:04.497 align:start position:0%
+keep research fast and cheap. And for
+ 
+
+00:10:04.497 --> 00:10:06.687 align:start position:0%
+keep research fast and cheap. And for
+simple<00:10:04.897><c> jobs,</c><00:10:05.397><c> you</c><00:10:05.497><c> can</c><00:10:05.697><c> ask</c><00:10:05.997><c> for</c><00:10:06.097><c> the</c><00:10:06.297><c> agent</c>
+
+00:10:06.687 --> 00:10:06.697 align:start position:0%
+simple jobs, you can ask for the agent
+ 
+
+00:10:06.697 --> 00:10:08.887 align:start position:0%
+simple jobs, you can ask for the agent
+to<00:10:06.797><c> run</c><00:10:06.997><c> on</c><00:10:07.097><c> a</c><00:10:07.297><c> cheaper</c><00:10:07.697><c> and</c><00:10:07.897><c> faster</c><00:10:08.297><c> model</c><00:10:08.797><c> so</c>
+
+00:10:08.887 --> 00:10:08.897 align:start position:0%
+to run on a cheaper and faster model so
+ 
+
+00:10:08.897 --> 00:10:10.688 align:start position:0%
+to run on a cheaper and faster model so
+you<00:10:08.997><c> don't</c><00:10:09.297><c> use</c><00:10:09.497><c> up</c><00:10:09.697><c> as</c><00:10:09.897><c> much</c><00:10:10.097><c> of</c><00:10:10.197><c> your</c><00:10:10.298><c> limit.</c>
+
+00:10:10.688 --> 00:10:10.698 align:start position:0%
+you don't use up as much of your limit.
+ 
+
+00:10:10.698 --> 00:10:12.588 align:start position:0%
+you don't use up as much of your limit.
+But<00:10:10.798><c> there's</c><00:10:11.098><c> one</c><00:10:11.298><c> case</c><00:10:11.698><c> where</c><00:10:11.798><c> a</c><00:10:11.898><c> fresh</c><00:10:12.298><c> agent</c>
+
+00:10:12.588 --> 00:10:12.598 align:start position:0%
+But there's one case where a fresh agent
+ 
+
+00:10:12.598 --> 00:10:14.388 align:start position:0%
+But there's one case where a fresh agent
+is<00:10:12.798><c> the</c><00:10:12.898><c> wrong</c><00:10:13.198><c> choice,</c><00:10:13.598><c> and</c><00:10:13.798><c> that's</c><00:10:14.098><c> when</c><00:10:14.298><c> the</c>
+
+00:10:14.388 --> 00:10:14.398 align:start position:0%
+is the wrong choice, and that's when the
+ 
+
+00:10:14.398 --> 00:10:16.588 align:start position:0%
+is the wrong choice, and that's when the
+job<00:10:14.698><c> needs</c><00:10:15.098><c> what</c><00:10:15.298><c> your</c><00:10:15.398><c> main</c><00:10:15.698><c> session</c><00:10:16.198><c> already</c>
+
+00:10:16.588 --> 00:10:16.598 align:start position:0%
+job needs what your main session already
+ 
+
+00:10:16.598 --> 00:10:18.688 align:start position:0%
+job needs what your main session already
+knows.<00:10:17.098><c> For</c><00:10:17.198><c> that,</c><00:10:17.598><c> you</c><00:10:17.698><c> can</c><00:10:17.898><c> use</c><00:10:18.098><c> a</c><00:10:18.198><c> fork,</c>
+
+00:10:18.688 --> 00:10:18.698 align:start position:0%
+knows. For that, you can use a fork,
+ 
+
+00:10:18.698 --> 00:10:20.688 align:start position:0%
+knows. For that, you can use a fork,
+which<00:10:18.798><c> is</c><00:10:18.998><c> basically</c><00:10:19.498><c> a</c><00:10:19.598><c> type</c><00:10:19.798><c> of</c><00:10:20.098><c> agent</c><00:10:20.498><c> that</c>
+
+00:10:20.688 --> 00:10:20.698 align:start position:0%
+which is basically a type of agent that
+ 
+
+00:10:20.698 --> 00:10:22.088 align:start position:0%
+which is basically a type of agent that
+starts<00:10:21.098><c> with</c><00:10:21.198><c> a</c><00:10:21.298><c> copy</c><00:10:21.598><c> of</c><00:10:21.698><c> your</c><00:10:21.898><c> whole</c>
+
+00:10:22.088 --> 00:10:22.098 align:start position:0%
+starts with a copy of your whole
+ 
+
+00:10:22.098 --> 00:10:24.288 align:start position:0%
+starts with a copy of your whole
+conversation.<00:10:22.998><c> It</c><00:10:23.098><c> also</c><00:10:23.298><c> reuses</c><00:10:23.898><c> what</c><00:10:24.098><c> your</c>
+
+00:10:24.288 --> 00:10:24.298 align:start position:0%
+conversation. It also reuses what your
+ 
+
+00:10:24.298 --> 00:10:26.088 align:start position:0%
+conversation. It also reuses what your
+main<00:10:24.598><c> session</c><00:10:24.898><c> has</c><00:10:25.098><c> already</c><00:10:25.498><c> read,</c><00:10:25.798><c> so</c><00:10:25.998><c> it</c>
+
+00:10:26.088 --> 00:10:26.098 align:start position:0%
+main session has already read, so it
+ 
+
+00:10:26.098 --> 00:10:27.988 align:start position:0%
+main session has already read, so it
+costs<00:10:26.498><c> less</c><00:10:26.698><c> than</c><00:10:26.798><c> a</c><00:10:26.898><c> fresh</c><00:10:27.298><c> agent</c><00:10:27.698><c> that</c><00:10:27.798><c> has</c>
+
+00:10:27.988 --> 00:10:27.998 align:start position:0%
+costs less than a fresh agent that has
+ 
+
+00:10:27.998 --> 00:10:29.988 align:start position:0%
+costs less than a fresh agent that has
+to<00:10:28.198><c> read</c><00:10:28.498><c> everything</c><00:10:28.998><c> again.</c><00:10:29.398><c> The</c><00:10:29.498><c> last</c><00:10:29.798><c> part</c>
+
+00:10:29.988 --> 00:10:29.998 align:start position:0%
+to read everything again. The last part
+ 
+
+00:10:29.998 --> 00:10:31.788 align:start position:0%
+to read everything again. The last part
+of<00:10:30.098><c> the</c><00:10:30.198><c> setup</c><00:10:30.598><c> is</c><00:10:30.698><c> what</c><00:10:30.898><c> your</c><00:10:31.098><c> main</c><00:10:31.398><c> session</c>
+
+00:10:31.788 --> 00:10:31.798 align:start position:0%
+of the setup is what your main session
+ 
+
+00:10:31.798 --> 00:10:33.688 align:start position:0%
+of the setup is what your main session
+does<00:10:32.098><c> with</c><00:10:32.198><c> an</c><00:10:32.298><c> agent's</c><00:10:32.698><c> answer.</c><00:10:33.198><c> Anthropic</c>
+
+00:10:33.688 --> 00:10:33.698 align:start position:0%
+does with an agent's answer. Anthropic
+ 
+
+00:10:33.698 --> 00:10:35.588 align:start position:0%
+does with an agent's answer. Anthropic
+says<00:10:33.998><c> your</c><00:10:34.198><c> main</c><00:10:34.498><c> session</c><00:10:34.798><c> should</c><00:10:34.998><c> check</c><00:10:35.298><c> that</c>
+
+00:10:35.588 --> 00:10:35.598 align:start position:0%
+says your main session should check that
+ 
+
+00:10:35.598 --> 00:10:37.488 align:start position:0%
+says your main session should check that
+answer<00:10:35.998><c> against</c><00:10:36.398><c> the</c><00:10:36.498><c> actual</c><00:10:36.898><c> files</c><00:10:37.398><c> or</c>
+
+00:10:37.488 --> 00:10:37.498 align:start position:0%
+answer against the actual files or
+ 
+
+00:10:37.498 --> 00:10:39.388 align:start position:0%
+answer against the actual files or
+results<00:10:37.998><c> before</c><00:10:38.398><c> acting</c><00:10:38.698><c> on</c><00:10:38.798><c> it.</c><00:10:39.098><c> So</c><00:10:39.198><c> when</c>
+
+00:10:39.388 --> 00:10:39.398 align:start position:0%
+results before acting on it. So when
+ 
+
+00:10:39.398 --> 00:10:41.188 align:start position:0%
+results before acting on it. So when
+your<00:10:39.498><c> review</c><00:10:39.898><c> agent</c><00:10:40.298><c> sends</c><00:10:40.598><c> back</c><00:10:40.898><c> what</c><00:10:41.098><c> it</c>
+
+00:10:41.188 --> 00:10:41.198 align:start position:0%
+your review agent sends back what it
+ 
+
+00:10:41.198 --> 00:10:42.988 align:start position:0%
+your review agent sends back what it
+found,<00:10:41.598><c> your</c><00:10:41.798><c> main</c><00:10:42.098><c> session</c><00:10:42.498><c> checks</c><00:10:42.898><c> it</c>
+
+00:10:42.988 --> 00:10:42.998 align:start position:0%
+found, your main session checks it
+ 
+
+00:10:42.998 --> 00:10:44.988 align:start position:0%
+found, your main session checks it
+against<00:10:43.298><c> the</c><00:10:43.498><c> code</c><00:10:43.798><c> before</c><00:10:44.298><c> anything</c><00:10:44.698><c> gets</c>
+
+00:10:44.988 --> 00:10:44.998 align:start position:0%
+against the code before anything gets
+ 
+
+00:10:44.998 --> 00:10:47.688 align:start position:0%
+against the code before anything gets
+merged.<00:10:45.598><c> And</c><00:10:45.798><c> your</c><00:10:45.898><c> claude.md</c><00:10:47.098><c> is</c><00:10:47.298><c> the</c><00:10:47.398><c> one</c>
+
+00:10:47.688 --> 00:10:47.698 align:start position:0%
+merged. And your claude.md is the one
+ 
+
+00:10:47.698 --> 00:10:49.688 align:start position:0%
+merged. And your claude.md is the one
+file<00:10:48.098><c> your</c><00:10:48.298><c> agents</c><00:10:48.698><c> load</c><00:10:49.098><c> every</c><00:10:49.298><c> time</c><00:10:49.598><c> they</c>
+
+00:10:49.688 --> 00:10:49.698 align:start position:0%
+file your agents load every time they
+ 
+
+00:10:49.698 --> 00:10:51.188 align:start position:0%
+file your agents load every time they
+start,<00:10:50.198><c> along</c><00:10:50.498><c> with</c><00:10:50.598><c> the</c><00:10:50.698><c> prompt</c><00:10:51.098><c> they're</c>
+
+00:10:51.188 --> 00:10:51.198 align:start position:0%
+start, along with the prompt they're
+ 
+
+00:10:51.198 --> 00:10:53.888 align:start position:0%
+start, along with the prompt they're
+given.<00:10:51.698><c> So</c><00:10:51.898><c> a</c><00:10:51.898><c> long</c><00:10:52.298><c> claude.md</c><00:10:53.398><c> costs</c><00:10:53.798><c> you</c>
+
+00:10:53.888 --> 00:10:53.898 align:start position:0%
+given. So a long claude.md costs you
+ 
+
+00:10:53.898 --> 00:10:56.188 align:start position:0%
+given. So a long claude.md costs you
+again<00:10:54.298><c> on</c><00:10:54.598><c> every</c><00:10:54.898><c> sub</c><00:10:55.198><c> agent</c><00:10:55.498><c> you</c><00:10:55.698><c> run.</c><00:10:55.998><c> And</c>
+
+00:10:56.188 --> 00:10:56.198 align:start position:0%
+again on every sub agent you run. And
+ 
+
+00:10:56.198 --> 00:10:57.888 align:start position:0%
+again on every sub agent you run. And
+they<00:10:56.298><c> say</c><00:10:56.498><c> rules</c><00:10:56.898><c> that</c><00:10:56.998><c> were</c><00:10:57.098><c> written</c><00:10:57.498><c> to</c><00:10:57.598><c> keep</c>
+
+00:10:57.888 --> 00:10:57.898 align:start position:0%
+they say rules that were written to keep
+ 
+
+00:10:57.898 --> 00:11:00.088 align:start position:0%
+they say rules that were written to keep
+older<00:10:58.198><c> models</c><00:10:58.598><c> on</c><00:10:58.798><c> track</c><00:10:59.098><c> now</c><00:10:59.298><c> make</c><00:10:59.598><c> the</c><00:10:59.698><c> agent</c>
+
+00:11:00.088 --> 00:11:00.098 align:start position:0%
+older models on track now make the agent
+ 
+
+00:11:00.098 --> 00:11:02.088 align:start position:0%
+older models on track now make the agent
+slower<00:11:00.598><c> and</c><00:11:00.698><c> less</c><00:11:00.998><c> flexible.</c><00:11:01.698><c> We</c><00:11:01.798><c> covered</c>
+
+00:11:02.088 --> 00:11:02.098 align:start position:0%
+slower and less flexible. We covered
+ 
+
+00:11:02.098 --> 00:11:04.188 align:start position:0%
+slower and less flexible. We covered
+this<00:11:02.298><c> in</c><00:11:02.398><c> our</c><00:11:02.598><c> video</c><00:11:02.998><c> on</c><00:11:03.098><c> how</c><00:11:03.298><c> the</c><00:11:03.498><c> creator</c><00:11:03.998><c> of</c>
+
+00:11:04.188 --> 00:11:04.198 align:start position:0%
+this in our video on how the creator of
+ 
+
+00:11:04.198 --> 00:11:06.188 align:start position:0%
+this in our video on how the creator of
+Claude<00:11:04.498><c> code</c><00:11:04.798><c> uses</c><00:11:05.198><c> it.</c><00:11:05.498><c> He</c><00:11:05.598><c> said</c><00:11:05.798><c> you</c><00:11:05.898><c> need</c><00:11:06.098><c> to</c>
+
+00:11:06.188 --> 00:11:06.198 align:start position:0%
+Claude code uses it. He said you need to
+ 
+
+00:11:06.198 --> 00:11:08.888 align:start position:0%
+Claude code uses it. He said you need to
+delete<00:11:06.598><c> any</c><00:11:06.798><c> line</c><00:11:07.198><c> from</c><00:11:07.298><c> your</c><00:11:07.498><c> claude.md</c><00:11:08.798><c> that</c>
+
+00:11:08.888 --> 00:11:08.898 align:start position:0%
+delete any line from your claude.md that
+ 
+
+00:11:08.898 --> 00:11:10.788 align:start position:0%
+delete any line from your claude.md that
+it<00:11:08.998><c> would</c><00:11:09.098><c> have</c><00:11:09.298><c> worked</c><00:11:09.598><c> out</c><00:11:09.798><c> on</c><00:11:09.898><c> its</c><00:11:10.198><c> own.</c><00:11:10.598><c> And</c>
+
+00:11:10.788 --> 00:11:10.798 align:start position:0%
+it would have worked out on its own. And
+ 
+
+00:11:10.798 --> 00:11:13.188 align:start position:0%
+it would have worked out on its own. And
+since<00:11:11.098><c> a</c><00:11:11.198><c> claude.md</c><00:11:12.298><c> tends</c><00:11:12.598><c> to</c><00:11:12.698><c> grow</c><00:11:12.998><c> over</c>
+
+00:11:13.188 --> 00:11:13.198 align:start position:0%
+since a claude.md tends to grow over
+ 
+
+00:11:13.198 --> 00:11:15.288 align:start position:0%
+since a claude.md tends to grow over
+time,<00:11:13.698><c> its</c><00:11:13.898><c> rules</c><00:11:14.298><c> end</c><00:11:14.498><c> up</c><00:11:14.598><c> saying</c><00:11:14.898><c> opposite</c>
+
+00:11:15.288 --> 00:11:15.298 align:start position:0%
+time, its rules end up saying opposite
+ 
+
+00:11:15.298 --> 00:11:16.888 align:start position:0%
+time, its rules end up saying opposite
+things.<00:11:15.698><c> But</c><00:11:15.898><c> you</c><00:11:15.998><c> don't</c><00:11:16.198><c> have</c><00:11:16.398><c> to</c><00:11:16.598><c> read</c>
+
+00:11:16.888 --> 00:11:16.898 align:start position:0%
+things. But you don't have to read
+ 
+
+00:11:16.898 --> 00:11:19.288 align:start position:0%
+things. But you don't have to read
+through<00:11:17.098><c> your</c><00:11:17.298><c> claude.md</c><00:11:18.498><c> line</c><00:11:18.798><c> by</c><00:11:18.898><c> line</c>
+
+00:11:19.288 --> 00:11:19.298 align:start position:0%
+through your claude.md line by line
+ 
+
+00:11:19.298 --> 00:11:21.088 align:start position:0%
+through your claude.md line by line
+yourself<00:11:19.898><c> because</c><00:11:20.198><c> Claude</c><00:11:20.498><c> code</c><00:11:20.898><c> has</c><00:11:21.098><c> a</c>
+
+00:11:21.088 --> 00:11:21.098 align:start position:0%
+yourself because Claude code has a
+ 
+
+00:11:21.098 --> 00:11:22.688 align:start position:0%
+yourself because Claude code has a
+command<00:11:21.598><c> that</c><00:11:21.698><c> checks</c><00:11:21.998><c> it</c><00:11:22.198><c> for</c><00:11:22.298><c> you.</c><00:11:22.598><c> It's</c>
+
+00:11:22.688 --> 00:11:22.698 align:start position:0%
+command that checks it for you. It's
+ 
+
+00:11:22.698 --> 00:11:24.888 align:start position:0%
+command that checks it for you. It's
+called<00:11:23.098><c> doctor</c><00:11:23.498><c> prompt</c><00:11:23.998><c> audit,</c><00:11:24.398><c> and</c><00:11:24.498><c> it</c><00:11:24.598><c> goes</c>
+
+00:11:24.888 --> 00:11:24.898 align:start position:0%
+called doctor prompt audit, and it goes
+ 
+
+00:11:24.898 --> 00:11:26.488 align:start position:0%
+called doctor prompt audit, and it goes
+through<00:11:25.098><c> your</c><00:11:25.298><c> instruction</c><00:11:25.898><c> files</c><00:11:26.298><c> and</c>
+
+00:11:26.488 --> 00:11:26.498 align:start position:0%
+through your instruction files and
+ 
+
+00:11:26.498 --> 00:11:28.088 align:start position:0%
+through your instruction files and
+skills<00:11:26.998><c> along</c><00:11:27.298><c> with</c><00:11:27.398><c> the</c><00:11:27.498><c> rest</c><00:11:27.798><c> of</c><00:11:27.898><c> your</c>
+
+00:11:28.088 --> 00:11:28.098 align:start position:0%
+skills along with the rest of your
+ 
+
+00:11:28.098 --> 00:11:29.488 align:start position:0%
+skills along with the rest of your
+setup.<00:11:28.498><c> Then</c><00:11:28.698><c> it</c><00:11:28.798><c> shows</c><00:11:29.098><c> you</c><00:11:29.298><c> which</c>
+
+00:11:29.488 --> 00:11:29.498 align:start position:0%
+setup. Then it shows you which
+ 
+
+00:11:29.498 --> 00:11:31.588 align:start position:0%
+setup. Then it shows you which
+instructions<00:11:30.198><c> are</c><00:11:30.398><c> out</c><00:11:30.598><c> of</c><00:11:30.698><c> date</c><00:11:30.998><c> or</c><00:11:31.198><c> clash</c>
+
+00:11:31.588 --> 00:11:31.598 align:start position:0%
+instructions are out of date or clash
+ 
+
+00:11:31.598 --> 00:11:33.288 align:start position:0%
+instructions are out of date or clash
+with<00:11:31.698><c> each</c><00:11:31.898><c> other.</c><00:11:32.298><c> If</c><00:11:32.398><c> you</c><00:11:32.498><c> want</c><00:11:32.798><c> Claude</c><00:11:33.098><c> to</c>
+
+00:11:33.288 --> 00:11:33.298 align:start position:0%
+with each other. If you want Claude to
+ 
+
+00:11:33.298 --> 00:11:34.988 align:start position:0%
+with each other. If you want Claude to
+never<00:11:33.598><c> do</c><00:11:33.798><c> something,</c><00:11:34.298><c> putting</c><00:11:34.598><c> it</c><00:11:34.698><c> in</c><00:11:34.798><c> your</c>
+
+00:11:34.988 --> 00:11:34.998 align:start position:0%
+never do something, putting it in your
+ 
+
+00:11:34.998 --> 00:11:37.588 align:start position:0%
+never do something, putting it in your
+claude.md<00:11:36.098><c> isn't</c><00:11:36.398><c> enough</c><00:11:36.798><c> because</c><00:11:37.098><c> that</c><00:11:37.298><c> file</c>
+
+00:11:37.588 --> 00:11:37.598 align:start position:0%
+claude.md isn't enough because that file
+ 
+
+00:11:37.598 --> 00:11:39.688 align:start position:0%
+claude.md isn't enough because that file
+is<00:11:37.698><c> just</c><00:11:37.998><c> guidance</c><00:11:38.598><c> and</c><00:11:38.698><c> not</c><00:11:38.898><c> a</c><00:11:38.998><c> rule</c><00:11:39.298><c> Claude</c>
+
+00:11:39.688 --> 00:11:39.698 align:start position:0%
+is just guidance and not a rule Claude
+ 
+
+00:11:39.698 --> 00:11:41.488 align:start position:0%
+is just guidance and not a rule Claude
+is<00:11:39.798><c> forced</c><00:11:40.098><c> to</c><00:11:40.198><c> follow.</c><00:11:40.698><c> To</c><00:11:40.798><c> decide</c><00:11:41.198><c> which</c>
+
+00:11:41.488 --> 00:11:41.498 align:start position:0%
+is forced to follow. To decide which
+ 
+
+00:11:41.498 --> 00:11:43.788 align:start position:0%
+is forced to follow. To decide which
+actions<00:11:41.898><c> need</c><00:11:42.198><c> a</c><00:11:42.298><c> hard</c><00:11:42.598><c> rule,</c><00:11:42.998><c> Lydia</c><00:11:43.298><c> Halley</c>
+
+00:11:43.788 --> 00:11:43.798 align:start position:0%
+actions need a hard rule, Lydia Halley
+ 
+
+00:11:43.798 --> 00:11:46.188 align:start position:0%
+actions need a hard rule, Lydia Halley
+from<00:11:43.998><c> Anthropic's</c><00:11:44.698><c> Claude</c><00:11:44.998><c> code</c><00:11:45.398><c> team</c><00:11:45.698><c> asks</c>
+
+00:11:46.188 --> 00:11:46.198 align:start position:0%
+from Anthropic's Claude code team asks
+ 
+
+00:11:46.198 --> 00:11:48.288 align:start position:0%
+from Anthropic's Claude code team asks
+whether<00:11:46.498><c> you</c><00:11:46.698><c> could</c><00:11:46.898><c> undo</c><00:11:47.298><c> the</c><00:11:47.598><c> action</c><00:11:48.098><c> if</c>
+
+00:11:48.288 --> 00:11:48.298 align:start position:0%
+whether you could undo the action if
+ 
+
+00:11:48.298 --> 00:11:50.088 align:start position:0%
+whether you could undo the action if
+Claude<00:11:48.598><c> got</c><00:11:48.798><c> it</c><00:11:48.898><c> wrong.</c><00:11:49.298><c> Wrong</c><00:11:49.598><c> code</c><00:11:49.998><c> can</c>
+
+00:11:50.088 --> 00:11:50.098 align:start position:0%
+Claude got it wrong. Wrong code can
+ 
+
+00:11:50.098 --> 00:11:51.888 align:start position:0%
+Claude got it wrong. Wrong code can
+always<00:11:50.398><c> be</c><00:11:50.598><c> fixed,</c><00:11:50.998><c> so</c><00:11:51.098><c> you</c><00:11:51.298><c> can</c><00:11:51.398><c> leave</c><00:11:51.698><c> that</c>
+
+00:11:51.888 --> 00:11:51.898 align:start position:0%
+always be fixed, so you can leave that
+ 
+
+00:11:51.898 --> 00:11:53.688 align:start position:0%
+always be fixed, so you can leave that
+to<00:11:51.998><c> the</c><00:11:52.098><c> model.</c><00:11:52.598><c> But</c><00:11:52.698><c> deleted</c><00:11:53.198><c> work</c><00:11:53.498><c> or</c><00:11:53.598><c> a</c>
+
+00:11:53.688 --> 00:11:53.698 align:start position:0%
+to the model. But deleted work or a
+ 
+
+00:11:53.698 --> 00:11:55.888 align:start position:0%
+to the model. But deleted work or a
+leaked<00:11:53.998><c> secret</c><00:11:54.498><c> key</c><00:11:54.798><c> is</c><00:11:54.998><c> something</c><00:11:55.398><c> you</c><00:11:55.598><c> can't</c>
+
+00:11:55.888 --> 00:11:55.898 align:start position:0%
+leaked secret key is something you can't
+ 
+
+00:11:55.898 --> 00:11:57.888 align:start position:0%
+leaked secret key is something you can't
+take<00:11:56.098><c> back.</c><00:11:56.498><c> So</c><00:11:56.798><c> if</c><00:11:56.998><c> you</c><00:11:57.198><c> only</c><00:11:57.498><c> want</c><00:11:57.698><c> to</c>
+
+00:11:57.888 --> 00:11:57.898 align:start position:0%
+take back. So if you only want to
+ 
+
+00:11:57.898 --> 00:11:59.688 align:start position:0%
+take back. So if you only want to
+approve<00:11:58.198><c> an</c><00:11:58.298><c> action</c><00:11:58.698><c> before</c><00:11:58.998><c> it</c><00:11:59.198><c> runs,</c><00:11:59.598><c> you</c>
+
+00:11:59.688 --> 00:11:59.698 align:start position:0%
+approve an action before it runs, you
+ 
+
+00:11:59.698 --> 00:12:02.388 align:start position:0%
+approve an action before it runs, you
+can<00:11:59.898><c> tell</c><00:12:00.098><c> Claude</c><00:12:00.498><c> in</c><00:12:00.598><c> your</c><00:12:00.798><c> claude.md</c><00:12:01.998><c> to</c><00:12:02.098><c> ask</c>
+
+00:12:02.388 --> 00:12:02.398 align:start position:0%
+can tell Claude in your claude.md to ask
+ 
+
+00:12:02.398 --> 00:12:04.388 align:start position:0%
+can tell Claude in your claude.md to ask
+you<00:12:02.498><c> first.</c><00:12:03.098><c> But</c><00:12:03.198><c> for</c><00:12:03.298><c> the</c><00:12:03.498><c> actions</c><00:12:03.898><c> that</c><00:12:04.098><c> must</c>
+
+00:12:04.388 --> 00:12:04.398 align:start position:0%
+you first. But for the actions that must
+ 
+
+00:12:04.398 --> 00:12:06.488 align:start position:0%
+you first. But for the actions that must
+never<00:12:04.698><c> happen,</c><00:12:05.098><c> you</c><00:12:05.198><c> need</c><00:12:05.498><c> a</c><00:12:05.498><c> deny</c><00:12:05.998><c> rule</c><00:12:06.298><c> in</c>
+
+00:12:06.488 --> 00:12:06.498 align:start position:0%
+never happen, you need a deny rule in
+ 
+
+00:12:06.498 --> 00:12:08.288 align:start position:0%
+never happen, you need a deny rule in
+your<00:12:06.598><c> permission</c><00:12:07.098><c> settings</c><00:12:07.598><c> that</c><00:12:07.798><c> blocks</c><00:12:08.198><c> the</c>
+
+00:12:08.288 --> 00:12:08.298 align:start position:0%
+your permission settings that blocks the
+ 
+
+00:12:08.298 --> 00:12:10.488 align:start position:0%
+your permission settings that blocks the
+action<00:12:08.698><c> completely.</c><00:12:09.498><c> Claude</c><00:12:09.798><c> code</c><00:12:10.098><c> checks</c>
+
+00:12:10.488 --> 00:12:10.498 align:start position:0%
+action completely. Claude code checks
+ 
+
+00:12:10.498 --> 00:12:12.388 align:start position:0%
+action completely. Claude code checks
+deny<00:12:10.898><c> rules</c><00:12:11.198><c> before</c><00:12:11.598><c> any</c><00:12:11.798><c> of</c><00:12:11.998><c> your</c><00:12:12.198><c> other</c>
+
+00:12:12.388 --> 00:12:12.398 align:start position:0%
+deny rules before any of your other
+ 
+
+00:12:12.398 --> 00:12:14.089 align:start position:0%
+deny rules before any of your other
+permission<00:12:12.898><c> rules,</c><00:12:13.299><c> So</c><00:12:13.399><c> nothing</c><00:12:13.799><c> else</c><00:12:13.999><c> can</c>
+
+00:12:14.089 --> 00:12:14.099 align:start position:0%
+permission rules, So nothing else can
+ 
+
+00:12:14.099 --> 00:12:16.089 align:start position:0%
+permission rules, So nothing else can
+let<00:12:14.299><c> that</c><00:12:14.499><c> action</c><00:12:14.899><c> through.</c><00:12:15.299><c> For</c><00:12:15.299><c> example,</c><00:12:15.999><c> if</c>
+
+00:12:16.089 --> 00:12:16.099 align:start position:0%
+let that action through. For example, if
+ 
+
+00:12:16.099 --> 00:12:17.989 align:start position:0%
+let that action through. For example, if
+you<00:12:16.199><c> never</c><00:12:16.499><c> want</c><00:12:16.699><c> Claude</c><00:12:17.099><c> reading</c><00:12:17.499><c> the</c><00:12:17.599><c> file</c>
+
+00:12:17.989 --> 00:12:17.999 align:start position:0%
+you never want Claude reading the file
+ 
+
+00:12:17.999 --> 00:12:19.989 align:start position:0%
+you never want Claude reading the file
+where<00:12:18.199><c> your</c><00:12:18.299><c> secret</c><00:12:18.699><c> keys</c><00:12:18.999><c> live,</c><00:12:19.299><c> a</c><00:12:19.299><c> deny</c><00:12:19.699><c> rule</c>
+
+00:12:19.989 --> 00:12:19.999 align:start position:0%
+where your secret keys live, a deny rule
+ 
+
+00:12:19.999 --> 00:12:22.089 align:start position:0%
+where your secret keys live, a deny rule
+stops<00:12:20.399><c> it</c><00:12:20.499><c> from</c><00:12:20.699><c> opening</c><00:12:21.099><c> that</c><00:12:21.299><c> file.</c><00:12:21.799><c> And</c><00:12:21.899><c> for</c>
+
+00:12:22.089 --> 00:12:22.099 align:start position:0%
+stops it from opening that file. And for
+ 
+
+00:12:22.099 --> 00:12:24.289 align:start position:0%
+stops it from opening that file. And for
+actions<00:12:22.599><c> a</c><00:12:22.699><c> deny</c><00:12:22.999><c> rule</c><00:12:23.299><c> can't</c><00:12:23.599><c> describe,</c><00:12:24.199><c> you</c>
+
+00:12:24.289 --> 00:12:24.299 align:start position:0%
+actions a deny rule can't describe, you
+ 
+
+00:12:24.299 --> 00:12:25.889 align:start position:0%
+actions a deny rule can't describe, you
+can<00:12:24.499><c> set</c><00:12:24.599><c> up</c><00:12:24.799><c> a</c><00:12:24.899><c> hook</c><00:12:25.199><c> that</c><00:12:25.299><c> checks</c><00:12:25.599><c> each</c>
+
+00:12:25.889 --> 00:12:25.899 align:start position:0%
+can set up a hook that checks each
+ 
+
+00:12:25.899 --> 00:12:27.989 align:start position:0%
+can set up a hook that checks each
+action<00:12:26.199><c> before</c><00:12:26.499><c> Claude</c><00:12:26.899><c> goes</c><00:12:27.199><c> ahead</c><00:12:27.499><c> with</c><00:12:27.599><c> it.</c>
+
+00:12:27.989 --> 00:12:27.999 align:start position:0%
+action before Claude goes ahead with it.
+ 
+
+00:12:27.999 --> 00:12:29.589 align:start position:0%
+action before Claude goes ahead with it.
+Once<00:12:28.019><c> [snorts]</c><00:12:28.299><c> your</c><00:12:28.499><c> workflow</c><00:12:28.999><c> is</c><00:12:29.099><c> set</c><00:12:29.299><c> up,</c>
+
+00:12:29.589 --> 00:12:29.599 align:start position:0%
+Once [snorts] your workflow is set up,
+ 
+
+00:12:29.599 --> 00:12:31.489 align:start position:0%
+Once [snorts] your workflow is set up,
+you<00:12:29.699><c> still</c><00:12:30.099><c> don't</c><00:12:30.299><c> know</c><00:12:30.599><c> whether</c><00:12:30.899><c> each</c><00:12:31.199><c> change</c>
+
+00:12:31.489 --> 00:12:31.499 align:start position:0%
+you still don't know whether each change
+ 
+
+00:12:31.499 --> 00:12:33.489 align:start position:0%
+you still don't know whether each change
+made<00:12:31.699><c> it</c><00:12:31.899><c> better</c><00:12:32.199><c> or</c><00:12:32.399><c> broke</c><00:12:32.699><c> part</c><00:12:32.999><c> of</c><00:12:33.099><c> it.</c><00:12:33.299><c> So</c>
+
+00:12:33.489 --> 00:12:33.499 align:start position:0%
+made it better or broke part of it. So
+ 
+
+00:12:33.499 --> 00:12:35.789 align:start position:0%
+made it better or broke part of it. So
+Anthropic's<00:12:34.099><c> advice</c><00:12:34.499><c> is</c><00:12:34.699><c> to</c><00:12:34.799><c> run</c><00:12:34.999><c> the</c><00:12:35.099><c> same</c><00:12:35.499><c> 10</c>
+
+00:12:35.789 --> 00:12:35.799 align:start position:0%
+Anthropic's advice is to run the same 10
+ 
+
+00:12:35.799 --> 00:12:37.889 align:start position:0%
+Anthropic's advice is to run the same 10
+tasks<00:12:36.299><c> from</c><00:12:36.499><c> your</c><00:12:36.599><c> own</c><00:12:36.899><c> work</c><00:12:37.199><c> before</c><00:12:37.699><c> and</c>
+
+00:12:37.889 --> 00:12:37.899 align:start position:0%
+tasks from your own work before and
+ 
+
+00:12:37.899 --> 00:12:39.789 align:start position:0%
+tasks from your own work before and
+after<00:12:38.299><c> every</c><00:12:38.499><c> change</c><00:12:39.099><c> and</c><00:12:39.199><c> look</c><00:12:39.299><c> at</c><00:12:39.499><c> which</c>
+
+00:12:39.789 --> 00:12:39.799 align:start position:0%
+after every change and look at which
+ 
+
+00:12:39.799 --> 00:12:41.889 align:start position:0%
+after every change and look at which
+tasks<00:12:40.299><c> went</c><00:12:40.499><c> from</c><00:12:40.699><c> working</c><00:12:41.199><c> to</c><00:12:41.299><c> broken.</c><00:12:41.799><c> When</c>
+
+00:12:41.889 --> 00:12:41.899 align:start position:0%
+tasks went from working to broken. When
+ 
+
+00:12:41.899 --> 00:12:43.789 align:start position:0%
+tasks went from working to broken. When
+they<00:12:42.099><c> tried</c><00:12:42.499><c> this</c><00:12:42.699><c> on</c><00:12:42.899><c> a</c><00:12:42.899><c> sample</c><00:12:43.299><c> support</c>
+
+00:12:43.789 --> 00:12:43.799 align:start position:0%
+they tried this on a sample support
+ 
+
+00:12:43.799 --> 00:12:45.989 align:start position:0%
+they tried this on a sample support
+agent,<00:12:44.299><c> folding</c><00:12:44.699><c> one</c><00:12:44.999><c> sub</c><00:12:45.299><c> agent</c><00:12:45.599><c> into</c><00:12:45.899><c> the</c>
+
+00:12:45.989 --> 00:12:45.999 align:start position:0%
+agent, folding one sub agent into the
+ 
+
+00:12:45.999 --> 00:12:48.189 align:start position:0%
+agent, folding one sub agent into the
+main<00:12:46.299><c> agent</c><00:12:46.699><c> made</c><00:12:46.899><c> it</c><00:12:47.099><c> faster,</c><00:12:47.599><c> but</c><00:12:47.699><c> it</c><00:12:47.899><c> also</c>
+
+00:12:48.189 --> 00:12:48.199 align:start position:0%
+main agent made it faster, but it also
+ 
+
+00:12:48.199 --> 00:12:49.989 align:start position:0%
+main agent made it faster, but it also
+broke<00:12:48.499><c> one</c><00:12:48.699><c> of</c><00:12:48.799><c> the</c><00:12:48.899><c> steps</c><00:12:49.299><c> it</c><00:12:49.399><c> used</c><00:12:49.699><c> to</c><00:12:49.799><c> get</c>
+
+00:12:49.989 --> 00:12:49.999 align:start position:0%
+broke one of the steps it used to get
+ 
+
+00:12:49.999 --> 00:12:52.389 align:start position:0%
+broke one of the steps it used to get
+right.<00:12:50.399><c> That</c><00:12:50.599><c> step</c><00:12:51.099><c> only</c><00:12:51.399><c> broke</c><00:12:51.799><c> in</c><00:12:51.999><c> one</c><00:12:52.199><c> run</c>
+
+00:12:52.389 --> 00:12:52.399 align:start position:0%
+right. That step only broke in one run
+ 
+
+00:12:52.399 --> 00:12:54.389 align:start position:0%
+right. That step only broke in one run
+out<00:12:52.599><c> of</c><00:12:52.699><c> two.</c><00:12:53.099><c> So</c><00:12:53.299><c> you</c><00:12:53.399><c> need</c><00:12:53.599><c> to</c><00:12:53.799><c> run</c><00:12:53.999><c> every</c>
+
+00:12:54.389 --> 00:12:54.399 align:start position:0%
+out of two. So you need to run every
+ 
+
+00:12:54.399 --> 00:12:56.289 align:start position:0%
+out of two. So you need to run every
+task<00:12:54.799><c> more</c><00:12:54.999><c> than</c><00:12:55.299><c> once.</c><00:12:55.699><c> And</c><00:12:55.699><c> if</c><00:12:55.899><c> you</c><00:12:55.999><c> want</c>
+
+00:12:56.289 --> 00:12:56.299 align:start position:0%
+task more than once. And if you want
+ 
+
+00:12:56.299 --> 00:12:58.289 align:start position:0%
+task more than once. And if you want
+Claude<00:12:56.599><c> code</c><00:12:56.899><c> to</c><00:12:57.099><c> run</c><00:12:57.299><c> these</c><00:12:57.499><c> tests</c><00:12:57.899><c> for</c><00:12:57.999><c> you,</c>
+
+00:12:58.289 --> 00:12:58.299 align:start position:0%
+Claude code to run these tests for you,
+ 
+
+00:12:58.299 --> 00:13:00.389 align:start position:0%
+Claude code to run these tests for you,
+the<00:12:58.399><c> skill</c><00:12:58.699><c> creator</c><00:12:59.199><c> plugin</c><00:12:59.599><c> can</c><00:12:59.799><c> run</c><00:13:00.099><c> each</c>
+
+00:13:00.389 --> 00:13:00.399 align:start position:0%
+the skill creator plugin can run each
+ 
+
+00:13:00.399 --> 00:13:02.489 align:start position:0%
+the skill creator plugin can run each
+one<00:13:00.699><c> in</c><00:13:00.799><c> a</c><00:13:00.799><c> fresh</c><00:13:01.199><c> sub</c><00:13:01.499><c> agent</c><00:13:01.799><c> and</c><00:13:01.999><c> compare</c><00:13:02.299><c> the</c>
+
+00:13:02.489 --> 00:13:02.499 align:start position:0%
+one in a fresh sub agent and compare the
+ 
+
+00:13:02.499 --> 00:13:04.689 align:start position:0%
+one in a fresh sub agent and compare the
+results<00:13:02.899><c> with</c><00:13:03.299><c> and</c><00:13:03.499><c> without</c><00:13:03.899><c> a</c><00:13:03.899><c> skill.</c><00:13:04.599><c> Skills</c>
+
+00:13:04.689 --> 00:13:04.699 align:start position:0%
+results with and without a skill. Skills
+ 
+
+00:13:04.699 --> 00:13:06.789 align:start position:0%
+results with and without a skill. Skills
+[snorts]<00:13:04.999><c> pile</c><00:13:05.399><c> up</c><00:13:05.499><c> the</c><00:13:05.599><c> same</c><00:13:05.899><c> way</c><00:13:06.099><c> sub</c><00:13:06.399><c> agents</c>
+
+00:13:06.789 --> 00:13:06.799 align:start position:0%
+[snorts] pile up the same way sub agents
+ 
+
+00:13:06.799 --> 00:13:08.789 align:start position:0%
+[snorts] pile up the same way sub agents
+do.<00:13:07.099><c> So</c><00:13:07.299><c> a</c><00:13:07.299><c> workflow</c><00:13:07.899><c> you</c><00:13:07.999><c> set</c><00:13:08.199><c> up</c><00:13:08.399><c> today</c>
+
+00:13:08.789 --> 00:13:08.799 align:start position:0%
+do. So a workflow you set up today
+ 
+
+00:13:08.799 --> 00:13:10.489 align:start position:0%
+do. So a workflow you set up today
+doesn't<00:13:09.099><c> stay</c><00:13:09.299><c> lean</c><00:13:09.599><c> on</c><00:13:09.699><c> its</c><00:13:09.899><c> own.</c><00:13:10.299><c> Every</c>
+
+00:13:10.489 --> 00:13:10.499 align:start position:0%
+doesn't stay lean on its own. Every
+ 
+
+00:13:10.499 --> 00:13:12.589 align:start position:0%
+doesn't stay lean on its own. Every
+skill<00:13:10.799><c> you</c><00:13:10.999><c> have</c><00:13:11.299><c> adds</c><00:13:11.599><c> to</c><00:13:11.799><c> what</c><00:13:11.999><c> gets</c><00:13:12.199><c> loaded</c>
+
+00:13:12.589 --> 00:13:12.599 align:start position:0%
+skill you have adds to what gets loaded
+ 
+
+00:13:12.599 --> 00:13:14.289 align:start position:0%
+skill you have adds to what gets loaded
+in<00:13:12.699><c> every</c><00:13:12.999><c> session,</c><00:13:13.499><c> whether</c><00:13:13.799><c> it's</c><00:13:13.899><c> used</c><00:13:14.299><c> or</c>
+
+00:13:14.289 --> 00:13:14.299 align:start position:0%
+in every session, whether it's used or
+ 
+
+00:13:14.299 --> 00:13:16.289 align:start position:0%
+in every session, whether it's used or
+not.<00:13:14.599><c> To</c><00:13:14.699><c> find</c><00:13:15.099><c> the</c><00:13:15.199><c> skills</c><00:13:15.499><c> you</c><00:13:15.699><c> don't</c><00:13:15.999><c> need,</c>
+
+00:13:16.289 --> 00:13:16.299 align:start position:0%
+not. To find the skills you don't need,
+ 
+
+00:13:16.299 --> 00:13:18.389 align:start position:0%
+not. To find the skills you don't need,
+Claude<00:13:16.599><c> code</c><00:13:16.999><c> has</c><00:13:17.199><c> a</c><00:13:17.299><c> command</c><00:13:17.699><c> called</c><00:13:17.999><c> skill</c>
+
+00:13:18.389 --> 00:13:18.399 align:start position:0%
+Claude code has a command called skill
+ 
+
+00:13:18.399 --> 00:13:20.189 align:start position:0%
+Claude code has a command called skill
+doctor.<00:13:18.899><c> It</c><00:13:18.999><c> goes</c><00:13:19.299><c> through</c><00:13:19.499><c> every</c><00:13:19.799><c> skill</c><00:13:20.099><c> in</c>
+
+00:13:20.189 --> 00:13:20.199 align:start position:0%
+doctor. It goes through every skill in
+ 
+
+00:13:20.199 --> 00:13:22.189 align:start position:0%
+doctor. It goes through every skill in
+your<00:13:20.399><c> session</c><00:13:20.999><c> and</c><00:13:21.099><c> tells</c><00:13:21.399><c> you</c><00:13:21.499><c> what</c><00:13:21.699><c> each</c><00:13:21.999><c> one</c>
+
+00:13:22.189 --> 00:13:22.199 align:start position:0%
+your session and tells you what each one
+ 
+
+00:13:22.199 --> 00:13:24.389 align:start position:0%
+your session and tells you what each one
+costs<00:13:22.699><c> and</c><00:13:22.799><c> how</c><00:13:23.099><c> often</c><00:13:23.399><c> it</c><00:13:23.499><c> gets</c><00:13:23.799><c> used.</c><00:13:24.299><c> It</c>
+
+00:13:24.389 --> 00:13:24.399 align:start position:0%
+costs and how often it gets used. It
+ 
+
+00:13:24.399 --> 00:13:25.989 align:start position:0%
+costs and how often it gets used. It
+also<00:13:24.599><c> points</c><00:13:24.999><c> out</c><00:13:25.199><c> the</c><00:13:25.299><c> skills</c><00:13:25.699><c> that</c><00:13:25.799><c> have</c>
+
+00:13:25.989 --> 00:13:25.999 align:start position:0%
+also points out the skills that have
+ 
+
+00:13:25.999 --> 00:13:27.889 align:start position:0%
+also points out the skills that have
+never<00:13:26.299><c> been</c><00:13:26.499><c> used</c><00:13:26.999><c> and</c><00:13:27.099><c> where</c><00:13:27.299><c> to</c><00:13:27.499><c> turn</c><00:13:27.699><c> them</c>
+
+00:13:27.889 --> 00:13:27.899 align:start position:0%
+never been used and where to turn them
+ 
+
+00:13:27.899 --> 00:13:29.689 align:start position:0%
+never been used and where to turn them
+off.<00:13:28.199><c> And</c><00:13:28.299><c> the</c><00:13:28.399><c> docs</c><00:13:28.699><c> say</c><00:13:28.999><c> to</c><00:13:29.099><c> start</c><00:13:29.499><c> with</c><00:13:29.599><c> the</c>
+
+00:13:29.689 --> 00:13:29.699 align:start position:0%
+off. And the docs say to start with the
+ 
+
+00:13:29.699 --> 00:13:31.689 align:start position:0%
+off. And the docs say to start with the
+skills<00:13:30.199><c> that</c><00:13:30.299><c> cost</c><00:13:30.699><c> the</c><00:13:30.799><c> most.</c><00:13:31.299><c> Once</c><00:13:31.499><c> you've</c>
+
+00:13:31.689 --> 00:13:31.699 align:start position:0%
+skills that cost the most. Once you've
+ 
+
+00:13:31.699 --> 00:13:33.589 align:start position:0%
+skills that cost the most. Once you've
+trimmed<00:13:31.999><c> your</c><00:13:32.099><c> skills,</c><00:13:32.699><c> each</c><00:13:32.899><c> one</c><00:13:33.299><c> needs</c><00:13:33.499><c> to</c>
+
+00:13:33.589 --> 00:13:33.599 align:start position:0%
+trimmed your skills, each one needs to
+ 
+
+00:13:33.599 --> 00:13:35.689 align:start position:0%
+trimmed your skills, each one needs to
+do<00:13:33.799><c> its</c><00:13:33.999><c> own</c><00:13:34.199><c> job</c><00:13:34.499><c> with</c><00:13:34.699><c> no</c><00:13:34.899><c> overlap</c><00:13:35.499><c> and</c><00:13:35.599><c> it</c>
+
+00:13:35.689 --> 00:13:35.699 align:start position:0%
+do its own job with no overlap and it
+ 
+
+00:13:35.699 --> 00:13:37.589 align:start position:0%
+do its own job with no overlap and it
+needs<00:13:35.899><c> to</c><00:13:36.099><c> be</c><00:13:36.199><c> tested</c><00:13:36.599><c> the</c><00:13:36.699><c> same</c><00:13:37.099><c> way</c><00:13:37.299><c> as</c><00:13:37.499><c> the</c>
+
+00:13:37.589 --> 00:13:37.599 align:start position:0%
+needs to be tested the same way as the
+ 
+
+00:13:37.599 --> 00:13:39.489 align:start position:0%
+needs to be tested the same way as the
+rest<00:13:37.899><c> of</c><00:13:37.999><c> your</c><00:13:38.099><c> setup.</c><00:13:38.599><c> Anthropic</c><00:13:39.199><c> says</c>
+
+00:13:39.489 --> 00:13:39.499 align:start position:0%
+rest of your setup. Anthropic says
+ 
+
+00:13:39.499 --> 00:13:41.489 align:start position:0%
+rest of your setup. Anthropic says
+Claude<00:13:39.899><c> can</c><00:13:39.999><c> do</c><00:13:40.199><c> most</c><00:13:40.499><c> of</c><00:13:40.599><c> this</c><00:13:40.799><c> itself</c><00:13:41.299><c> with</c>
+
+00:13:41.489 --> 00:13:41.499 align:start position:0%
+Claude can do most of this itself with
+ 
+
+00:13:41.499 --> 00:13:43.589 align:start position:0%
+Claude can do most of this itself with
+skills<00:13:41.799><c> that</c><00:13:42.099><c> build</c><00:13:42.399><c> and</c><00:13:42.599><c> test</c><00:13:42.899><c> other</c><00:13:43.099><c> skills</c>
+
+00:13:43.589 --> 00:13:43.599 align:start position:0%
+skills that build and test other skills
+ 
+
+00:13:43.599 --> 00:13:45.089 align:start position:0%
+skills that build and test other skills
+and<00:13:43.699><c> clean</c><00:13:43.999><c> them</c><00:13:44.199><c> up.</c><00:13:44.499><c> For</c><00:13:44.599><c> skills</c><00:13:44.899><c> that</c>
+
+00:13:45.089 --> 00:13:45.099 align:start position:0%
+and clean them up. For skills that
+ 
+
+00:13:45.099 --> 00:13:46.789 align:start position:0%
+and clean them up. For skills that
+overlap,<00:13:45.699><c> there's</c><00:13:45.899><c> the</c><00:13:45.999><c> skill</c><00:13:46.299><c> creator</c>
+
+00:13:46.789 --> 00:13:46.799 align:start position:0%
+overlap, there's the skill creator
+ 
+
+00:13:46.799 --> 00:13:48.889 align:start position:0%
+overlap, there's the skill creator
+plugin<00:13:47.199><c> again.</c><00:13:47.699><c> According</c><00:13:47.999><c> to</c><00:13:48.199><c> Anthropic,</c><00:13:48.799><c> it</c>
+
+00:13:48.889 --> 00:13:48.899 align:start position:0%
+plugin again. According to Anthropic, it
+ 
+
+00:13:48.899 --> 00:13:50.789 align:start position:0%
+plugin again. According to Anthropic, it
+can<00:13:49.099><c> go</c><00:13:49.299><c> through</c><00:13:49.599><c> your</c><00:13:49.799><c> existing</c><00:13:50.299><c> skills</c><00:13:50.699><c> to</c>
+
+00:13:50.789 --> 00:13:50.799 align:start position:0%
+can go through your existing skills to
+ 
+
+00:13:50.799 --> 00:13:52.789 align:start position:0%
+can go through your existing skills to
+trim<00:13:51.099><c> them</c><00:13:51.299><c> down</c><00:13:51.699><c> and</c><00:13:51.899><c> clear</c><00:13:52.199><c> out</c><00:13:52.299><c> the</c><00:13:52.399><c> ones</c>
+
+00:13:52.789 --> 00:13:52.799 align:start position:0%
+trim them down and clear out the ones
+ 
+
+00:13:52.799 --> 00:13:54.469 align:start position:0%
+trim them down and clear out the ones
+that<00:13:52.899><c> repeat</c><00:13:53.299><c> each</c><00:13:53.499><c> other.</c><00:13:54.099><c> Anthropic</c>
+
+00:13:54.469 --> 00:13:54.479 align:start position:0%
+that repeat each other. Anthropic
+ 
+
+00:13:54.479 --> 00:13:55.989 align:start position:0%
+that repeat each other. Anthropic
+[snorts]<00:13:54.599><c> says</c><00:13:54.899><c> the</c><00:13:54.999><c> idea</c><00:13:55.299><c> behind</c><00:13:55.699><c> all</c><00:13:55.899><c> of</c>
+
+00:13:55.989 --> 00:13:55.999 align:start position:0%
+[snorts] says the idea behind all of
+ 
+
+00:13:55.999 --> 00:13:58.189 align:start position:0%
+[snorts] says the idea behind all of
+this<00:13:56.299><c> is</c><00:13:56.399><c> to</c><00:13:56.599><c> measure</c><00:13:56.899><c> your</c><00:13:57.099><c> setup</c><00:13:57.699><c> and</c><00:13:57.799><c> change</c>
+
+00:13:58.189 --> 00:13:58.199 align:start position:0%
+this is to measure your setup and change
+ 
+
+00:13:58.199 --> 00:13:59.889 align:start position:0%
+this is to measure your setup and change
+one<00:13:58.399><c> part</c><00:13:58.699><c> at</c><00:13:58.799><c> a</c><00:13:58.799><c> time</c><00:13:59.299><c> and</c><00:13:59.399><c> then</c><00:13:59.499><c> keep</c><00:13:59.799><c> the</c>
+
+00:13:59.889 --> 00:13:59.899 align:start position:0%
+one part at a time and then keep the
+ 
+
+00:13:59.899 --> 00:14:01.789 align:start position:0%
+one part at a time and then keep the
+changes<00:14:00.399><c> that</c><00:14:00.599><c> work.</c><00:14:00.999><c> That's</c><00:14:01.199><c> also</c><00:14:01.499><c> how</c><00:14:01.699><c> they</c>
+
+00:14:01.789 --> 00:14:01.799 align:start position:0%
+changes that work. That's also how they
+ 
+
+00:14:01.799 --> 00:14:04.189 align:start position:0%
+changes that work. That's also how they
+say<00:14:02.099><c> to</c><00:14:02.199><c> move</c><00:14:02.599><c> an</c><00:14:02.699><c> existing</c><00:14:03.299><c> workflow</c><00:14:03.699><c> over.</c>
+
+00:14:04.189 --> 00:14:04.199 align:start position:0%
+say to move an existing workflow over.
+ 
+
+00:14:04.199 --> 00:14:05.989 align:start position:0%
+say to move an existing workflow over.
+First<00:14:04.399><c> you</c><00:14:04.499><c> need</c><00:14:04.699><c> to</c><00:14:04.799><c> build</c><00:14:05.099><c> a</c><00:14:05.099><c> small</c><00:14:05.499><c> test</c><00:14:05.899><c> and</c>
+
+00:14:05.989 --> 00:14:05.999 align:start position:0%
+First you need to build a small test and
+ 
+
+00:14:05.999 --> 00:14:07.989 align:start position:0%
+First you need to build a small test and
+fold<00:14:06.399><c> one</c><00:14:06.599><c> sub</c><00:14:06.899><c> agent</c><00:14:07.299><c> into</c><00:14:07.499><c> your</c><00:14:07.699><c> main</c>
+
+00:14:07.989 --> 00:14:07.999 align:start position:0%
+fold one sub agent into your main
+ 
+
+00:14:07.999 --> 00:14:09.689 align:start position:0%
+fold one sub agent into your main
+session.<00:14:08.399><c> You</c><00:14:08.599><c> only</c><00:14:08.799><c> need</c><00:14:08.999><c> to</c><00:14:09.099><c> keep</c><00:14:09.399><c> it</c><00:14:09.499><c> as</c><00:14:09.599><c> a</c>
+
+00:14:09.689 --> 00:14:09.699 align:start position:0%
+session. You only need to keep it as a
+ 
+
+00:14:09.699 --> 00:14:11.789 align:start position:0%
+session. You only need to keep it as a
+sub<00:14:09.999><c> agent</c><00:14:10.299><c> if</c><00:14:10.499><c> the</c><00:14:10.599><c> folded</c><00:14:11.099><c> version</c><00:14:11.499><c> does</c>
+
+00:14:11.789 --> 00:14:11.799 align:start position:0%
+sub agent if the folded version does
+ 
+
+00:14:11.799 --> 00:14:13.489 align:start position:0%
+sub agent if the folded version does
+worse<00:14:12.199><c> and</c><00:14:12.299><c> then</c><00:14:12.499><c> you</c><00:14:12.599><c> can</c><00:14:12.699><c> repeat</c><00:14:13.099><c> the</c><00:14:13.199><c> same</c>
+
+00:14:13.489 --> 00:14:13.499 align:start position:0%
+worse and then you can repeat the same
+ 
+
+00:14:13.499 --> 00:14:15.289 align:start position:0%
+worse and then you can repeat the same
+steps<00:14:13.899><c> for</c><00:14:14.099><c> the</c><00:14:14.199><c> next</c><00:14:14.499><c> one.</c><00:14:14.799><c> Anthropic</c>
+
+00:14:15.289 --> 00:14:15.299 align:start position:0%
+steps for the next one. Anthropic
+ 
+
+00:14:15.299 --> 00:14:17.291 align:start position:0%
+steps for the next one. Anthropic
+expects<00:14:15.801><c> that</c><00:14:15.901><c> as</c><00:14:16.101><c> models</c><00:14:16.501><c> get</c><00:14:16.701><c> better</c><00:14:17.101><c> and</c>
+
+00:14:17.291 --> 00:14:17.301 align:start position:0%
+expects that as models get better and
+ 
+
+00:14:17.301 --> 00:14:19.191 align:start position:0%
+expects that as models get better and
+agents<00:14:17.701><c> run</c><00:14:18.001><c> for</c><00:14:18.101><c> longer,</c><00:14:18.701><c> more</c><00:14:18.901><c> of</c><00:14:19.001><c> your</c>
+
+00:14:19.191 --> 00:14:19.201 align:start position:0%
+agents run for longer, more of your
+ 
+
+00:14:19.201 --> 00:14:21.091 align:start position:0%
+agents run for longer, more of your
+sub-agents<00:14:19.901><c> will</c><00:14:20.001><c> turn</c><00:14:20.201><c> into</c><00:14:20.501><c> skills</c><00:14:21.001><c> and</c>
+
+00:14:21.091 --> 00:14:21.101 align:start position:0%
+sub-agents will turn into skills and
+ 
+
+00:14:21.101 --> 00:14:23.091 align:start position:0%
+sub-agents will turn into skills and
+tools.<00:14:21.701><c> Now,</c><00:14:21.901><c> if</c><00:14:22.001><c> you</c><00:14:22.101><c> want</c><00:14:22.301><c> a</c><00:14:22.401><c> guide</c><00:14:22.701><c> that</c><00:14:22.901><c> you</c>
+
+00:14:23.091 --> 00:14:23.101 align:start position:0%
+tools. Now, if you want a guide that you
+ 
+
+00:14:23.101 --> 00:14:24.991 align:start position:0%
+tools. Now, if you want a guide that you
+can<00:14:23.201><c> directly</c><00:14:23.701><c> give</c><00:14:23.901><c> to</c><00:14:24.001><c> your</c><00:14:24.201><c> agents</c><00:14:24.601><c> to</c><00:14:24.701><c> set</c>
+
+00:14:24.991 --> 00:14:25.001 align:start position:0%
+can directly give to your agents to set
+ 
+
+00:14:25.001 --> 00:14:26.991 align:start position:0%
+can directly give to your agents to set
+your<00:14:25.101><c> workflows</c><00:14:25.701><c> using</c><00:14:26.101><c> these</c><00:14:26.301><c> tips,</c><00:14:26.801><c> you</c><00:14:26.901><c> can</c>
+
+00:14:26.991 --> 00:14:27.001 align:start position:0%
+your workflows using these tips, you can
+ 
+
+00:14:27.001 --> 00:14:29.291 align:start position:0%
+your workflows using these tips, you can
+find<00:14:27.301><c> that</c><00:14:27.501><c> in</c><00:14:27.701><c> AI</c><00:14:28.001><c> Labs</c><00:14:28.401><c> Pro,</c><00:14:28.801><c> which</c><00:14:29.001><c> is</c><00:14:29.101><c> our</c>
+
+00:14:29.291 --> 00:14:29.301 align:start position:0%
+find that in AI Labs Pro, which is our
+ 
+
+00:14:29.301 --> 00:14:31.491 align:start position:0%
+find that in AI Labs Pro, which is our
+community.<00:14:30.001><c> So</c><00:14:30.101><c> if</c><00:14:30.301><c> you</c><00:14:30.401><c> found</c><00:14:30.801><c> value</c><00:14:31.101><c> in</c><00:14:31.201><c> what</c>
+
+00:14:31.491 --> 00:14:31.501 align:start position:0%
+community. So if you found value in what
+ 
+
+00:14:31.501 --> 00:14:33.291 align:start position:0%
+community. So if you found value in what
+we<00:14:31.601><c> do</c><00:14:32.001><c> and</c><00:14:32.101><c> want</c><00:14:32.301><c> to</c><00:14:32.401><c> support</c><00:14:32.801><c> the</c><00:14:32.901><c> channel,</c>
+
+00:14:33.291 --> 00:14:33.301 align:start position:0%
+we do and want to support the channel,
+ 
+
+00:14:33.301 --> 00:14:35.291 align:start position:0%
+we do and want to support the channel,
+this<00:14:33.501><c> is</c><00:14:33.701><c> the</c><00:14:33.801><c> best</c><00:14:34.101><c> way</c><00:14:34.201><c> to</c><00:14:34.401><c> do</c><00:14:34.601><c> it.</c><00:14:34.901><c> The</c><00:14:34.901><c> links</c>
+
+00:14:35.291 --> 00:14:35.301 align:start position:0%
+this is the best way to do it. The links
+ 
+
+00:14:35.301 --> 00:14:36.891 align:start position:0%
+this is the best way to do it. The links
+in<00:14:35.401><c> the</c><00:14:35.501><c> description.</c><00:14:36.201><c> That</c><00:14:36.401><c> brings</c><00:14:36.701><c> us</c><00:14:36.801><c> to</c>
+
+00:14:36.891 --> 00:14:36.901 align:start position:0%
+in the description. That brings us to
+ 
+
+00:14:36.901 --> 00:14:38.591 align:start position:0%
+in the description. That brings us to
+the<00:14:37.101><c> end</c><00:14:37.201><c> of</c><00:14:37.301><c> this</c><00:14:37.501><c> video.</c><00:14:38.001><c> If</c><00:14:38.101><c> you'd</c><00:14:38.201><c> like</c><00:14:38.501><c> to</c>
+
+00:14:38.591 --> 00:14:38.601 align:start position:0%
+the end of this video. If you'd like to
+ 
+
+00:14:38.601 --> 00:14:40.391 align:start position:0%
+the end of this video. If you'd like to
+support<00:14:39.001><c> the</c><00:14:39.101><c> channel</c><00:14:39.501><c> and</c><00:14:39.701><c> help</c><00:14:39.901><c> us</c><00:14:40.101><c> keep</c>
+
+00:14:40.391 --> 00:14:40.401 align:start position:0%
+support the channel and help us keep
+ 
+
+00:14:40.401 --> 00:14:42.391 align:start position:0%
+support the channel and help us keep
+making<00:14:40.801><c> videos</c><00:14:41.201><c> like</c><00:14:41.401><c> this,</c><00:14:41.801><c> you</c><00:14:41.801><c> can</c><00:14:42.001><c> do</c><00:14:42.201><c> so</c>
+
+00:14:42.391 --> 00:14:42.401 align:start position:0%
+making videos like this, you can do so
+ 
+
+00:14:42.401 --> 00:14:44.491 align:start position:0%
+making videos like this, you can do so
+by<00:14:42.601><c> using</c><00:14:42.901><c> the</c><00:14:43.001><c> Super</c><00:14:43.401><c> Thanks</c><00:14:43.701><c> button</c><00:14:44.001><c> below.</c>
+
+00:14:44.491 --> 00:14:44.501 align:start position:0%
+by using the Super Thanks button below.
+ 
+
+00:14:44.501 --> 00:14:46.291 align:start position:0%
+by using the Super Thanks button below.
+As<00:14:44.601><c> always,</c><00:14:45.201><c> thank</c><00:14:45.401><c> you</c><00:14:45.501><c> for</c><00:14:45.601><c> watching</c><00:14:46.201><c> and</c>
+
+00:14:46.291 --> 00:14:46.301 align:start position:0%
+As always, thank you for watching and
+ 
+
+00:14:46.301 --> 00:14:49.501 align:start position:0%
+As always, thank you for watching and
+I'll<00:14:46.401><c> see</c><00:14:46.601><c> you</c><00:14:46.801><c> in</c><00:14:46.901><c> the</c><00:14:47.001><c> next</c><00:14:47.201><c> one.</c>
+

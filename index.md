@@ -6,6 +6,13 @@ permalink: sol/prj/hiqsol/library/index
 
 # Index
 
+- 2026-11-29 19:12 - AI LABS - 2026-11-29 16:00
+  Anthropic Recommends Fewer Subagents, Not No Agents
+  tags: ai, development, technology
+  [article](articles/ai-labs/2026-11-29-subagent-workflow-context-costs.md) |
+  [summary](summary/ai-labs/2026-11-29-subagent-workflow-context-costs.md) |
+  [source](https://youtu.be/c23zV72oegc?is=t86wLBv2m4y-HWw6)
+
 - 2026-11-29 18:32 - Nate B. Jones - 2026-11-29 18:00
   Surprising AI Outputs Are Useful Only When Humans Can Test Them
   tags: ai, technology
