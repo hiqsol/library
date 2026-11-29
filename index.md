@@ -6,6 +6,13 @@ permalink: sol/prj/hiqsol/library/index
 
 # Index
 
+- 2026-11-29 18:32 - Nate B. Jones - 2026-11-29 18:00
+  Surprising AI Outputs Are Useful Only When Humans Can Test Them
+  tags: ai, technology
+  [article](articles/nate-b-jones/2026-11-29-surprising-ai-outputs-testing-workflow.md) |
+  [summary](summary/nate-b-jones/2026-11-29-surprising-ai-outputs-testing-workflow.md) |
+  [source](https://youtu.be/3RthLAVII2E?is=q3okL4gOAFoeYfvD)
+
 - 2026-11-23 17:37 - Nate B. Jones - 2026-11-23 16:00
   Model Scores Are Multidimensional, but Different Kinds of Intelligence Remain Unproven
   tags: ai, technology
