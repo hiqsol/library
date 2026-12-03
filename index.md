@@ -6,6 +6,13 @@ permalink: sol/prj/hiqsol/library/index
 
 # Index
 
+- 2026-12-03 11:47 - Dave Farley - 2026-12-02 20:00
+  Dave Farley’s Interview Synthesis: Design Software Work for Faster Learning
+  tags: ai, development, technology
+  [article](articles/dave-farley/2026-12-02-engineering-judgment-feedback-loops.md) |
+  [summary](summary/dave-farley/2026-12-02-engineering-judgment-feedback-loops.md) |
+  [source](https://youtu.be/p_Gz-FDv-6I?is=gl3VL0J_iqV-FYam)
+
 - 2026-11-29 19:12 - AI LABS - 2026-11-29 16:00
   Anthropic Recommends Fewer Subagents, Not No Agents
   tags: ai, development, technology
