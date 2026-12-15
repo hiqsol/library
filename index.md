@@ -6,6 +6,13 @@ permalink: sol/prj/hiqsol/library/index
 
 # Index
 
+- 2026-12-15 16:56 - some math. - 2026-12-15 02:16
+  Numbers Can Be Shadows, but the Absolute-Shtuka Link Is Still Speculative
+  tags: ai, technology
+  [article](articles/some-math/2026-12-15-numbers-shadows-absolute-arithmetic.md) |
+  [summary](summary/some-math/2026-12-15-numbers-shadows-absolute-arithmetic.md) |
+  [source](https://youtu.be/Y8WgOTEpIss?is=oRBTu5zUnnzpS8rE)
+
 - 2026-12-08 10:34 - AI Revolution - 2026-12-06 23:23
   AI-Generated Formal Mathematics Is Scaling Faster Than Its Validation
   tags: ai, technology
