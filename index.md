@@ -6,6 +6,13 @@ permalink: sol/prj/hiqsol/library/index
 
 # Index
 
+- 2026-12-18 15:54 - Mitchell Hashimoto - 2026-12-14 00:00
+  Great AI-Era Engineers Delegate Code Without Delegating Judgment
+  tags: ai, development, technology
+  [article](articles/mitchell-hashimoto/2026-12-14-great-engineer-ai-era.md) |
+  [summary](summary/mitchell-hashimoto/2026-12-14-great-engineer-ai-era.md) |
+  [source](https://youtu.be/qHrXR1KYVjg?is=MSAXJ9VG32hYO58B)
+
 - 2026-12-15 16:56 - some math. - 2026-12-15 02:16
   Numbers Can Be Shadows, but the Absolute-Shtuka Link Is Still Speculative
   tags: ai, technology
